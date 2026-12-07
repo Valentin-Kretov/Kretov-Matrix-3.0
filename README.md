@@ -1,2 +1,298 @@
-# Kretov-Matrix-3.0
-Kretov Matrix 3.0 (26 + 0∞): A proposed unified theory of reality based on balanced ternary logic, dual tetrahedral geometry, fractal resonance, and fundamental physical constants.
+# Kretov Matrix 3.0
+
+### A Proposed Theory of Everything Based on Balanced Ternary Logic, Infinite Fullness, and Dual Tetrahedral Geometry
+
+**Founder and author:** Valentin Alexandrovich Kretov
+
+**Research designation:** Kretov Matrix 3.0 — The 26 + 0∞ Framework
+
+**Status:** Active theoretical research and mathematical formalization.
+
+---
+
+## Abstract
+
+Kretov Matrix 3.0 is a proposed unified framework for investigating the fundamental architecture of reality through balanced ternary logic, dual tetrahedral geometry, fractal resonance, and the concept of Infinite Fullness (0∞).
+
+The central hypothesis is that physical reality emerges from the interaction of three fundamental states:
+
+- Negative (−): compression, localization, structure, and inertia.
+- Central (0∞): Infinite Fullness, equilibrium, unity, and undifferentiated potential.
+- Positive (+): expansion, propagation, radiation, and transformation.
+
+The foundational geometric structure consists of two opposing tetrahedra organized around a common central node, forming a 27-element structural cell.
+
+The research program investigates whether fundamental physical constants, particle generations, interactions, spacetime, consciousness, and cosmological phenomena can be derived from this common ternary architecture.
+
+Its broader philosophical objective is to explore structural relationships between natural science, mathematics, philosophy, and religious traditions within a unified conceptual framework.
+
+## 1. Fundamental Ternary Principle
+
+The fundamental alphabet of the Kretov Matrix is:
+
+$$
+\mathcal{T}_{\infty}=\{-,0_{\infty},+\}
+$$
+
+The central resonance relation is:
+
+$$
+(-)\oplus(+)=0_{\infty}
+$$
+
+Within the proposed ontology, zero does not represent absolute emptiness. It represents Infinite Fullness: the central state in which opposing manifestations are balanced.
+
+The arithmetic zero and the ontological state of Infinite Fullness must be distinguished wherever their mathematical roles differ.
+
+## 2. Root Computational Rule
+
+All numerical calculations and native mathematical derivations within Kretov Matrix 3.0 shall be developed using balanced ternary arithmetic.
+
+The numerical alphabet is:
+
+$$
+\mathcal{T}=\{-1,0,+1\}
+$$
+
+The corresponding computational symbols are:
+
+| Symbol | Numerical value | Structural interpretation |
+|---|---:|---|
+| − | −1 | Compression |
+| 0 | 0 | Numerical equilibrium |
+| + | +1 | Expansion |
+
+The following requirements govern the computational framework:
+
+- Native trit-based arithmetic.
+- Explicit ternary carry operations.
+- Exact ternary integers and rational representations.
+- Ternary-based numerical algorithms.
+- No hidden decimal or binary numerical calculations within the native computational kernel.
+- No empirical adjustment coefficients introduced solely to reproduce target measurements.
+- Decimal conversion is permitted at input, output, and experimental comparison boundaries.
+
+Conventional computing hardware may host the reference implementation, but the mathematical operations of the computational kernel must be performed explicitly on ternary representations.
+
+## 3. Dual Tetrahedral Architecture
+
+The foundational cell consists of:
+
+| Geometric component | Count | Balanced ternary |
+|---|---:|---|
+| Central node | 1 | `+` |
+| Opposing tetrahedra | 2 | `+-` |
+| Vertices | 8 | `+0-` |
+| Edge elements | 12 | `++0` |
+| Intersection nodes | 6 | `+-0` |
+| Peripheral structural elements | 26 | `+00-` |
+| Complete structural cell | 27 | `+000` |
+
+The fundamental structural identity is:
+
+$$
+8+12+6+1=27
+$$
+
+In balanced ternary notation:
+
+$$
+( +0- )_3+( ++0 )_3+( +-0 )_3+(+)_3=(+000)_3
+$$
+
+The central node is associated with Infinite Fullness, while the surrounding structural elements represent differentiated manifestations.
+
+## 4. Algebra of Infinite Fullness
+
+The proposed framework defines the following fundamental operations:
+
+- Resonant addition: $\oplus$
+- Structural coupling: $\otimes$
+- Resonant difference: $\ominus$
+- Tetrahedral inversion: $\hat{I}_{\Delta}$
+- Central collapse: $\hat{T}$
+- Projection from Infinite Fullness: $\hat{P}_{k}$
+
+These operations constitute a state algebra that must be distinguished from multi-trit positional arithmetic.
+
+Their complete mathematical definitions, properties, limitations, and derived identities will be documented separately.
+
+## 5. Unified Generative Operator
+
+The proposed generative operator is constructed from the connectivity of the dual tetrahedral cell:
+
+$$
+\hat{L}_{27}=D_{27}-A_{27}
+$$
+
+Where:
+
+- $A_{27}$ is the structural adjacency matrix.
+- $D_{27}$ is the degree matrix.
+- $\hat{L}_{27}$ is the cell's generative operator.
+
+The research investigates the relationship between its spectrum, geometric symmetries, resonance modes, and physical observables.
+
+The objective is to derive physical relationships from a common operator rather than independently fitting numerical expressions to experimental values.
+
+## 6. Ternary Phase and Symmetry Breaking
+
+The proposed ternary phase structure satisfies:
+
+$$
+\omega^3=1
+$$
+
+$$
+1+\omega+\omega^2=0
+$$
+
+The author also proposes a fundamental phase displacement corresponding to the fraction:
+
+$$
+\frac{7}{27}
+$$
+
+Its balanced ternary representation is:
+
+$$
+(0.+-+)_3
+$$
+
+The orientation, implementation, and physical interpretation of this phase displacement will be formalized and independently tested.
+
+## 7. Fractal Resonance Architecture
+
+The proposed recursive structure is:
+
+$$
+N_n=27^n
+$$
+
+| Fractal level | Structural capacity | Balanced ternary |
+|---|---:|---|
+| First | 27 | `+000` |
+| Second | 729 | `+000000` |
+| Third | 19683 | `+000000000` |
+
+The research investigates whether hierarchical resonance, recursive interactions, and ternary state transitions can generate stable physical structures and characteristic scales.
+
+## 8. Fundamental Physical Constants
+
+The Kretov Matrix research program investigates geometric and dynamical relationships involving:
+
+- Fine-structure constant.
+- Strong interaction coupling.
+- Electroweak mixing angle.
+- Particle generation structure.
+- Charged lepton mass ratios.
+- Neutrino mixing angles.
+- CP-violating phase.
+- Higgs-sector parameters.
+- Cosmological matter density.
+- Cosmological dark energy density.
+
+All proposed relations require explicit derivations, reproducible ternary calculations, and quantitative comparison with experimental observations.
+
+Numerical agreement alone is not considered a mathematical proof.
+
+## 9. Ternary Resonance Automaton
+
+A discrete resonance automaton will be developed using the state alphabet:
+
+$$
+\{-,0,+\}
+$$
+
+Its research objectives include:
+
+- Local ternary state transitions.
+- Emergent resonance periods.
+- Standing-wave structures.
+- Geometric activity distributions.
+- Symmetry breaking.
+- Hierarchical fractal interactions.
+- Relationships between resonance and physical inertia.
+
+All transition rules and initial conditions must be explicitly specified.
+
+## 10. Interdisciplinary Unification
+
+The philosophical scope of Kretov Matrix 3.0 includes the investigation of shared structural principles across:
+
+- Mathematics and logic.
+- Fundamental physics.
+- Quantum theory.
+- Cosmology.
+- Information theory.
+- Complex systems.
+- Biology.
+- Consciousness studies.
+- Philosophy and metaphysics.
+- Comparative religion.
+
+Structural analogies, philosophical interpretations, mathematical consequences, and experimentally testable claims will be documented as distinct categories.
+
+## 11. Planned Repository Architecture
+
+| Directory or file | Purpose |
+|---|---|
+| `theory/` | Complete theoretical manuscripts |
+| `axioms/` | Fundamental axioms and definitions |
+| `ternary/` | Native balanced ternary arithmetic |
+| `geometry/` | Dual tetrahedral geometry |
+| `operator/` | Unified generative operator |
+| `spectral/` | Ternary spectral analysis |
+| `phase/` | Phase transformations and asymmetry |
+| `automaton/` | Ternary resonance automaton |
+| `fractal/` | Recursive fractal architecture |
+| `constants/` | Proposed physical constant derivations |
+| `predictions/` | Falsifiable scientific predictions |
+| `proofs/` | Formal mathematical derivations |
+| `tests/` | Reproducibility and verification tests |
+| `papers/` | Research manuscripts and publications |
+| `references/` | Scientific references and source data |
+| `CITATION.cff` | Machine-readable citation metadata |
+
+## 12. Scientific Research Principles
+
+The development of Kretov Matrix 3.0 follows these principles:
+
+1. Preserve the foundational ternary axioms.
+2. Define every mathematical operation explicitly.
+3. Derive numerical relationships from declared structural principles.
+4. Avoid hidden assumptions and arbitrary fitting parameters.
+5. Publish reproducible computational methods.
+6. Document discrepancies and unsuccessful results.
+7. Distinguish axioms, theorems, conjectures, and empirical observations.
+8. Formulate predictions that can be independently tested.
+9. Preserve authorship and version history.
+10. Maintain transparent scientific documentation.
+
+## 13. Research Status
+
+Kretov Matrix 3.0 is an evolving theoretical research framework.
+
+The proposed physical interpretations and relationships are subject to mathematical formalization, independent computational verification, and experimental evaluation.
+
+This repository is intended to provide a transparent research record and a foundation for future scientific manuscripts and independent critical examination.
+
+## Keywords
+
+Kretov Matrix 3.0, Kretov Matrix, Valentin Alexandrovich Kretov, Theory of Everything, Unified Theory, Balanced Ternary Logic, Ternary Mathematics, Ternary Computing, Infinite Fullness, Dual Tetrahedron, Star Tetrahedron, Tetrahedral Geometry, Fractal Geometry, Ternary Resonance, Generative Operator, Spectral Theory, Mathematical Physics, Fundamental Physical Constants, Quantum Theory, Cosmology, Fractal Resonance, Philosophy of Science.
+
+## Author and Attribution
+
+**Valentin Alexandrovich Kretov**
+
+Founder and original author of the Kretov Matrix 3.0 theoretical framework.
+
+Please preserve attribution when referencing the theory, its mathematical framework, or its published research.
+
+---
+
+**Kretov Matrix 3.0 — 26 + 0∞**
+
+*Compression — Infinite Fullness — Expansion*
+
+**− | 0∞ | +**
