@@ -5,6 +5,7 @@ vertex-to-edge incidence, edge-to-intersection incidence.
 No geometric positions are merged. Counts use the ternary engine.
 Copyright (c) 2026 Valentin Alexandrovich Kretov.
 """
+
 from itertools import combinations
 from ternary.engine import add, multiply
 
@@ -14,7 +15,9 @@ CENTER = "C"
 
 
 def complement(pair):
-    return tuple(label for label in LABELS if label not in pair)
+    return tuple(
+        label for label in LABELS if label not in pair
+    )
 
 
 def vertex(pole, label):
@@ -44,29 +47,24 @@ class Cell:
             "center": (CENTER,),
             "vertices": tuple(
                 vertex(p, v)
-                for p in "-+"
-                for v in LABELS
+                for p in "-+" for v in LABELS
             ),
             "edges": tuple(
                 edge(p, e)
-                for p in "-+"
-                for e in PAIRS
+                for p in "-+" for e in PAIRS
             ),
             "intersections": tuple(
-                intersection(e)
-                for e in PAIRS
+                intersection(e) for e in PAIRS
             ),
         }
 
         self.nodes = tuple(
-            n
-            for layer in self.layers.values()
+            n for layer in self.layers.values()
             for n in layer
         )
 
         self.adjacency = {
-            n: set()
-            for n in self.nodes
+            n: set() for n in self.nodes
         }
 
         self.polarity = {CENTER: "0"}
@@ -94,15 +92,23 @@ class Cell:
             n = intersection(e)
 
             self.polarity[n] = "0"
-            self.opposite[n] = intersection(complement(e))
+            self.opposite[n] = intersection(
+                complement(e)
+            )
 
             self.connect(CENTER, n)
             self.connect(n, edge("-", e))
-            self.connect(n, edge("+", complement(e)))
+
+            self.connect(
+                n,
+                edge("+", complement(e))
+            )
 
     def connect(self, a, b):
         if a == b:
-            raise ValueError("Self-connections are forbidden")
+            raise ValueError(
+                "Self-connections are forbidden"
+            )
 
         self.adjacency[a].add(b)
         self.adjacency[b].add(a)
@@ -114,7 +120,10 @@ class Cell:
         result = "0"
 
         for n in self.nodes:
-            result = add(result, self.degree(n))
+            result = add(
+                result,
+                self.degree(n)
+            )
 
         return result
 
@@ -140,28 +149,31 @@ def self_test():
         "intersections": "+-0",
     }
 
+    # Structural layer cardinalities.
     for layer, value in expected.items():
         assert count(cell.layers[layer]) == value
 
-    # Fundamental structural capacity.
+    # Complete structural cell.
     assert count(cell.nodes) == "+000"
 
-    # Peripheral structural capacity.
+    # Peripheral architecture.
     assert count(
         set(cell.nodes) - {CENTER}
     ) == "+00-"
 
-    # Structural connections.
-    assert count(cell.connections()) == "+-0--"
+    # Total connection count.
+    assert count(
+        cell.connections()
+    ) == "+-0--"
 
-    # Central degree.
+    # Central connectivity.
     assert cell.degree(CENTER) == "+---"
 
-    # Vertex degrees.
+    # Vertex connectivity.
     for n in cell.layers["vertices"]:
         assert cell.degree(n) == "++"
 
-    # Edge and intersection degrees.
+    # Edge and intersection connectivity.
     for layer in ("edges", "intersections"):
         for n in cell.layers[layer]:
             assert cell.degree(n) == "+0"
@@ -190,7 +202,7 @@ def self_test():
 
     assert count(pairs) == "+++"
 
-    # Degree sum without imposed normalization.
+    # Ternary structural degree identity.
     assert cell.degree_sum() == "++-0+"
 
     assert cell.degree_sum() == multiply(
