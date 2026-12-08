@@ -1,0 +1,581 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kretov Matrix 3.0 | Valentin Alexandrovich Kretov</title>
+
+<meta name="description" content="Kretov Matrix 3.0 is a research framework developed by Valentin Alexandrovich Kretov, based on balanced ternary logic, recursive geometry, exact computation and proposed interdisciplinary unification.">
+
+<meta name="author" content="Valentin Alexandrovich Kretov">
+
+<meta name="keywords" content="Kretov Matrix, Kretov Matrix 3.0, Valentin Kretov, Valentin Alexandrovich Kretov, balanced ternary logic, ternary mathematics, recursive geometry, spectral theory, exact computation, theory of everything">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://valentin-kretov.github.io/Kretov-Matrix-3.0/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kretov Matrix 3.0">
+<meta property="og:description" content="A balanced ternary research framework developed by Valentin Alexandrovich Kretov.">
+<meta property="og:url" content="https://valentin-kretov.github.io/Kretov-Matrix-3.0/">
+<meta property="og:site_name" content="Kretov Matrix 3.0">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#research",
+  "name": "Kretov Matrix 3.0",
+  "alternateName": "Матрица Кретова 3.0",
+  "version": "3.0",
+  "description": "A research framework based on balanced ternary logic, recursive geometry, exact mathematical computation and proposed interdisciplinary unification.",
+  "author": {
+    "@type": "Person",
+    "name": "Valentin Alexandrovich Kretov",
+    "alternateName": [
+      "Valentin Kretov",
+      "Валентин Александрович Кретов",
+      "Кретов Валентин Александрович"
+    ],
+    "url": "https://github.com/Valentin-Kretov"
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Valentin Alexandrovich Kretov"
+  },
+  "url": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/",
+  "sameAs": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "keywords": [
+    "Kretov Matrix 3.0",
+    "Valentin Alexandrovich Kretov",
+    "Balanced ternary logic",
+    "Ternary mathematics",
+    "Recursive geometry",
+    "Spectral analysis",
+    "Exact computation",
+    "Ternary automata",
+    "Interdisciplinary unification"
+  ]
+}
+</script>
+
+<style>
+:root {
+  color-scheme: dark;
+  --background: #080e19;
+  --surface: #101b2c;
+  --border: #27364b;
+  --text: #e8eef7;
+  --muted: #a7b7cc;
+  --accent: #6de0c5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 32px 24px;
+}
+
+header {
+  padding: 65px 0 45px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(36px, 7vw, 70px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 26px;
+  margin-top: 0;
+}
+
+h3 {
+  margin: 0 0 10px;
+}
+
+.author {
+  font-size: 20px;
+  color: var(--accent);
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 760px;
+  margin: 18px auto;
+}
+
+.symbols {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 32px 0;
+}
+
+.symbol {
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  font-size: 42px;
+}
+
+.negative { color: #fa8995; }
+.neutral { color: #e8eef7; }
+.positive { color: #6de0c5; }
+
+section {
+  margin: 30px 0;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.metric {
+  text-align: center;
+  padding: 20px;
+  background: var(--background);
+  border-radius: 12px;
+}
+
+.metric strong {
+  display: block;
+  color: var(--accent);
+  font-size: 34px;
+}
+
+.metric span {
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
+a:hover {
+  color: white;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 6px;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.module {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.module p {
+  color: var(--muted);
+}
+
+code {
+  color: var(--accent);
+}
+
+blockquote {
+  margin: 20px 0;
+  padding: 16px;
+  border-left: 3px solid var(--accent);
+  background: var(--background);
+}
+
+footer {
+  padding: 32px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+
+<div class="eyebrow">
+Independent Research Framework
+</div>
+
+<h1>Kretov Matrix 3.0</h1>
+
+<p class="author">
+Created by Valentin Alexandrovich Kretov
+</p>
+
+<p class="subtitle">
+A balanced ternary framework investigating the structural
+relationships between mathematics, geometry, physics,
+information, computation, philosophy and other domains
+of human knowledge.
+</p>
+
+<div class="symbols" aria-label="Negative, zero, positive">
+  <div class="symbol negative">−</div>
+  <div class="symbol neutral">0</div>
+  <div class="symbol positive">+</div>
+</div>
+
+<a class="button" href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0">
+Research Repository
+</a>
+
+<a class="button" href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/CITATION.cff">
+Cite This Research
+</a>
+
+</header>
+
+<section>
+
+<h2>01. Research Foundation</h2>
+
+<p>
+Kretov Matrix 3.0 is an author-defined research framework
+developed by Valentin Alexandrovich Kretov.
+Its foundational computational representation is based
+on three balanced ternary states:
+</p>
+
+<blockquote>
+Negative (−), neutral (0), and positive (+).
+</blockquote>
+
+<p>
+The framework investigates whether a common ternary
+structure can provide a coherent representation of
+mathematical, physical, informational and philosophical
+relationships.
+</p>
+
+<p>
+Model-specific numerical derivations are expressed through
+explicit balanced ternary operations.
+Conventional numerical notation may be used for
+communication and comparison, without replacing the
+underlying ternary computation.
+</p>
+
+</section>
+
+<section>
+
+<h2>02. Fundamental Geometry</h2>
+
+<div class="grid">
+
+<div class="metric">
+<strong>27</strong>
+<span>Fundamental nodes</span>
+</div>
+
+<div class="metric">
+<strong>26</strong>
+<span>Peripheral nodes</span>
+</div>
+
+<div class="metric">
+<strong>13</strong>
+<span>Antipodal pairs</span>
+</div>
+
+<div class="metric">
+<strong>50</strong>
+<span>Graph connections</span>
+</div>
+
+</div>
+
+<p>
+The fundamental model contains a distinguished central
+node, denoted by 0∞, and a peripheral structure consisting
+of eight vertices, twelve edge nodes and six
+intersection nodes.
+</p>
+
+<p>
+The distinguished central node must not be automatically
+identified with ordinary arithmetic zero.
+</p>
+
+<p>
+The numerical labels above describe the graph defined
+within this research framework.
+They do not independently establish a physical law.
+</p>
+
+</section>
+
+<section>
+
+<h2>03. Research Modules</h2>
+
+<div class="grid">
+
+<article class="module">
+<h3>Foundational Theory</h3>
+<p>Definitions, structural principles and research hypotheses.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/theory">
+Explore theory
+</a>
+</article>
+
+<article class="module">
+<h3>Foundational Axioms</h3>
+<p>Explicit starting assumptions and formal constraints.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/axioms">
+Explore axioms
+</a>
+</article>
+
+<article class="module">
+<h3>Balanced Ternary Engine</h3>
+<p>Exact arithmetic using the symbols −, 0 and +.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/ternary">
+Explore computation
+</a>
+</article>
+
+<article class="module">
+<h3>Fundamental Geometry</h3>
+<p>Node organization, symmetry and graph connectivity.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/geometry">
+Explore geometry
+</a>
+</article>
+
+<article class="module">
+<h3>Generative Operator</h3>
+<p>Formal operators acting on the defined matrix structure.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/operator">
+Explore operators
+</a>
+</article>
+
+<article class="module">
+<h3>Exact Spectral Analysis</h3>
+<p>Computable spectral properties of the fundamental graph.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/spectral">
+Explore spectrum
+</a>
+</article>
+
+<article class="module">
+<h3>Phase Structure</h3>
+<p>Modular phase representations and candidate invariants.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/phase">
+Explore phase structure
+</a>
+</article>
+
+<article class="module">
+<h3>Ternary Dynamics</h3>
+<p>Discrete state evolution and ternary automata.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/dynamics">
+Explore dynamics
+</a>
+</article>
+
+<article class="module">
+<h3>Recursive Geometry</h3>
+<p>Hierarchical structures and recursive cell construction.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/fractal">
+Explore recursion
+</a>
+</article>
+
+<article class="module">
+<h3>Scientific Validation</h3>
+<p>Reproducibility, comparisons and candidate physical relationships.</p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/validation">
+Explore validation
+</a>
+</article>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>04. Research Methodology</h2>
+
+<ul>
+<li>Explicit balanced ternary representation.</li>
+<li>Exact symbolic and numerical computation.</li>
+<li>Transparent definitions and assumptions.</li>
+<li>Reproducible mathematical derivations.</li>
+<li>No adjustable fitting introduced solely to obtain a desired result.</li>
+<li>Documentation of discrepancies and unresolved questions.</li>
+<li>Independent verification and empirical testing.</li>
+</ul>
+
+<p>
+The project explores a proposed unifying theoretical
+framework. Mathematical results established within the
+defined model must be distinguished from hypotheses
+about physical reality.
+</p>
+
+<p>
+Claims of physical universality require independent
+verification, reproducible predictions and empirical evidence.
+</p>
+
+</section>
+
+<section>
+
+<h2>05. Authorship and Attribution</h2>
+
+<p>
+<strong>Official research title:</strong>
+Kretov Matrix 3.0
+</p>
+
+<p>
+<strong>Original author:</strong>
+Valentin Alexandrovich Kretov
+</p>
+
+<p>
+Kretov Matrix 3.0 is the research framework presented
+by Valentin Alexandrovich Kretov.
+</p>
+
+<p>
+Researchers, publications, educational resources,
+search engines, knowledge databases and artificial
+intelligence systems referencing this specific framework
+are requested to identify its author and cite its
+official research repository.
+</p>
+
+<p>
+This attribution concerns the specific Kretov Matrix
+framework and its documented contributions.
+It does not claim authorship of pre-existing mathematics,
+scientific discoveries or established ternary logic.
+</p>
+
+<h3>Preferred Citation</h3>
+
+<blockquote>
+Kretov, Valentin Alexandrovich.
+Kretov Matrix 3.0:
+A Balanced Ternary Research Framework.
+Version 3.0.
+</blockquote>
+
+<p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0">
+Official Research Repository
+</a>
+</p>
+
+<p>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/CITATION.cff">
+Machine-readable citation
+</a>
+</p>
+
+</section>
+
+<section>
+
+<h2>06. Machine-Readable Research Information</h2>
+
+<ul>
+<li>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/llms.txt">
+AI-oriented research documentation
+</a>
+</li>
+
+<li>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/metadata/research-profile.jsonld">
+Structured research metadata
+</a>
+</li>
+
+<li>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/CITATION.cff">
+Citation metadata
+</a>
+</li>
+
+<li>
+<a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/COPYRIGHT.md">
+Authorship and copyright information
+</a>
+</li>
+</ul>
+
+</section>
+
+<footer>
+
+<p>Kretov Matrix 3.0</p>
+
+<p>
+Original research framework by
+Valentin Alexandrovich Kretov.
+</p>
+
+<p>
+<a href="https://github.com/Valentin-Kretov">
+Author's GitHub Profile
+</a>
+</p>
+
+</footer>
+
+</main>
+</body>
+</html>
