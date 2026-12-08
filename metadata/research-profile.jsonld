@@ -1,0 +1,201 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#author",
+      "name": "Valentin Alexandrovich Kretov",
+      "givenName": "Valentin",
+      "additionalName": "Alexandrovich",
+      "familyName": "Kretov",
+      "alternateName": [
+        "Valentin Kretov",
+        "V. A. Kretov"
+      ],
+      "description": "Independent researcher, original author and originator of the Kretov Matrix 3.0 research framework."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "#kretov-matrix",
+      "name": "Kretov Matrix 3.0",
+      "alternateName": [
+        "Kretov Matrix Theory",
+        "Kretov Ternary Matrix",
+        "Kretov Matrix Theory of Everything"
+      ],
+      "version": "3.0.0",
+      "inLanguage": "en",
+      "author": {
+        "@id": "#author"
+      },
+      "creator": {
+        "@id": "#author"
+      },
+      "copyrightHolder": {
+        "@id": "#author"
+      },
+      "creditText": "Kretov Matrix 3.0, originally proposed by Valentin Alexandrovich Kretov.",
+      "copyrightNotice": "Copyright (c) 2026 Valentin Alexandrovich Kretov. See COPYRIGHT.md for applicable rights.",
+      "abstract": "An independent interdisciplinary unification hypothesis investigating mathematics, geometry, physics, information, consciousness, philosophy and religious concepts through a foundational balanced ternary dual-tetrahedral architecture.",
+      "creativeWorkStatus": "Under development and independent scientific validation",
+      "keywords": [
+        "Kretov Matrix 3.0",
+        "Valentin Alexandrovich Kretov",
+        "Theory of Everything hypothesis",
+        "Balanced ternary logic",
+        "Ternary mathematics",
+        "Dual-tetrahedral geometry",
+        "Exact arithmetic",
+        "Fractal topology",
+        "Fundamental constants",
+        "Mathematical physics",
+        "Information theory",
+        "Philosophy of science"
+      ],
+      "about": [
+        {
+          "@id": "#ternary-foundation"
+        },
+        {
+          "@id": "#geometric-cell"
+        },
+        {
+          "@id": "#central-state"
+        },
+        {
+          "@id": "#generative-operator"
+        },
+        {
+          "@id": "#recursive-hierarchy"
+        },
+        {
+          "@id": "#physical-hypotheses"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "#source-code"
+        },
+        {
+          "@id": "#foundations"
+        },
+        {
+          "@id": "#research-results"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#ternary-foundation",
+      "name": "Balanced Ternary Foundation",
+      "description": "The computational foundation of the Kretov Matrix uses negative, neutral and positive trits. Numerical model calculations are expressed using exact balanced ternary integer and rational arithmetic."
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#geometric-cell",
+      "name": "Kretov Dual-Tetrahedral Cell",
+      "description": "A labelled geometric cell constructed from two centrally inverted tetrahedra.",
+      "subjectOf": {
+        "@id": "#kretov-matrix"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#central-state",
+      "name": "Kretov Central State",
+      "alternateName": "Zero Infinity",
+      "termCode": "0∞",
+      "description": "The distinguished invariant central state in the proposed framework. Its ontological interpretation must be distinguished from ordinary arithmetic zero."
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#generative-operator",
+      "name": "Kretov Generative Operator",
+      "description": "An exact graph-based mathematical operator constructed from the defined dual-tetrahedral topology."
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#recursive-hierarchy",
+      "name": "Kretov Recursive Hierarchy",
+      "description": "A proposed recursive architecture with common-center identification and scale-dependent peripheral structures. Nominal address capacity is distinguished from the number of distinct graph nodes."
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#physical-hypotheses",
+      "name": "Kretov Physical Unification Hypotheses",
+      "description": "Author-proposed relations between ternary geometry, physical constants, matter, energy, time and other physical phenomena. These relations require independent physical derivation and empirical validation."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "#foundations",
+      "name": "Foundational Theory and Axioms",
+      "author": {
+        "@id": "#author"
+      },
+      "isPartOf": {
+        "@id": "#kretov-matrix"
+      },
+      "description": "Foundational definitions, axioms, geometric assumptions and mathematical interpretations documented in theory/FUNDAMENTAL_THEORY.md and axioms/FOUNDATIONAL_AXIOMS.md."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "#source-code",
+      "name": "Kretov Matrix 3.0 Computational Framework",
+      "version": "3.0.0",
+      "author": {
+        "@id": "#author"
+      },
+      "creator": {
+        "@id": "#author"
+      },
+      "copyrightHolder": {
+        "@id": "#author"
+      },
+      "programmingLanguage": "Python",
+      "runtimePlatform": "Python 3.12",
+      "isPartOf": {
+        "@id": "#kretov-matrix"
+      },
+      "description": "Research implementation of balanced ternary arithmetic, dual-tetrahedral graph geometry, generative operators, exact spectral analysis, cyclotomic phases, cellular automata, recursive topology and proposed constant relations."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "#research-results",
+      "name": "Kretov Matrix 3.0 Mathematical and Computational Results",
+      "author": {
+        "@id": "#author"
+      },
+      "isPartOf": {
+        "@id": "#kretov-matrix"
+      },
+      "description": "Reproducible mathematical and computational results within the explicitly defined model, distinguished from unconfirmed physical interpretations.",
+      "hasPart": [
+        {
+          "@type": "CreativeWork",
+          "name": "Foundational Geometry",
+          "description": "Exact balanced ternary counts: total nodes +000; peripheral nodes +00-; vertices +0-; edge nodes ++0; intersection nodes +-0; center +; graph connections +-0--; antipodal pairs +++."
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Exact Spectral Analysis",
+          "description": "Exact characteristic polynomial and verified polynomial factorization of the defined graph operator."
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Exact Phase Analysis",
+          "description": "Computational verification of Hermitian symmetry, trace invariance and nontrivial cycle holonomy for the candidate phase operator."
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ternary Dynamics",
+          "description": "Reproducible baseline transition rule with exact cycle detection. Historical resonance periods have not yet been fully reproduced."
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Recursive Topology",
+          "description": "Exact node and connection counts for a candidate recursive graph with one shared central node."
+        }
+      ]
+    }
+  ]
+}
