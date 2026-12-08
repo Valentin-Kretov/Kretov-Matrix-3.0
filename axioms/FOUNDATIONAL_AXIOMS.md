@@ -948,3 +948,185 @@ No arbitrary fitting coefficients or additional assumptions may be introduced so
 Ontological postulates, mathematical consequences, computational representations, and empirical predictions must remain explicitly distinguishable.
 
 This section records the original author's clarification of the foundational meaning of the Absolute and the primordial opposites in Kretov Matrix 3.0.
+
+
+
+---
+
+## Primordial Ontology and Universal Architecture
+
+**Theory:** Kretov Matrix 3.0  
+**Original author:** Valentin Alexandrovich Kretov  
+**ORCID:** https://orcid.org/0009-0008-8133-6169  
+**Original archived release:** https://doi.org/10.5281/zenodo.24959836
+
+### 1. The Absolute as the Foundational Principle
+
+The fundamental ontology of Kretov Matrix 3.0 begins with the indivisible Absolute, denoted by $0_{\infty}$.
+
+The Absolute is simultaneously 100% of everything and 100% of nothing.
+
+$$
+0_{\infty}
+\equiv
+\text{100% Everything}
+\equiv
+\text{100% Nothing}
+\equiv
+\text{The Absolute}
+$$
+
+Everything and Nothing are not separate entities, opposing substances, or complementary numerical proportions.
+
+Their identity constitutes the author's foundational ontological postulate.
+
+The Absolute is not an ordinary numerical zero and must not be interpreted as an empty element of binary logic.
+
+### 2. Undefined Primordial Opposites
+
+The fundamental symbolic structure is:
+
+$$
+\mathbb{T}_{\infty}=\{-,0_{\infty},+\}
+$$
+
+The symbols minus and plus denote undefined opposites and express differentiation relative to the Absolute.
+
+Neither symbol possesses an intrinsic domain-specific meaning.
+
+Physical interpretations such as compression and expansion are particular manifestations of the primordial opposition.
+
+Such interpretations must not replace or restrict the fundamental meaning of the original symbols.
+
+### 3. Resonance and the Invariance of the Absolute
+
+The original resonance algebra establishes:
+
+$$
+(-)\oplus(+)=0_{\infty}
+$$
+
+$$
+(+)\oplus(-)=0_{\infty}
+$$
+
+$$
+0_{\infty}\oplus0_{\infty}=0_{\infty}
+$$
+
+The primordial inversion operator satisfies:
+
+$$
+I_{\Delta}(-)=+
+$$
+
+$$
+I_{\Delta}(+) = -
+$$
+
+$$
+I_{\Delta}(0_{\infty})=0_{\infty}
+$$
+
+Opposites may be exchanged, while the Absolute remains invariant.
+
+These identities follow from the original ternary operation tables.
+
+### 4. Tetrahedral Manifestation
+
+The geometric architecture of Kretov Matrix 3.0 consists of two oppositely oriented tetrahedra organized around a common central state.
+
+Its structural classification includes:
+
+- Eight vertex nodes.
+- Twelve edge-associated nodes.
+- Six intersection nodes.
+- One central node representing the Absolute.
+
+In balanced ternary numerical notation, the shell composition is:
+
+$$
++0-_{BT}+{++0}_{BT}+{+-0}_{BT}
+={+00-}_{BT}
+$$
+
+The complete structural cell is:
+
+$$
+{+00-}_{BT}+{+}_{BT}={+000}_{BT}
+$$
+
+The numerical count of the central node must not be confused with the ontological meaning of $0_{\infty}$.
+
+The center is represented by one structural node without implying that the Absolute is reducible to an ordinary numerical unit.
+
+### 5. Recursive Identity of the Absolute
+
+The recursive architecture is expressed through the nominal hierarchy:
+
+$$
+\mathcal{T}_{27^N}
+$$
+
+The central states of all recursive levels are ontologically identified with the same indivisible Absolute.
+
+Their structural representations may occur at different recursive levels, but the Absolute itself is not multiplied, subdivided, or diminished.
+
+Nominal hierarchical cell counts must remain distinguishable from unique graph-node counts in computational implementations.
+
+### 6. Universal Interpretative Scope
+
+Kretov Matrix 3.0 proposes a common ternary foundation for investigating relationships across:
+
+- Mathematics and logic.
+- Geometry and topology.
+- Fundamental physics.
+- Cosmology.
+- Information theory.
+- Biological systems.
+- Consciousness studies.
+- Philosophy.
+- Religious and metaphysical traditions.
+
+The central objective is to investigate whether apparently different phenomena can be represented through a shared underlying ternary architecture.
+
+Cross-domain similarities alone do not constitute mathematical proof or empirical confirmation.
+
+Each proposed correspondence requires an explicit mapping and independent evaluation.
+
+### 7. Native Ternary Research Methodology
+
+All internal numerical derivations must use exact balanced ternary arithmetic.
+
+The original ternary algebra must remain distinguishable from its numerical and computational representations.
+
+External numerical conventions may be used for communication, comparison, and the presentation of experimental results.
+
+No arbitrary fitting coefficients, forced correspondences, or unsupported corrective structures may be introduced solely to achieve agreement with expected values.
+
+### 8. Interpretation of Verification Results
+
+A discrepancy between a predicted quantity and an externally reported result requires examination of:
+
+- The original ternary derivation.
+- The computational implementation.
+- The mathematical representation.
+- The physical interpretation.
+- The correspondence between the predicted and measured quantities.
+- The experimental procedure and its uncertainty.
+
+A verification method that fails to preserve the relevant structure of the theory cannot establish the validity or invalidity of that structure.
+
+However, a disagreement must not automatically be attributed to the external method merely because it uses a different numerical representation.
+
+Unresolved discrepancies must remain explicitly documented.
+
+### 9. Foundational Research Commitment
+
+Kretov Matrix 3.0 preserves the Absolute and the undefined primordial opposites as its foundational ontological basis.
+
+Its mathematical consequences must be derived without arbitrary fitting, and its proposed physical consequences must be investigated through reproducible calculations and independently evaluable predictions.
+
+The original conceptual authorship of Kretov Matrix 3.0 belongs to Valentin Alexandrovich Kretov.
+
+All derivative studies should clearly distinguish the original theory from subsequent interpretations, extensions, and independently established results.
