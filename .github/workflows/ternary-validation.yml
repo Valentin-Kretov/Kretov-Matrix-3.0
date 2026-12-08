@@ -1,0 +1,83 @@
+name: Kretov Matrix 3.0 - Ternary Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ternary-validation:
+    name: Exact Balanced Ternary Validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    env:
+      PYTHONPATH: .
+      PYTHONUNBUFFERED: "1"
+      PYTHONHASHSEED: "0"
+
+    steps:
+      - name: Check out research repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate balanced ternary arithmetic
+        run: python ternary/engine.py
+
+      - name: Validate dual-tetrahedral geometry
+        run: python geometry/cell.py
+
+      - name: Validate generative operator
+        run: python operator/generative.py
+
+      - name: Validate exact characteristic polynomial
+        run: python spectral/exact_spectrum.py
+
+      - name: Validate exact phase operator
+        run: python phase/exact_phase.py
+
+      - name: Validate ternary cellular automaton
+        run: python dynamics/ternary_automaton.py
+
+      - name: Validate recursive common-center topology
+        run: python fractal/recursive_cell.py
+
+      - name: Audit proposed fundamental constant relations
+        run: python validation/constants.py
+
+      - name: Publish validation summary
+        run: |
+          cat >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          # Kretov Matrix 3.0
+
+          ## Computational validation
+
+          All implemented validation scripts completed successfully.
+
+          - Balanced ternary arithmetic
+          - Dual-tetrahedral geometry
+          - Generative operator
+          - Exact spectral analysis
+          - Cyclotomic phase operator
+          - Ternary cellular automaton
+          - Recursive common-center topology
+          - Proposed fundamental constant relations
+
+          ## Research status
+
+          Mathematical and computational checks do not constitute
+          empirical confirmation of physical or philosophical hypotheses.
+
+          ## Authorship
+
+          Valentin Alexandrovich Kretov
+          EOF
