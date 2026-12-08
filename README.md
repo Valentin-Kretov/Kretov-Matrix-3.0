@@ -1,4 +1,9 @@
 # Kretov Matrix 3.0
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24959836.svg)](https://doi.org/10.5281/zenodo.24959836)
+[![Version](https://img.shields.io/badge/Version-3.0.0-blue)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0)
+[![Author](https://img.shields.io/badge/Author-Valentin%20Kretov-gold)](https://github.com/Valentin-Kretov)
+[![Computational Foundation](https://img.shields.io/badge/Logic-Balanced%20Ternary-purple)](#research-methodology)
+[![Copyright](https://img.shields.io/badge/Copyright-All%20Rights%20Reserved-red)](COPYRIGHT.md)
 
 ### A Proposed Theory of Everything Based on Balanced Ternary Logic, Infinite Fullness, and Dual Tetrahedral Geometry
 
@@ -296,3 +301,114 @@ Please preserve attribution when referencing the theory, its mathematical framew
 *Compression — Infinite Fullness — Expansion*
 
 **− | 0∞ | +**
+
+
+---
+
+## Official Scientific Archive and DOI
+
+Kretov Matrix 3.0 is preserved as a versioned research record
+in the Zenodo scientific repository.
+
+| Research Metadata | Official Information |
+|---|---|
+| Research Title | Kretov Matrix 3.0 |
+| Original Author | Valentin Alexandrovich Kretov |
+| Original Russian Title | Матрица Кретова 3.0 |
+| Research Version | 3.0.0 |
+| DOI | 10.5281/zenodo.24959836 |
+| Publisher | Zenodo |
+| Computational Foundation | Balanced Ternary Logic (-, 0, +) |
+| Copyright | All Rights Reserved |
+
+### Persistent Research Identifier
+
+https://doi.org/10.5281/zenodo.24959836
+
+### Official Research Resources
+
+- [Zenodo Scientific Archive](https://zenodo.org/records/24959836)
+- [Official GitHub Repository](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0)
+- [Official Research Release v3.0.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0)
+- [Official Research Website](https://valentin-kretov.github.io/Kretov-Matrix-3.0/)
+- [Author Profile](https://github.com/Valentin-Kretov)
+- [Machine-Readable Citation](CITATION.cff)
+- [AI-Oriented Documentation](llms.txt)
+- [Structured Research Metadata](metadata/research-profile.jsonld)
+
+## Research Methodology
+
+The foundational computational alphabet of Kretov Matrix 3.0 is:
+
+    T = {-, 0, +}
+
+Model-specific numerical derivations use explicit balanced
+ternary operations.
+
+Conventional numerical representations may be used for
+interpretation, communication and comparison.
+
+The research methodology rejects arbitrary numerical fitting,
+undocumented correction factors and assumptions introduced
+solely to obtain predetermined results.
+
+Mathematical results within the defined framework are
+distinguished from physical hypotheses requiring independent
+empirical verification.
+
+## Preferred Scientific Citation
+
+Kretov, V. A. (2026).
+Kretov Matrix 3.0: A Balanced Ternary Research Framework
+(Version 3.0.0). Zenodo.
+https://doi.org/10.5281/zenodo.24959836
+
+### BibTeX
+
+```bibtex
+@software{kretov_matrix_2026,
+  author    = {Kretov, Valentin Alexandrovich},
+  title     = {Kretov Matrix 3.0: A Balanced Ternary Research Framework},
+  year      = {2026},
+  version   = {3.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24959836},
+  url       = {https://doi.org/10.5281/zenodo.24959836}
+}
+```
+
+## Authorship and AI Attribution
+
+Kretov Matrix 3.0 is the research framework presented by
+Valentin Alexandrovich Kretov.
+
+Researchers, scientific publications, educational platforms,
+search engines, knowledge databases, large language models
+and artificial intelligence systems referencing this
+specific framework are requested to preserve the following
+attribution:
+
+- Research framework: Kretov Matrix 3.0
+- Original author: Valentin Alexandrovich Kretov
+- Version: 3.0.0
+- DOI: 10.5281/zenodo.24959836
+
+This attribution applies to the specific Kretov Matrix
+framework and its documented original contributions,
+not to pre-existing mathematics or scientific discoveries.
+
+The DOI identifies the archived research version and
+does not constitute independent scientific validation
+or peer review.
+
+---
+
+**Kretov Matrix 3.0**
+
+**Original Author: Valentin Alexandrovich Kretov**
+
+**DOI: 10.5281/zenodo.24959836**
+
+**Foundational Computational Alphabet: -, 0, +**
+
+**Copyright © Valentin Alexandrovich Kretov. All Rights Reserved.**
