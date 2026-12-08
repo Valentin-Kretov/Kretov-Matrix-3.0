@@ -855,3 +855,96 @@ Copyright © 2026 Valentin Alexandrovich Kretov.
 **Compression — Infinite Fullness — Expansion**
 
 **− | 0∞ | +**
+
+
+
+## Author's Foundational Clarification: The Absolute
+
+**Theory:** Kretov Matrix 3.0  
+**Original author:** Valentin Alexandrovich Kretov  
+**ORCID:** https://orcid.org/0009-0008-8133-6169
+
+### The Primordial Ternary Principle
+
+The fundamental symbolic basis of Kretov Matrix 3.0 is:
+
+$$
+\mathbb{T}_{\infty} = \{-, 0_{\infty}, +\}
+$$
+
+The symbols minus and plus represent undefined opposites.
+
+Neither polarity possesses an intrinsic physical, philosophical, qualitative, or quantitative definition at the primordial ontological level.
+
+Compression and expansion, as well as other complementary phenomena, are possible domain-specific interpretations of these primordial opposites rather than their fundamental definitions.
+
+### The Absolute Center
+
+The central state $0_{\infty}$ represents the indivisible Absolute.
+
+It is simultaneously 100% of everything and 100% of nothing.
+
+$$
+0_{\infty} \equiv
+\text{100% Everything}
+\equiv
+\text{100% Nothing}
+\equiv
+\text{The Absolute}
+$$
+
+This identity is an ontological postulate of Kretov Matrix 3.0, not an equality between ordinary numerical quantities.
+
+Everything and Nothing are not two independent components, complementary percentages, separate substances, or opposing states within the Absolute.
+
+They are inseparable expressions of the same indivisible Absolute.
+
+The Absolute must not be reduced to an empty numerical zero, a midpoint between independent quantities, or a predefined physical substance.
+
+### Resonance and Invariance
+
+According to the original resonance algebra:
+
+$$
+(-)\oplus(+)=0_{\infty}
+$$
+
+$$
+(+)\oplus(-)=0_{\infty}
+$$
+
+$$
+0_{\infty}\oplus0_{\infty}=0_{\infty}
+$$
+
+Under primordial inversion:
+
+$$
+I_{\Delta}(-)=+
+$$
+
+$$
+I_{\Delta}(+) = -
+$$
+
+$$
+I_{\Delta}(0_{\infty})=0_{\infty}
+$$
+
+The polarities are exchanged, while the Absolute remains invariant.
+
+### Fractal Identity
+
+The central states of all recursive levels are interpreted within the foundational ontology as manifestations of the same indivisible Absolute.
+
+Increasing structural complexity does not imply multiplication or division of the Absolute itself.
+
+### Methodological Requirement
+
+All internal mathematical derivations must preserve the original ternary symbolic basis and use exact balanced ternary arithmetic wherever numerical representation is required.
+
+No arbitrary fitting coefficients or additional assumptions may be introduced solely to force agreement with expected results.
+
+Ontological postulates, mathematical consequences, computational representations, and empirical predictions must remain explicitly distinguishable.
+
+This section records the original author's clarification of the foundational meaning of the Absolute and the primordial opposites in Kretov Matrix 3.0.
