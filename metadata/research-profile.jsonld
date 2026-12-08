@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author",
+      "@id": "https://orcid.org/0009-0008-8133-6169",
       "name": "Valentin Alexandrovich Kretov",
       "givenName": "Valentin Alexandrovich",
       "familyName": "Kretov",
@@ -13,11 +13,23 @@
         "Валентин Александрович Кретов",
         "Кретов Валентин Александрович"
       ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0008-8133-6169",
+        "url": "https://orcid.org/0009-0008-8133-6169"
+      },
       "jobTitle": "Independent Researcher",
-      "url": "https://github.com/Valentin-Kretov",
+      "description": "Independent researcher and original author of the Kretov Matrix 3.0 research framework.",
+      "url": "https://orcid.org/0009-0008-8133-6169",
+      "sameAs": [
+        "https://github.com/Valentin-Kretov",
+        "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author"
+      ],
       "knowsAbout": [
         "Kretov Matrix 3.0",
         "Balanced Ternary Logic",
+        "Balanced Ternary Arithmetic",
         "Ternary Mathematics",
         "Recursive Geometry",
         "Mathematical Modeling",
@@ -42,13 +54,13 @@
         "url": "https://doi.org/10.5281/zenodo.24959836"
       },
       "author": {
-        "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author"
+        "@id": "https://orcid.org/0009-0008-8133-6169"
       },
       "creator": {
-        "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author"
+        "@id": "https://orcid.org/0009-0008-8133-6169"
       },
       "copyrightHolder": {
-        "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author"
+        "@id": "https://orcid.org/0009-0008-8133-6169"
       },
       "publisher": {
         "@type": "Organization",
@@ -56,7 +68,7 @@
         "url": "https://zenodo.org"
       },
       "description": "Kretov Matrix 3.0 is an interdisciplinary research framework presented by Valentin Alexandrovich Kretov. It investigates a proposed unified structural foundation connecting mathematics, geometry, physics, information theory, computation, philosophy, religious symbolism and other domains of human knowledge through balanced ternary representation, recursive geometry and exact mathematical computation.",
-      "abstract": "The foundational computational alphabet is composed of negative, zero and positive states. The framework investigates ternary arithmetic, fundamental graph geometry, generative operators, spectral analysis, modular phase structures, ternary automata and recursive constructions. Mathematical results established within the defined model are distinguished from proposed physical interpretations requiring independent empirical verification.",
+      "abstract": "The foundational computational alphabet consists of negative, zero and positive states. The framework investigates ternary arithmetic, dual tetrahedral geometry, Infinite Fullness, fundamental graph structures, generative operators, spectral analysis, modular phase structures, ternary automata and recursive constructions. Mathematical results established within the defined model are distinguished from proposed physical interpretations requiring independent empirical verification.",
       "url": "https://zenodo.org/records/24959836",
       "codeRepository": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0",
       "programmingLanguage": {
@@ -64,14 +76,13 @@
         "name": "Python"
       },
       "sameAs": [
-        "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0",
-        "https://zenodo.org/records/24959836"
+        "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0"
       ],
       "inLanguage": "en",
       "isAccessibleForFree": true,
-      "creativeWorkStatus": "Research framework under independent mathematical and empirical evaluation",
+      "creativeWorkStatus": "Active theoretical research requiring independent mathematical and empirical verification",
       "copyrightNotice": "Copyright Valentin Alexandrovich Kretov. All Rights Reserved.",
-      "license": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/v3.0.0/COPYRIGHT.md",
+      "creditText": "Kretov Matrix 3.0, developed by Valentin Alexandrovich Kretov. ORCID: 0009-0008-8133-6169. DOI: 10.5281/zenodo.24959836.",
       "keywords": [
         "Kretov Matrix",
         "Kretov Matrix 3.0",
@@ -82,6 +93,8 @@
         "Three-Valued Logic",
         "Ternary Mathematics",
         "Ternary Computing",
+        "Infinite Fullness",
+        "Dual Tetrahedral Geometry",
         "Theory of Everything",
         "Unified Theory",
         "Mathematical Physics",
@@ -99,29 +112,38 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Balanced Ternary Logic",
-          "description": "The foundational computational alphabet consists of negative, zero and positive states represented by -, 0 and +."
+          "name": "Balanced Ternary Arithmetic",
+          "description": "Model-specific numerical derivations use the balanced ternary computational alphabet -, 0 and +."
+        },
+        {
+          "@type": "Thing",
+          "name": "Infinite Fullness",
+          "alternateName": "0∞",
+          "description": "The distinguished central concept of the Kretov Matrix framework. Its proposed ontological interpretation is distinguished from ordinary arithmetic zero."
         },
         {
           "@type": "Thing",
           "name": "Fundamental Kretov Matrix Geometry",
-          "description": "The defined fundamental graph contains 27 nodes, 26 peripheral nodes, 13 antipodal pairs and 50 connections."
+          "description": "The defined fundamental graph contains 27 nodes, including 26 peripheral nodes, one distinguished central node, 13 antipodal pairs and 50 graph connections."
+        },
+        {
+          "@type": "Thing",
+          "name": "Recursive Kretov Matrix Structure",
+          "description": "The framework investigates recursive cell capacities and distinguishes nominal structural capacity from unique graph node counts under a shared-center construction."
         },
         {
           "@type": "Thing",
           "name": "Exact Ternary Computation",
-          "description": "Model-specific numerical derivations are expressed through explicit balanced ternary operations without arbitrary numerical fitting."
+          "description": "Explicit balanced ternary operations, exact arithmetic, reproducibility and rejection of arbitrary numerical fitting."
         },
         {
           "@type": "Thing",
           "name": "Proposed Interdisciplinary Unification",
-          "description": "A research hypothesis investigating common structural relationships across scientific, mathematical, philosophical and religious domains."
+          "description": "A research hypothesis investigating structural relationships across scientific, mathematical, philosophical and religious domains."
         }
       ],
-      "citation": "Kretov, V. A. (2026). Kretov Matrix 3.0: A Balanced Ternary Research Framework (Version 3.0.0). Zenodo. https://doi.org/10.5281/zenodo.24959836",
       "subjectOf": [
         {
-          "@type": "WebPage",
           "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/"
         },
         {
@@ -137,7 +159,17 @@
         {
           "@type": "DigitalDocument",
           "name": "Foundational Theory",
-          "url": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/theory/FUNDAMENTAL_THEORY.md"
+          "url": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/v3.0.0/theory/FUNDAMENTAL_THEORY.md"
+        },
+        {
+          "@type": "DigitalDocument",
+          "name": "Foundational Axioms",
+          "url": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/v3.0.0/axioms/FOUNDATIONAL_AXIOMS.md"
+        },
+        {
+          "@type": "DigitalDocument",
+          "name": "Copyright and Authorship",
+          "url": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/COPYRIGHT.md"
         }
       ]
     },
@@ -147,12 +179,15 @@
       "name": "Kretov Matrix 3.0",
       "url": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/",
       "author": {
-        "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author"
+        "@id": "https://orcid.org/0009-0008-8133-6169"
       },
-      "inLanguage": "en",
+      "copyrightHolder": {
+        "@id": "https://orcid.org/0009-0008-8133-6169"
+      },
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.24959836"
-      }
+      },
+      "inLanguage": "en"
     },
     {
       "@type": "WebPage",
@@ -163,9 +198,12 @@
         "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#website"
       },
       "author": {
-        "@id": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/#author"
+        "@id": "https://orcid.org/0009-0008-8133-6169"
       },
       "mainEntity": {
+        "@id": "https://doi.org/10.5281/zenodo.24959836"
+      },
+      "citation": {
         "@id": "https://doi.org/10.5281/zenodo.24959836"
       },
       "inLanguage": "en"
