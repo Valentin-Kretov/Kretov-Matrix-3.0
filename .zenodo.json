@@ -1,0 +1,43 @@
+{
+  "title": "Kretov Matrix 3.0: A Balanced Ternary Dual-Tetrahedral Research Framework",
+  "version": "3.0.0",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Kretov, Valentin Alexandrovich"
+    }
+  ],
+  "description": "<p>Kretov Matrix 3.0 is an independent interdisciplinary research framework proposed by Valentin Alexandrovich Kretov.</p><p>The framework investigates a unified description of mathematics, geometry, physical phenomena, information, philosophy, and religious concepts through a foundational ternary architecture.</p><p>The mathematical model is based on two centrally inverted tetrahedra, a 27-node geometric cell, a distinguished central state, and the balanced ternary alphabet of negative, neutral, and positive states.</p><p>The repository contains foundational axioms, exact balanced ternary arithmetic, graph geometry, generative operators, exact spectral analysis, cyclotomic phase interactions, cellular automata, recursive common-center topology, and proposed relations for fundamental physical constants.</p><p>Numerical calculations are implemented using explicit balanced ternary integer and rational arithmetic without floating-point approximations or automated parameter fitting.</p><p>The project distinguishes formal mathematical results, computationally reproducible observations, author-proposed physical hypotheses, and philosophical interpretations. Empirical validation and independent scientific review remain open research objectives.</p>",
+  "keywords": [
+    "Kretov Matrix",
+    "Kretov Matrix 3.0",
+    "Valentin Alexandrovich Kretov",
+    "balanced ternary",
+    "ternary logic",
+    "ternary arithmetic",
+    "ternary algebra",
+    "three-valued logic",
+    "dual tetrahedron",
+    "star tetrahedron",
+    "27-node geometry",
+    "discrete geometry",
+    "graph theory",
+    "spectral graph theory",
+    "generative operator",
+    "cyclotomic phase",
+    "cellular automata",
+    "fractal topology",
+    "recursive geometry",
+    "mathematical physics",
+    "fundamental constants",
+    "unification hypothesis",
+    "theory of everything",
+    "information theory",
+    "philosophy of science",
+    "reproducible research",
+    "computational mathematics",
+    "exact arithmetic"
+  ],
+  "language": "eng",
+  "access_right": "open"
+}
