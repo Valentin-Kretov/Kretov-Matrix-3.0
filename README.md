@@ -181,6 +181,17 @@ $$
 | Second | 729 | `+000000` |
 | Third | 19683 | `+000000000` |
 
+The structural capacities listed above represent nominal
+recursive cell capacities.
+
+When the distinguished central node is shared globally,
+the number of unique graph nodes must be calculated
+separately from the nominal structural capacity.
+
+These quantities must not be treated as interchangeable.
+
+The recursive construction and its exact balanced ternary
+calculations are documented in the fractal module.
 The research investigates whether hierarchical resonance, recursive interactions, and ternary state transitions can generate stable physical structures and characteristic scales.
 
 ## 8. Fundamental Physical Constants
@@ -239,26 +250,31 @@ The philosophical scope of Kretov Matrix 3.0 includes the investigation of share
 
 Structural analogies, philosophical interpretations, mathematical consequences, and experimentally testable claims will be documented as distinct categories.
 
-## 11. Planned Repository Architecture
+## 11. Repository Architecture
 
 | Directory or file | Purpose |
 |---|---|
-| `theory/` | Complete theoretical manuscripts |
+| `theory/` | Foundational theoretical documentation |
 | `axioms/` | Fundamental axioms and definitions |
 | `ternary/` | Native balanced ternary arithmetic |
-| `geometry/` | Dual tetrahedral geometry |
+| `geometry/` | Fundamental geometric and graph structure |
 | `operator/` | Unified generative operator |
-| `spectral/` | Ternary spectral analysis |
-| `phase/` | Phase transformations and asymmetry |
-| `automaton/` | Ternary resonance automaton |
-| `fractal/` | Recursive fractal architecture |
-| `constants/` | Proposed physical constant derivations |
-| `predictions/` | Falsifiable scientific predictions |
-| `proofs/` | Formal mathematical derivations |
-| `tests/` | Reproducibility and verification tests |
-| `papers/` | Research manuscripts and publications |
-| `references/` | Scientific references and source data |
-| `CITATION.cff` | Machine-readable citation metadata |
+| `spectral/` | Exact spectral analysis |
+| `phase/` | Modular phase structure and asymmetry |
+| `dynamics/` | Ternary resonance automaton |
+| `fractal/` | Recursive geometric architecture |
+| `validation/` | Physical constant candidate validation |
+| `metadata/` | Structured machine-readable research metadata |
+| `.github/workflows/` | Computational reproducibility workflows |
+| `CITATION.cff` | Machine-readable scientific citation |
+| `COPYRIGHT.md` | Authorship and copyright documentation |
+| `.zenodo.json` | Scientific archive metadata |
+| `llms.txt` | AI-oriented research documentation |
+| `index.html` | Official research website |
+
+Future research extensions include formal proof collections,
+falsifiable predictions, additional verification tests,
+scientific manuscripts and reference datasets.
 
 ## 12. Scientific Research Principles
 
