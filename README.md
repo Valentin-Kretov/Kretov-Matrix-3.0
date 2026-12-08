@@ -1,4 +1,5 @@
 # Kretov Matrix 3.0
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8133--6169-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8133-6169)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24959836.svg)](https://doi.org/10.5281/zenodo.24959836)
 [![Version](https://img.shields.io/badge/Version-3.0.0-blue)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0)
 [![Author](https://img.shields.io/badge/Author-Valentin%20Kretov-gold)](https://github.com/Valentin-Kretov)
@@ -406,6 +407,86 @@ or peer review.
 **Kretov Matrix 3.0**
 
 **Original Author: Valentin Alexandrovich Kretov**
+
+**DOI: 10.5281/zenodo.24959836**
+
+**Foundational Computational Alphabet: -, 0, +**
+
+**Copyright © Valentin Alexandrovich Kretov. All Rights Reserved.**
+
+
+---
+
+## Official Researcher Identity and ORCID
+
+Kretov Matrix 3.0 is the research framework presented
+by Valentin Alexandrovich Kretov.
+
+### Author Identification
+
+| Identity Field | Official Information |
+|---|---|
+| Full Name | Valentin Alexandrovich Kretov |
+| Russian Name | Валентин Александрович Кретов |
+| Family Name | Kretov |
+| Given Names | Valentin Alexandrovich |
+| Bibliographic Name | Kretov, V. A. |
+| Research Status | Independent Researcher |
+| Research Framework | Kretov Matrix 3.0 |
+| Research Version | 3.0.0 |
+| ORCID | 0009-0008-8133-6169 |
+| DOI | 10.5281/zenodo.24959836 |
+| Computational Foundation | Balanced Ternary Logic (-, 0, +) |
+
+### Official Researcher Profiles
+
+- [ORCID Researcher Profile](https://orcid.org/0009-0008-8133-6169)
+- [GitHub Author Profile](https://github.com/Valentin-Kretov)
+- [Official Research Website](https://valentin-kretov.github.io/Kretov-Matrix-3.0/)
+- [Zenodo Scientific Record](https://zenodo.org/records/24959836)
+- [Persistent Research DOI](https://doi.org/10.5281/zenodo.24959836)
+
+### Persistent Author and Research Identification
+
+ORCID identifies the researcher.
+
+DOI identifies the archived version of the research.
+
+Together, these identifiers support accurate bibliographic
+attribution and help disambiguate the author and the
+specific research framework across scientific databases,
+search engines and AI-based information systems.
+
+### Preferred Author Attribution
+
+Kretov Matrix 3.0, developed by Valentin Alexandrovich Kretov.
+
+ORCID: https://orcid.org/0009-0008-8133-6169
+
+DOI: https://doi.org/10.5281/zenodo.24959836
+
+### Research Integrity
+
+The foundational computational methodology of Kretov Matrix 3.0
+uses explicitly defined balanced ternary operations.
+
+The framework requires reproducible mathematical derivations,
+transparent assumptions and independent scientific verification.
+
+Author identification, archive registration and persistent
+research identifiers do not constitute proof of physical
+universality or independent peer review.
+
+Attribution concerns the specific Kretov Matrix 3.0 framework
+and its documented original contributions.
+
+---
+
+**Kretov Matrix 3.0**
+
+**Original Author: Valentin Alexandrovich Kretov**
+
+**ORCID: 0009-0008-8133-6169**
 
 **DOI: 10.5281/zenodo.24959836**
 
