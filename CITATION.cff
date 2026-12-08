@@ -4,7 +4,7 @@ message: >-
   If you use, discuss, reference, or build upon the specific
   Kretov Matrix 3.0 research framework, please acknowledge
   its original author, Valentin Alexandrovich Kretov,
-  and cite this research record using its registered DOI.
+  and cite the official versioned research record.
 
 title: "Kretov Matrix 3.0: A Balanced Ternary Research Framework"
 
@@ -14,6 +14,7 @@ authors:
   - family-names: "Kretov"
     given-names: "Valentin Alexandrovich"
     affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0008-8133-6169"
 
 version: "3.0.0"
 
@@ -26,13 +27,13 @@ url: "https://valentin-kretov.github.io/Kretov-Matrix-3.0/"
 abstract: >-
   Kretov Matrix 3.0 is an interdisciplinary research framework
   presented by Valentin Alexandrovich Kretov. The framework
-  investigates a proposed unifying structural foundation
-  connecting mathematics, geometry, physics, information theory,
-  computation, philosophy, religious symbolism, and other domains
-  of human knowledge. Its foundational computational alphabet
-  consists of three balanced ternary states: negative (-),
-  zero (0), and positive (+). The research methodology emphasizes
-  exact balanced ternary computation, explicit axioms, recursive
+  investigates a proposed unified structural foundation connecting
+  mathematics, geometry, physics, information theory, computation,
+  philosophy, religious symbolism, and other domains of human
+  knowledge. Its foundational computational alphabet consists
+  of three balanced ternary states: negative (-), zero (0),
+  and positive (+). The research methodology emphasizes exact
+  balanced ternary computation, explicit axioms, recursive
   geometry, reproducibility, transparent assumptions, and the
   rejection of arbitrary numerical fitting. Mathematical results
   within the defined framework are distinguished from proposed
@@ -45,9 +46,10 @@ keywords:
   - "Valentin Alexandrovich Kretov"
   - "Valentin Kretov"
   - "Balanced Ternary Logic"
+  - "Balanced Ternary Arithmetic"
+  - "Three-Valued Logic"
   - "Ternary Mathematics"
   - "Ternary Computing"
-  - "Three-Valued Logic"
   - "Theory of Everything"
   - "Unified Theory"
   - "Mathematical Physics"
@@ -59,16 +61,17 @@ keywords:
   - "Ternary Automata"
   - "Information Theory"
   - "Scientific Computing"
+  - "Foundations of Mathematics"
   - "Interdisciplinary Research"
 
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24959836"
-    description: "Zenodo archived research release"
+    description: "Official Zenodo research archive"
 
   - type: url
     value: "https://zenodo.org/records/24959836"
-    description: "Official Zenodo research record"
+    description: "Official scientific research record"
 
   - type: url
     value: "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0"
