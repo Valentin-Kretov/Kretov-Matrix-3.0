@@ -523,3 +523,7 @@ To reproduce the finite-state checks, run the following command from the reposit
 ```sh
 python3 verify_kretov_results.py
 ```
+
+### Cite this research release
+
+Kretov, Valentin Alexandrovich (2026). *Kretov Matrix 3.0: A Balanced Ternary Dual-Tetrahedral Research Framework* (Version 3.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25094881
