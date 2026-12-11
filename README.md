@@ -509,3 +509,17 @@ and its documented original contributions.
 **Foundational Computational Alphabet: -, 0, +**
 
 **Copyright © Valentin Alexandrovich Kretov. All Rights Reserved.**
+
+
+## Mathematical results and verification
+
+Kretov Matrix 3.0 is a theoretical framework developed by Valentin Alexandrovich Kretov. For the two ternary transition rules examined in the report, one tetrahedral coordinate of the current state exactly reproduces the resonance of the preceding state.
+
+- [Read the research report](./Kretov_Matrix_Research_Results.md)
+- [View the verification script](./verify_kretov_results.py)
+
+To reproduce the finite-state checks, run the following command from the repository root with Python 3:
+
+```sh
+python3 verify_kretov_results.py
+```
