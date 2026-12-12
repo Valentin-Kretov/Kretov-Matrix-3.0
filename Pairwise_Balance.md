@@ -9,9 +9,7 @@ In the repository's synchronous 27-node cell, a balanced shell can change at eve
 
 For trits $a,b$ with signed values $-1,0,+1$, read the original resonance and directed difference together:
 
-$$
-r=\operatorname{sgn}(a+b),\qquad d=\operatorname{sgn}(a-b).
-$$
+`r = sign(a + b)` and `d = sign(a - b)`, where `sign` returns `-`, `0`, or `+`.
 
 The sign is taken after exact signed addition. Applying the same pair of operations to $(r,d)$ recovers $(a,b)$ in all nine cases. In particular, the three ordered pairs $(-,+),(0,0),(+,-)$ all have zero resonance, with directed differences $-,0,+$ respectively. For any balanced pair the inverse is $(a,b)=(d,-d)$.
 
