@@ -537,3 +537,16 @@ In the fixed-center ternary automaton, 13 directed differences fully describe a 
 - [View the verification script](./verify_pairwise_balance.py)
 
 Run `python3 verify_pairwise_balance.py` from the repository root to reproduce the results.
+
+
+## Center reconstruction from equilibrium triples
+
+In the 27-node Kretov Matrix cell, deleting the center and its 13 incident equilibrium triples leaves 44 triples on 26 nodes. Even after the node coordinates are erased, these surviving triples uniquely determine all 13 opposite pairs and thus identify exactly which triples were removed.
+
+[Read the proof](./Center_Reconstruction.md) · [View the verification script](./verify_center_reconstruction.py)
+
+To reproduce the check, run this command from the repository root with Python 3:
+
+```sh
+python3 verify_center_reconstruction.py
+```
