@@ -527,3 +527,13 @@ python3 verify_kretov_results.py
 ### Cite this research release
 
 Kretov, Valentin Alexandrovich (2026). *Kretov Matrix 3.0: A Balanced Ternary Dual-Tetrahedral Research Framework* (Version 3.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25094881
+
+
+### Pairwise balance and dynamics of the 13-pair shell
+
+In the fixed-center ternary automaton, 13 directed differences fully describe a pairwise-balanced shell. An exhaustive check of all 1,594,323 balanced configurations found 61 fixed configurations and 1,830 distinct two-cycles. Every balanced configuration reaches one of these regimes within five steps.
+
+- [Read the research note](./Pairwise_Balance.md)
+- [View the verification script](./verify_pairwise_balance.py)
+
+Run `python3 verify_pairwise_balance.py` from the repository root to reproduce the results.
