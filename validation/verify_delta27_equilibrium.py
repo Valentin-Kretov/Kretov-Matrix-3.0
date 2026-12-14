@@ -45,6 +45,62 @@ def check(condition, message):
         raise AssertionError(message)
 
 
+def dot(x, y):
+    total = "0"
+    for a, b in zip(x, y):
+        total = add(total, multiply(a, b))
+    return total[-1]
+
+
+def scaled(trit, x):
+    return "".join(multiply(trit, a) for a in x)
+
+
+def flag_generators(p):
+    # Adapt a basis to the axis p and the plane perpendicular to p.
+    b = next(x for x in NODES if dot(p, x) == "0" and x not in (ZERO, p, opposite(p)))
+    c = next(x for x in NODES if dot(p, x) != "0")
+    basis = {
+        (i, j, k): field_sum(field_sum(scaled(i, p), scaled(j, b)), scaled(k, c))
+        for i, j, k in product(DIGITS, repeat=3)
+    }
+    upper = {x: basis[add(i, j)[-1], j, k] for (i, j, k), x in basis.items()}
+    lower_index = {x: basis[i, add(j, k)[-1], k] for (i, j, k), x in basis.items()}
+    return upper, lower_index
+
+
+def line_orbit(start, generators):
+    reached = {start}
+    pending = [start]
+    while pending:
+        line = pending.pop()
+        for transform in generators:
+            image = frozenset(transform[x] for x in line)
+            if image not in reached:
+                reached.add(image)
+                pending.append(image)
+    return reached
+
+
+def verify_switching(lines, equilibrium, central):
+    axes = [p for p in NODES if "0" not in p and p.startswith("+")]
+    modes = {p: flag_generators(p) for p in axes}
+    outer = lines - central
+    shell = equilibrium - central
+    for p, q in combinations(axes, 2):
+        generators = modes[p] + modes[q]
+        check(line_orbit(next(iter(central)), generators) == central, "central orbit")
+        check(line_orbit(next(iter(shell)), generators) == outer, "outer orbit")
+
+    q = "++-"
+    before = ("+00", "-++", "0--")
+    after = tuple(field_sum(x, scaled(dot(q, x), q)) for x in before)
+    check(frozenset(before) in shell and frozenset(after) in outer - shell,
+          "one-step loss of exact balance")
+    print("All six mode pairs verified. Outer / balanced / carry counts (balanced ternary):",
+          count(outer), count(shell), count(outer - shell))
+
+
 def verify():
     shell_nodes = set(NODES) - {ZERO}
     for x in NODES:
@@ -65,6 +121,8 @@ def verify():
           "opposite pairs")
     sizes = tuple(count(group) for group in (lines, equilibrium, central, equilibrium - central))
     check(sizes == ("+++00", "+-0+0", "+++", "+--0-"), "triple counts")
+
+    verify_switching(lines, equilibrium, central)
 
     outcomes = {}
     for x, y in product(NODES, repeat=2):
