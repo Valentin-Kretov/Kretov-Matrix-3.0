@@ -27,6 +27,22 @@ For the entry-time calculation start with E₀ and R₀, the fixed sets of the t
 
 For each fixed background i, count the initial edge words and rest words converging to its corresponding halves under the two-step maps. Denote these counts by aᵢ and bᵢ. Exactly aᵢbᵢ full assignments reach fixed background i. Assignments with two different eventual labels reach the cycle determined by those labels. For the zero background the two factors are 7 and 13.
 
+## Extinction is decided in one tick
+
+Let y = T(x). If T(y) is the zero shell, then Ay = 0. By symmetry of the shell adjacency matrix,
+
+    0 = xᵀAy = (Ax)ᵀy = −Σᵥ |(Ax)ᵥ|.
+
+Thus Ax = 0 and y was already zero. Applying this implication backwards rules out any first arrival at zero after tick one. The initial local criterion is exact: eventual extinction occurs precisely when every shell node has neighbor sum zero in the initial snapshot. The center stays clamped throughout.
+
+The verifier also counts the one-step preimages directly: seven edge words and thirteen rest words can independently give zero on the opposite half. Among their 91 combinations, one starts at zero and the remaining 90 first reach zero at tick one.
+
+## The largest basins
+
+Rank outcomes by the number of full initial shell assignments that eventually reach them. Two fixed states tie for the largest fixed-state basin: the 12 edge nodes have one common nonzero sign and the other 14 nodes have the opposite sign. Each attracts 156,178 × 1,446,661 = 225,936,621,658 assignments.
+
+The unique largest cycle alternates between the all-plus shell and the all-minus shell. Its two underlying fixed labels are the two fixed states above. For distinct fixed labels i and j, the cycle basin has size aᵢbⱼ + aⱼbᵢ. Global sign symmetry makes the two terms equal for the winning pair, giving 451,873,243,316 assignments. The verifier checks this maximum and its uniqueness over all unordered pairs.
+
 ## Reproduce
 
 From the repository root, with Python 3 and NumPy installed, run:

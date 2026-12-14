@@ -64,6 +64,29 @@ def main():
     zero_id = (len(g) - 1) // 2
     zero_sizes = int(e_sizes[zero_id]), int(r_sizes[zero_id])
     assert zero_sizes == (7, 13)
+    zero_rest = (len(f) - 1) // 2
+    one_tick_sizes = int(np.count_nonzero(g == zero_rest)), int(np.count_nonzero(f == zero_id))
+    assert one_tick_sizes == zero_sizes
+    assert (g[zero_id], f[zero_rest]) == (zero_rest, zero_id)
+
+    # Uniform edge words determine the two opposite bipartite fixed states.
+    polar = np.array([0, len(g) - 1])
+    assert np.array_equal(g[polar], [len(f) - 1, 0])
+    fixed_ids = np.flatnonzero(twice == edge_ids)
+    fixed_basins = e_sizes[fixed_ids] * r_sizes[fixed_ids]
+    assert np.array_equal(fixed_ids[fixed_basins == fixed_basins.max()], polar)
+    assert np.all(e_sizes[polar] == 156178) and np.all(r_sizes[polar] == 1446661)
+    largest_cycle = 451873243316
+    maximizers = []
+    for k, i in enumerate(fixed_ids[:-1]):
+        others = fixed_ids[k+1:]
+        basins = e_sizes[i] * r_sizes[others] + e_sizes[others] * r_sizes[i]
+        assert np.all(basins <= largest_cycle)
+        maximizers.extend((i, j) for j in others[basins == largest_cycle])
+    assert maximizers == [tuple(polar)]
+    print("Zero-shell first entries at ticks 0, 1, and later:", 1, 90, 0)
+    print("Largest fixed basin (two tied):", int(fixed_basins.max()))
+    print("Unique largest two-cycle basin:", largest_cycle)
     assert (cycles, stationary_basin, total - stationary_basin) == (
         2857245, 468038123339, 2073827704990)
     print("Fixed states and two-cycles:", fixed, cycles)
