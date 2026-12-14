@@ -88,6 +88,55 @@ of lines are compatible with loss of exact balance in a single step.
 The theorem states reachability under switching; it assumes no physical
 law specifying when a switch occurs.
 
+## Reconstructing a mode from ternary carries
+
+Here a mode is the order-27 unitriangular group associated with a flag
+(an axis contained in a plane). We use all 52 flags in this section.
+A line is fixed *as a set* if a transformation can permute its three
+addresses but leaves their set unchanged.
+
+**Theorem.** Each of the 104 outer lines produces a carry in exactly three of
+the 13 probe directions. Those directions determine a unique flag. The
+group of that flag fixes exactly two outer lines as sets: the observed line
+and its opposite. The sign of any one of the three carries distinguishes them.
+
+**Probe.** Choose an oriented representative r of each direction. For the
+three addresses z of the line, read the balanced representatives of r · z
+in the field and then add the three readings with exact carries. The sum is
+zero or one of the balanced words `+0` and `-0`. Reversing r reverses the
+carry sign and leaves the set of detecting directions unchanged.
+
+**From readings to a flag.** Write the outer line as x plus the span of d.
+The vectors x and d are independent. If r · d is nonzero, the readings are
+three different trits and have exact sum zero. Four directions satisfy
+r · d = 0. For these, all three readings equal r · x. Just one of the four,
+denoted m, also annihilates x. The other three give the carries. This gives
+the fraction 3/13 for a uniformly chosen probe direction on each outer line.
+
+Any two detecting directions span the plane perpendicular to d, recovering
+its normal axis d. The missing fourth direction m then recovers the plane
+P perpendicular to m. P contains both x and d. Its three lines parallel to
+d are the central line and the opposite outer pair. Conversely this pair
+has opposite signed readings on each detecting direction. With known probe
+orientations even two signed hits suffice: the two equations r · z = sign(r)
+and s · z = sign(s), where sign denotes the measured carry sign, intersect
+in precisely the three addresses of the observed line.
+
+**From a flag to its fixed lines.** Use coordinates (i,j,k) adapted to d and
+P. The mode acts by (i,j,k) ↦ (i+u j+v k, j+w k, k), with u,v,w free field
+elements. The only direction invariant under every such shear is the first
+axis: a vector with nonzero k can acquire a non-collinear first-axis
+increment, and so can a vector with k zero and j nonzero. A fixed affine
+line must therefore be parallel to d. When k is nonzero, varying w moves
+that line. When k is zero, j stays fixed; j equal to plus or minus gives
+exactly two fixed outer lines. This proves the reverse identification.
+
+Each axis belongs to four planes, giving 13 × 4 flags. The verifier compares
+the pair recovered by probes for every flag with the outer lines fixed by
+both of its generators. It also checks all 312 reconstructions from pairs of
+signed hits. This identifies the compatible mode within the stated family;
+observing a line alone does not establish that its transitions follow that mode.
+
 ## Reproduction
 
 Run the [exact verifier](validation/verify_delta27_equilibrium.py) from the repository root:
