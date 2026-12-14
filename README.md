@@ -550,3 +550,9 @@ To reproduce the check, run this command from the repository root with Python 3:
 ```sh
 python3 verify_center_reconstruction.py
 ```
+
+## Equilibrium triples and Delta(27)
+
+Coordinatewise addition modulo three and a noncommutative Delta(27) composition law generate the same 117 translated triples on the 27 cell addresses. Exact balanced-ternary equilibrium selects the same 44 shell triples under both laws. A four-action sequence distinguishes their predictions for the final state.
+
+[Read the proof](./Equilibrium_Triples_and_Delta27.md) · [View the exact verifier](./validation/verify_delta27_equilibrium.py)
