@@ -56,10 +56,10 @@ def scaled(trit, x):
     return "".join(multiply(trit, a) for a in x)
 
 
-def flag_generators(p):
-    # Adapt a basis to the axis p and the plane perpendicular to p.
-    b = next(x for x in NODES if dot(p, x) == "0" and x not in (ZERO, p, opposite(p)))
-    c = next(x for x in NODES if dot(p, x) != "0")
+def flag_generators(p, normal):
+    # Adapt a basis to the axis p in the plane with the given normal.
+    b = next(x for x in NODES if dot(normal, x) == "0" and x not in (ZERO, p, opposite(p)))
+    c = next(x for x in NODES if dot(normal, x) != "0")
     basis = {
         (i, j, k): field_sum(field_sum(scaled(i, p), scaled(j, b)), scaled(k, c))
         for i, j, k in product(DIGITS, repeat=3)
@@ -84,7 +84,7 @@ def line_orbit(start, generators):
 
 def verify_switching(lines, equilibrium, central):
     axes = [p for p in NODES if "0" not in p and p.startswith("+")]
-    modes = {p: flag_generators(p) for p in axes}
+    modes = {p: flag_generators(p, p) for p in axes}
     outer = lines - central
     shell = equilibrium - central
     for p, q in combinations(axes, 2):
@@ -99,6 +99,40 @@ def verify_switching(lines, equilibrium, central):
           "one-step loss of exact balance")
     print("All six mode pairs verified. Outer / balanced / carry counts (balanced ternary):",
           count(outer), count(shell), count(outer - shell))
+
+
+def verify_carry_reconstruction(outer):
+    directions = [x for x in NODES if x != ZERO and x < opposite(x)]
+    observed = {}
+    for line in outer:
+        hits = {}
+        for r in directions:
+            a, b, c = (dot(r, x) for x in line)
+            total = add(add(a, b), c)
+            if total != "0":
+                check(total in ("+0", "-0"), "unexpected carry")
+                hits[r] = total[0]
+        check(count(hits) == "+0", "carry support size")
+        axis, = (d for d in directions if all(dot(r, d) == "0" for r in hits))
+        normal, = (r for r in directions if dot(r, axis) == "0" and r not in hits)
+        observed.setdefault((axis, normal), set()).add(line)
+
+        for r, s in combinations(hits, 2):
+            recovered = frozenset(x for x in NODES
+                                  if dot(r, x) == hits[r] and dot(s, x) == hits[s])
+            check(recovered == line, "signed probes failed to recover the line")
+
+    flags = {(d, m) for d in directions for m in directions if dot(d, m) == "0"}
+    check(set(observed) == flags, "unobserved or spurious flag")
+    for d, m in flags:
+        pair = observed[d, m]
+        line = next(iter(pair))
+        check(pair == {line, frozenset(opposite(x) for x in line)}, "opposite lines")
+        generators = flag_generators(d, m)
+        fixed = {t for t in outer
+                 if all(frozenset(g[x] for x in t) == t for g in generators)}
+        check(fixed == pair, "carry pair differs from generator-fixed lines")
+    print("Carry reconstruction verified for every outer line and every flag.")
 
 
 def verify():
@@ -123,6 +157,7 @@ def verify():
     check(sizes == ("+++00", "+-0+0", "+++", "+--0-"), "triple counts")
 
     verify_switching(lines, equilibrium, central)
+    verify_carry_reconstruction(lines - central)
 
     outcomes = {}
     for x, y in product(NODES, repeat=2):
