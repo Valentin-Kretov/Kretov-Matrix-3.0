@@ -556,3 +556,17 @@ python3 verify_center_reconstruction.py
 Coordinatewise addition modulo three and a noncommutative Delta(27) composition law generate the same 117 translated triples on the 27 cell addresses. Exact balanced-ternary equilibrium selects the same 44 shell triples under both laws. A four-action sequence distinguishes their predictions for the final state.
 
 [Read the proof](./Equilibrium_Triples_and_Delta27.md) · [View the exact verifier](./validation/verify_delta27_equilibrium.py)
+
+
+## Shell records and probe response
+
+In Valentin Alexandrovich Kretov's 27-node model, a pair of sign-reversed probes recovers the free probe trit at every site for 120 admissible launch states per oriented source. The calculations use the synchronous update with the numerical center fixed at zero. The result identifies a source in a finite automaton. A physical law of gravitational acceleration remains open.
+
+| Research result | Reproducible checks |
+|---|---|
+| [Memory after both drives stop and the reversal of arrival order](validation/Autonomous_Shell_Trace.md) | [Autonomous trace](validation/verify_autonomous_trace.py) and [arrival order](validation/verify_relational_arrivals.py) |
+| [Trajectories of free defects and limits on persistent support](validation/Free_Defect_Trajectories.md) | [Defect verifier](validation/verify_free_defects.py) |
+| [Response of stable probes by distance from the writing pair](validation/Stable_Probe_Response.md) | [Profile verifier](validation/verify_shell_profile_response.py) |
+| [Separating the probe and its source from signed readings](validation/Signed_Probe_and_Source.md) | [Signed-response verifier](validation/verify_signed_shell_response.py) |
+
+Each note gives the command to reproduce its result from the repository root.
