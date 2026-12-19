@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When do two ternary readings reveal the source? | Kretov Matrix 3.0</title>
+  <meta name="description" content="A reproducible Kretov Matrix 3.0 experiment by Valentin Alexandrovich Kretov. Two trials recover the probe in all 720 allowed cases and its source orientation in 696.">
+  <meta name="author" content="Valentin Alexandrovich Kretov">
+  <link rel="canonical" href="https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html">
+  <link rel="author" href="https://orcid.org/0009-0008-8133-6169">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="When do two ternary readings reveal the source?">
+  <meta property="og:description" content="A reproducible Kretov Matrix 3.0 experiment by Valentin Alexandrovich Kretov. Two trials recover the probe in all 720 allowed cases and its source orientation in 696.">
+  <meta property="og:url" content="https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "When do two ternary readings reveal the source?",
+  "url": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html",
+  "author": {
+    "@type": "Person",
+    "name": "Valentin Alexandrovich Kretov",
+    "@id": "https://orcid.org/0009-0008-8133-6169",
+    "url": "https://orcid.org/0009-0008-8133-6169"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Kretov Matrix 3.0",
+    "url": "https://valentin-kretov.github.io/Kretov-Matrix-3.0/"
+  },
+  "inLanguage": "en",
+  "citation": "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/6b8f54cf2fce32363cdae76f454181e1ee6d48e3/validation/Signed_Probe_and_Source.md",
+  "description": "A reproducible Kretov Matrix 3.0 experiment by Valentin Alexandrovich Kretov. Two trials recover the probe in all 720 allowed cases and its source orientation in 696."
+}
+  </script>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 1.1rem/1.65 system-ui, sans-serif; max-width: 46rem; margin: auto; padding: 2rem 1.25rem 4rem; }
+    h1 { line-height: 1.18; margin-bottom: .4rem; }
+    h2 { font-size: 1.3rem; margin: 2rem 0 .4rem; }
+    p { margin: .6rem 0; }
+    pre { overflow-x: auto; border: 1px solid currentColor; padding: .8rem 1rem; font-size: .9rem; }
+    a { text-underline-offset: .15em; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Project"><a href="./">Kretov Matrix 3.0</a></nav>
+  <main>
+    <h1>When do two ternary readings reveal the source?</h1>
+    <p>Research framework by <a href="https://orcid.org/0009-0008-8133-6169">Valentin Alexandrovich Kretov</a>.</p>
+    <p>Suppose you read a cell after two things have influenced it. One is a pattern you placed there, called the probe. The other is a source that writes opposite signs at two sites. Can you tell from the readings which source was active and what the original pattern was?</p>
+    <h2>The experiment</h2>
+    <p>The cell has 27 labelled sites and a center fixed at zero. Choose one of six source orientations. Write the source before each of two updates. At release, read the whole cell. Repeat the experiment with the same source, timing and initial probe pattern, reversing only the signs of the probe. Call the two resulting readings at each site <var>A</var> and <var>C</var>.</p>
+    <p>Each site can hold minus, zero or plus. At each site, take the sign of <var>A − C</var> to recover the original probe trit. For example, when the first reading is zero and the second is plus, this gives minus. The sign of <var>A + C</var> supplies a second pattern to compare with the six source templates.</p>
+    <h2>What the check establishes</h2>
+    <p>For each orientation the experiment admits 120 nonzero, recurrent, antipodally balanced probe snapshots with zero at both source sites in both free phases. Across all <strong>720</strong> allowed combinations, the difference recovers the probe every time. The paired readings also identify the source orientation in <strong>696</strong> cases. For the other <strong>24</strong>, four probe patterns each give exactly the same readings for all six orientations. An observer with these readings cannot tell those orientations apart.</p>
+    <p>The count exhausts the specified preparations. It is a result about what can be recovered in this automaton under this two-trial protocol.</p>
+    <h2>Repeat the experiment</h2>
+    <p>Use Python 3.9 or later with assertions enabled. These commands select the precise revision used in the note.</p>
+    <pre><code>git clone https://github.com/Valentin-Kretov/Kretov-Matrix-3.0.git
+cd Kretov-Matrix-3.0
+git checkout 6b8f54cf2fce32363cdae76f454181e1ee6d48e3
+python -m validation.verify_signed_shell_response</code></pre>
+    <p><a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/6b8f54cf2fce32363cdae76f454181e1ee6d48e3/validation/Signed_Probe_and_Source.md">Read the proof and its four exceptions</a> · <a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/6b8f54cf2fce32363cdae76f454181e1ee6d48e3/validation/verify_signed_shell_response.py">Inspect the Python verifier</a></p>
+    <h2>Cite this result</h2>
+    <p>Kretov, Valentin Alexandrovich. <cite>Separating a probe and its source from paired ternary readings.</cite> Kretov Matrix 3.0. <a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/6b8f54cf2fce32363cdae76f454181e1ee6d48e3/validation/Signed_Probe_and_Source.md">Source revision 6b8f54c</a>. <a href="https://orcid.org/0009-0008-8133-6169">ORCID 0009-0008-8133-6169</a>.</p>
+  </main>
+</body>
+</html>

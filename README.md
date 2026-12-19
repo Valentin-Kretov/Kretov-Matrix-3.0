@@ -14,6 +14,8 @@
 
 **Status:** Active theoretical research and mathematical formalization.
 
+[Reproduce the two-reading experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In 720 allowed source and probe combinations, the paired ternary readings recover the probe every time and identify the source orientation in 696 cases.
+
 ---
 
 ## Abstract

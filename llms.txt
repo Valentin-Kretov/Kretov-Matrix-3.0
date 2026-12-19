@@ -30,6 +30,10 @@
 - [Official Research Website](https://valentin-kretov.github.io/Kretov-Matrix-3.0/): Public research presentation.
 - [Author GitHub Profile](https://github.com/Valentin-Kretov): Author profile.
 
+## Reproducible result in the current repository
+
+- [Paired ternary readings](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In the stated two-trial protocol the probe is recovered in all 720 allowed cases and the source orientation in 696. The page links to the fixed source revision and its Python verifier. Cite the linked research note for this result.
+
 ## Foundational Computational Principle
 
 The foundational numerical alphabet is:
