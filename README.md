@@ -12,7 +12,7 @@
 
 **Research designation:** Kretov Matrix 3.0 — The 26 + 0∞ Framework
 
-**Status:** Active theoretical research and mathematical formalization.
+**Status:** Active theoretical research and mathematical formalization. [Milestone v3.1](#milestone-v31) · [Open Problems](#open-problems)
 
 [Reproduce the two-reading experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In 720 allowed source and probe combinations, the paired ternary readings recover the probe every time and identify the source orientation in 696 cases.
 
@@ -33,6 +33,38 @@ The foundational geometric structure consists of two opposing tetrahedra organiz
 The research program investigates whether fundamental physical constants, particle generations, interactions, spacetime, consciousness, and cosmological phenomena can be derived from this common ternary architecture.
 
 Its broader philosophical objective is to explore structural relationships between natural science, mathematics, philosophy, and religious traditions within a unified conceptual framework.
+
+## Milestone v3.1
+
+Valentin Alexandrovich Kretov’s equilibrium axiom assigns the symbol $0_{\infty}$ to Infinite Fullness. The experiments begin with a narrower question about a labelled address. When a trit reads zero, what do its neighbors contribute? Following those contributions across a junction leads to a rhythm, a record of a collision, and a test of what another cell can read. At large scales the observable becomes the time at which a disturbance first arrives. Each result below specifies its update rule and its observable.
+
+### 1. Hidden balance at a shared boundary
+
+Two cells sharing a pinned numerical center and six intersection sites have 837 antipodally balanced fixed configurations. When the six sites are separated, both cells change on the next tick in 138 cases. In 90 of those 138, at least one neutral intersection receives nonzero opposite contributions from the two cells. Inputs of $+2$ and $-2$ illustrate how a zero reading can conceal a balance that separation exposes. This gives an operational meaning to hidden balance within the model. [Shared-intersection verifier](./verify_shared_intersections.py)
+
+### 2. From balance to rhythm and causal response
+
+Reversing the sign of both cells’ contributions at the junction changes how that balance responds to a perturbation. Starting from the original fixed configurations, 96 of 38,502 single antipodal-pair edits reach a four-tick cycle. The count of 96 refers to launches. The full balanced state space under this rule contains 7,020 distinct four-cycles. On a documented cycle, editing one edge in cell A leaves the private sites of B unchanged after one tick and changes an edge in B after two. This comparison establishes transmission on that orbit. [Directed-junction verifier](./verify_directed_junction.py)
+
+### 3. What a collision leaves in the field
+
+In 96 of 288 four-cell chain preparations, impulses from opposite ends meet at the central junction. Relative to the unperturbed run, one port distinguishes “at least one impulse” at tick 4 (OR) and “exactly one” at tick 6 (XOR). Each impulse alone sustains a four-cycle. With both launches, the *entire chain* matches the unperturbed trajectory at tick 9 and at every later tick. The two timed readings preserve a distinction that the final field has erased. [Wave-chain verifier](./verify_wave_chain.py)
+
+### 4. The observer as a coupled receiver
+
+The observer in this experiment is a receiver with a specified port and reading time. Replaying a recorded source and reference signal at its inputs gives OR in 192 of 1,536 settings. Joining the source, reference generator and receiver into an autonomous 13-cell network gives XNOR (equal inputs) in 192 of 1,536 settings, with a recurring four-tick rhythm as the active output. Holding the reference port at its initial trit reproduces the complete output trace in each startup comparison. How the receiver is connected and prepared therefore matters even when the initial reference value suffices. [Carrier verifier](./verify_wave_carrier.py) · [Branch and cascade controls](./verify_branch_cascade.py)
+
+### 5. From a local switching threshold to a macroscopic front
+
+For one periodic network of dual-tetrahedral cells, the baseline negative-sign update gives an exact continuum equation for the **first-arrival time** $T$ on a quiet background. A turn through a cell costs four ticks and a straight passage costs six. The resulting anisotropic eikonal equation $H(\nabla T)=1$ retains this directional difference at large scales. A single simulation on 6,859 cells matched the predicted arrivals through tick 60. On the same network the same pulse disappears in one tick on a polarized background. Each affected edge receives an input of magnitude two, and changing one port cannot reverse its sign. Both backgrounds have zero density of opposed intercell contributions of magnitude two. The local switching threshold explains their different responses. An identification with physical inertia remains open. [Continuum proof](./Continuum_Front_and_Compensation.md) · [Front verifier](./verify_continuum_front.py)
+
+Run any linked Python verifier from the repository root with Python 3.9 or later and assertions enabled.
+
+## Open Problems
+
+- **Lorentzian geometry and gravity.** Find a sector whose measured field has an isotropic long-wavelength limit with a Lorentzian propagation cone. To connect it to Einstein gravity, derive an evolution law for the metric and its coupling to sources. The first-arrival front in this milestone is polyhedral.
+- **Particle generations.** Specify the proposed three representations of $\Delta(27)$, explain why the model selects them, and derive an independently testable correspondence with the three observed particle generations. The established group action concerns the cell’s addresses. [Algebraic result](./Equilibrium_Triples_and_Delta27.md)
+- **Universal computation.** Construct a repeatable interface through which the output of one interaction drives the next, then prove that a scalable family of networks can simulate a universal computing system. The finite readouts above supply concrete tests for such a construction.
 
 ## 1. Fundamental Ternary Principle
 
