@@ -12,7 +12,7 @@
 
 **Research designation:** Kretov Matrix 3.0 — The 26 + 0∞ Framework
 
-**Status:** Active theoretical research and mathematical formalization. [Milestone v3.1](#milestone-v31) · [Open Problems](#open-problems)
+**Status:** Active theoretical research and mathematical formalization. [Milestone v3.1](#milestone-v31) · [Analytical audit v3.2](#analytical-audit-v32) · [Open Problems](#open-problems)
 
 [Reproduce the two-reading experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In 720 allowed source and probe combinations, the paired ternary readings recover the probe every time and identify the source orientation in 696 cases.
 
@@ -60,10 +60,21 @@ For one periodic network of dual-tetrahedral cells, the baseline negative-sign u
 
 Run any linked Python verifier from the repository root with Python 3.9 or later and assertions enabled.
 
+## Analytical audit v3.2
+
+The v3.2 audit completes the computational stage begun in v3.1. It connects a measurable clock period and the geometry of the six ports to two conditional results.
+
+- On an oscillator branch with $P=2\tau+4$, a linear increase in delay with polarized-site density gives the exact calibrated rate $P_0/P=(1+\kappa\rho)^{-1}$. Interpreting this rate as proper time for a stationary clock gives one metric component under the stated calibration. Other delays in the same recorded preparation select a different period.
+- Assigning unit labels to the six ports, zero to the other 21 sites, and equal quadratic weights to all addresses gives a unique real minimizer of $2/9$. The published dynamical Lyapunov function contains no such phase. Applying the minimizer to lepton masses requires an independent relation between the two descriptions.
+
+The audit also checks directional averages, the Koide identity under its parametrization, the proposed three terms for inverse alpha, and the obstruction to implementing Toffoli with delay and affine routing alone. All checks use exact rational arithmetic without new graph searches. [Analytical proofs and assumptions](./Analytical_Audit_v3.2.md) · [Executable checks](./verify_open_problems_closure.py)
+
 ## Open Problems
 
+The v3.2 audit leaves three research questions open.
+
 - **Lorentzian geometry and gravity.** Find a sector whose measured field has an isotropic long-wavelength limit with a Lorentzian propagation cone. To connect it to Einstein gravity, derive an evolution law for the metric and its coupling to sources. The first-arrival front in this milestone is polyhedral.
-- **Particle generations.** Specify the proposed three representations of $\Delta(27)$, explain why the model selects them, and derive an independently testable correspondence with the three observed particle generations. The established group action concerns the cell’s addresses. [Algebraic result](./Equilibrium_Triples_and_Delta27.md)
+- **Particle generations.** Explain why the cell dynamics would select a particular triplet of $\Delta(27)$ and derive a testable correspondence with the three observed particle generations. The established group action concerns the cell’s addresses. [Algebraic result](./Equilibrium_Triples_and_Delta27.md)
 - **Universal computation.** Construct a repeatable interface through which the output of one interaction drives the next, then prove that a scalable family of networks can simulate a universal computing system. The finite readouts above supply concrete tests for such a construction.
 
 ## 1. Fundamental Ternary Principle
