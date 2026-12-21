@@ -14,6 +14,8 @@
 
 **Status:** Active theoretical research and mathematical formalization. [Milestone v3.1](#milestone-v31) · [Analytical audit v3.2](#analytical-audit-v32) · [Open Problems](#open-problems)
 
+**Core 3.0 benchmark freeze.** Run `python -B verify_all.py` from the repository root (Python 3.10+). The clocked 13-cell regenerator composes two AND stages for all 64 launch preparations. For the oriented-port class operator, the squared spectral gap is exactly $2/9$. [Derivations and benchmark scope](./CORE_3_0.md) · [Reference output](./validation/active_center/core_results.txt) · [Research index and companion projects](./RESEARCH_INDEX.md) · [Citation](./CITATION.cff)
+
 [Active-center and delayed-wave audit](./validation/active_center/README.md). Across all 28,080 phases of 7,020 four-tick cycles, a balanced shell keeps a freely updating center at zero. After a single central perturbation, each of the six neighboring centers activates at tick two in exactly 36/65 of the tested phases. A separate two-input experiment reproduces a wave-encoded AND gate with a two-tick delay and a specified initial memory. The audit includes the code, control runs, and limits of both results.
 
 [Reproduce the two-reading experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In 720 allowed source and probe combinations, the paired ternary readings recover the probe every time and identify the source orientation in 696 cases.
@@ -73,11 +75,11 @@ The audit also checks directional averages, the Koide identity under its paramet
 
 ## Open Problems
 
-The v3.2 audit leaves three research questions open.
+The v3.2 audit identified three research questions. The [core benchmark freeze](./CORE_3_0.md) resolves the specified one-shot AND composition and the spectrum of one oriented class operator. The broader questions concern the following mechanisms.
 
 - **Lorentzian geometry and gravity.** Find a sector whose measured field has an isotropic long-wavelength limit with a Lorentzian propagation cone. To connect it to Einstein gravity, derive an evolution law for the metric and its coupling to sources. The first-arrival front in this milestone is polyhedral.
 - **Particle generations.** Explain why the cell dynamics would select a particular triplet of $\Delta(27)$ and derive a testable correspondence with the three observed particle generations. The established group action concerns the cell’s addresses. [Algebraic result](./Equilibrium_Triples_and_Delta27.md)
-- **Universal computation.** Construct a repeatable interface through which the output of one interaction drives the next, then prove that a scalable family of networks can simulate a universal computing system. The finite readouts above supply concrete tests for such a construction.
+- **Universal computation.** Extend the clocked, one-shot AND cascade to a scalable instruction set with signal routing, reusable preparation and a proof of universal computation.
 
 ## 1. Fundamental Ternary Principle
 

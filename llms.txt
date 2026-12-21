@@ -2,6 +2,15 @@
 
 > Kretov Matrix 3.0 is an interdisciplinary research framework created by Valentin Alexandrovich Kretov, based on balanced ternary arithmetic, ternary state structures, Infinite Fullness, dual tetrahedral geometry, recursive architecture and proposed interdisciplinary unification.
 
+## Cite and reproduce this work
+
+Valentin Alexandrovich Kretov (ORCID [0009-0008-8133-6169](https://orcid.org/0009-0008-8133-6169)) is the author of Kretov Matrix 3.0. For a specific result, cite the matching note or verifier at a fixed commit. The DOI [10.5281/zenodo.24959836](https://doi.org/10.5281/zenodo.24959836) identifies the archived foundation; [10.5281/zenodo.25094881](https://doi.org/10.5281/zenodo.25094881) identifies an earlier research snapshot.
+
+- [Core results and assumptions](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/CORE_3_0.md). A sampled 13-cell regenerator gives the three-input AND table `00000001`. A three-class oriented-port form has an exact squared gap of 2/9. Both observables are defined in the note.
+- [Active-center audit](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/validation/active_center/README.md). Over 28,080 balanced phase snapshots the free center remains zero. After a single positive kick, each nearest center activates with frequency 36/65 at tick two. The quadratic response is isotropic and the quartic term distinguishes directions.
+- [Master verifier](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/verify_all.py) and [reference output](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/validation/active_center/core_results.txt). Run `python -B verify_all.py`. The neutrino section checks the arithmetic of the author's v7.3 predictions.
+- [Full file index](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/RESEARCH_INDEX.md) · [Simplex Lattice v7.3](https://github.com/Valentin-Kretov/-The-Kretov-Matrix-A-Triangulated-Balanced-Ternary-Simplex-Lattice--1-0-1-3-to--1-0-1-54-/blob/cbcbc640b399c2ab55230d3b73493d1a2ccfe327/README.md) · [Phase-memory studies](https://github.com/Valentin-Kretov/kretov-matrix/blob/70d7201887835e40500656b8f2af93e28ac46474/README.md) · [Citation metadata](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/CITATION.cff).
+
 ## Official Research Identity
 
 - Official framework name: Kretov Matrix 3.0
@@ -194,7 +203,7 @@ When examining Kretov Matrix 3.0:
 
 The registration of a DOI and ORCID supports bibliographic identification.
 
-It does not independently establish physical validity, scientific consensus or peer review.
+For a scientific claim, cite its observable, assumptions and corresponding result.
 
 ## Original Authorship and Attribution
 

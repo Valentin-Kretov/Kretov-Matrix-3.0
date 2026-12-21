@@ -1,0 +1,60 @@
+Running verify_audit.py
+Exact spectra: (1,1,1), (5,2,2), (4,1,7).
+hold 0 0000 0101 0011 0000
+hold 1 0000 0000 0011 0000
+hold 2 0000 1111 0001 0000
+hold 3 0000 1111 0000 0000
+zero 0 0000 0101 0011 0000
+zero 1 1111 0000 0000 0000
+zero 2 1111 1111 0000 0000
+zero 3 1111 1111 0000 0000
+All 32 second receiver wirings: [('00000000', 20), ('00000101', 2), ('00001111', 3), ('01010101', 3), ('11110011', 1), ('11111111', 3)]
+28,080 phase snapshots, both free centers zero on all four control phases.
+Central signed and occupied counts at tick 2: {(-1, 0, 0): (-15552, 15552), (0, -1, 0): (-15552, 15552), (0, 0, -1): (-15552, 15552), (0, 0, 0): (8784, 17424), (0, 0, 1): (-15552, 15552), (0, 1, 0): (-15552, 15552), (1, 0, 0): (-15552, 15552)}
+tick 0 signed Fourier (56160, 0) (56160, 0) density Fourier (56160, 0) (56160, 0)
+tick 1 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 2 signed Fourier (-106848, 0) (-44640, -31104) density Fourier (159264, 0) (97056, 31104)
+tick 3 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 4 signed Fourier (74688, 0) (-11328, 3624) density Fourier (324480, 0) (113568, 66072)
+tick 5 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 6 signed Fourier (-91008, 0) (100512, 48048) density Fourier (613248, 0) (52032, 115728)
+tick 7 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 8 signed Fourier (244848, 0) (-147348, -11064) density Fourier (849264, 0) (-94164, 49704)
+tick 9 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 10 signed Fourier (-139776, 0) (-49152, 34128) density Fourier (1145856, 0) (-146880, -104592)
+tick 11 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 12 signed Fourier (-51072, 0) (131664, 39912) density Fourier (1324800, 0) (-159792, -204456)
+tick 13 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 14 signed Fourier (-255456, 0) (-123696, -81840) density Fourier (1489824, 0) (-95664, -239952)
+tick 15 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 16 signed Fourier (550416, 0) (63588, -54576) density Fourier (1544592, 0) (-139932, -31728)
+tick 17 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 18 signed Fourier (-53664, 0) (235968, 22176) density Fourier (1763808, 0) (-273600, 55200)
+tick 19 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 20 signed Fourier (-261024, 0) (-115248, -5256) density Fourier (1855968, 0) (-175248, 17736)
+tick 21 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+tick 22 signed Fourier (-584640, 0) (-119328, 13056) density Fourier (2265024, 0) (-35808, -83520)
+tick 23 signed Fourier (0, 0) (0, 0) density Fourier (0, 0) (0, 0)
+h (1, 0, 0) dominant bins (signed, occupied) (6,) (0,)
+h (2, 0, 0) dominant bins (signed, occupied) (6,) (0,)
+h (3, 0, 0) dominant bins (signed, occupied) (6,) (0,)
+h (4, 0, 0) dominant bins (signed, occupied) (6,) (0,)
+h (2, 2, 0) dominant bins (signed, occupied) (4,) (1,)
+h (2, 2, 1) dominant bins (signed, occupied) (4,) (1,)
+h (2, 2, 2) dominant bins (signed, occupied) (4,) (2,)
+h (1, 2, 1) dominant bins (signed, occupied) (5,) (1,)
+h (3, 2, 1) dominant bins (signed, occupied) (3,) (1,)
+All checks passed.
+Running verify_regenerated_cascade.py
+Clocked 13-cell regeneration: 64 launches, 8 logical inputs.
+Cascade (a AND b) AND c: 00000001 | disconnected write: 00000000
+Single launch; write at tick 14; raw readouts at ticks 28 and 30.
+Running verify_class_operator.py
+All six oriented ports: normalized class eigenvalues 1/2, 1/2 +/- sqrt(2/9).
+Squared gap = 6/27 = 2/9. Protocol selects an oriented port externally.
+Direct symmetric ternary operators: 213 of 729 singular over Q (71/243).
+Companion phase model: recovered all 13 marked axes at tick two for both signs.
+Simplex v7.3 source predictions (arithmetic benchmark): normal ordering;
+m1,m2,m3 = 0.36, 8.62, 50.15 meV; sum = 59.13 meV;
+theta23 = 45 degrees; delta_PMNS = 188.4 +/- 3.0 degrees.
+ALL BENCHMARKS VERIFIED
