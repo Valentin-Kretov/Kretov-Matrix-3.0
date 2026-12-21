@@ -14,6 +14,8 @@
 
 **Status:** Active theoretical research and mathematical formalization. [Milestone v3.1](#milestone-v31) · [Analytical audit v3.2](#analytical-audit-v32) · [Open Problems](#open-problems)
 
+[Active-center and delayed-wave audit](./validation/active_center/README.md). Across all 28,080 phases of 7,020 four-tick cycles, a balanced shell keeps a freely updating center at zero. After a single central perturbation, each of the six neighboring centers activates at tick two in exactly 36/65 of the tested phases. A separate two-input experiment reproduces a wave-encoded AND gate with a two-tick delay and a specified initial memory. The audit includes the code, control runs, and limits of both results.
+
 [Reproduce the two-reading experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In 720 allowed source and probe combinations, the paired ternary readings recover the probe every time and identify the source orientation in 696 cases.
 
 ---
