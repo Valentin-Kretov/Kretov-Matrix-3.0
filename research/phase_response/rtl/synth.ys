@@ -1,0 +1,8 @@
+read_verilog -sv kretov_npu_cell.sv
+proc
+select -assert-none t:$mul t:$dlatch
+synth -top kretov_npu_cell -noabc
+check -assert
+select -assert-none t:$mul t:$dlatch
+select -assert-count 54 t:$_SDFFE_PP0P_
+stat
