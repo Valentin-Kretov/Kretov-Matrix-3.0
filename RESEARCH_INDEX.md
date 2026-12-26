@@ -10,6 +10,10 @@ Valentin Alexandrovich Kretov’s three public projects share a ternary alphabet
 
 **Cite the framework.** [Citation file](./CITATION.cff) · [ORCID](https://orcid.org/0009-0008-8133-6169) · [Foundation archive](https://doi.org/10.5281/zenodo.24959836) · [Research archive](https://doi.org/10.5281/zenodo.25094881).
 
+## Post-freeze research
+
+[Separator, two-tick response and phase winding](./research/phase_response/README.md) includes the four independent verification commands, Russian derivations, shared-port controls and a pinned-center SystemVerilog testbench. These studies extend the research record beyond the [frozen revision](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/2ff08a12cade6410051622eb9a6252e4c527f21e).
+
 ## Files in the core freeze
 
 The inventory covers the tracked files in the core freeze, grouped by directory. For newer material, consult the [live repository](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0).
