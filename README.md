@@ -1,4 +1,13 @@
 # Kretov Matrix 3.0
+
+**[Азбука](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html) · [Башня](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/atlas.html) · [3D](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Три кутрита](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [ИИ Ω](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/) · [§§30–47](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/research/continuation/)**
+
+[![Kretov Matrix 3.0 • 27 sites, 54 links, 13 pairs](atlas.svg)](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html)
+
+**Three choices on each of three axes give 27 addresses.** Pair opposite addresses and a single center remains. This is the local cell of [K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice). Start with the [balance experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html), then turn the cell in 3D.
+
+**[English guide](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/guide-en.html) · [3D cell](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Qutrit lab / RU](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [PyTorch Ω](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/) · [Reproduce §§30–47](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/research/continuation/)**
+
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8133--6169-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8133-6169)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24959836.svg)](https://doi.org/10.5281/zenodo.24959836)
 [![Version](https://img.shields.io/badge/Version-3.0.0-blue)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0)
