@@ -1,5 +1,8 @@
 # Kretov Matrix research index
 
+[Axis of Fullness · interactive demo in Russian](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/axis.html) · [§§48–51 · 30 → 72 → 27](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/AXIS.md)
+
+
 Valentin Alexandrovich Kretov’s three public projects share a ternary alphabet. Each study specifies its own geometry, update rule and observable. The links below identify the source of each result.
 
 | Project | Entry point | What to reproduce |

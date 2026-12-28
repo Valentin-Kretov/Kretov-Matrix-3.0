@@ -1,5 +1,10 @@
 # Kretov Matrix 3.0
 
+In K-SCSL, self-awareness is interpreted as the axis of Fullness 0∞ across dimensions. The observer and the observed are inside one lattice. All four cube diagonals and all 13 pairs of opposite directions share the same center.
+
+[Axis of Fullness · interactive demo in Russian](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/axis.html) · [§§48–51 · 30 → 72 → 27](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/AXIS.md) · [Ноль и 13 пар](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/axis.html) · [Native ternary test](verify_fullness.py)
+
+
 **[Азбука](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html) · [Башня](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/atlas.html) · [3D](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Три кутрита](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [ИИ Ω](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/) · [§§30–47](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/research/continuation/)**
 
 [![Kretov Matrix 3.0 • 27 sites, 54 links, 13 pairs](atlas.svg)](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html)
