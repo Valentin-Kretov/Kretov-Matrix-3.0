@@ -1,3 +1,4 @@
+#include <utility>
 #include <sys/mman.h>
 #include "engine.hpp"
 #include "ring.hpp"
@@ -187,7 +188,7 @@ void respond(int fd,const BPE& b,const Model& m,bool& started){
     if(expert)require(last.size()<=32768);
     require(expert || analysis || mode=="generate" || mode=="numeric" || mode=="python");
     if(mode=="generate")prompt+="assistant: ";
-    else prompt=move(context);
+    else prompt=std::move(context);
     if(mode=="python")prompt+=last;
     auto limit=get("max_completion_tokens");
     if(!limit)limit=get("max_tokens");
@@ -301,7 +302,7 @@ void serve(int port,const BPE& b,const Model& m){
     int listener=socket(AF_INET,SOCK_STREAM,0);require(listener>=0);
     int one=1;setsockopt(listener,SOL_SOCKET,SO_REUSEADDR,&one,sizeof one);
     sockaddr_in addr{};addr.sin_family=AF_INET;addr.sin_port=htons(port);addr.sin_addr.s_addr=htonl(INADDR_LOOPBACK);
-    require(bind(listener,(sockaddr*)&addr,sizeof addr)==0 && listen(listener,16)==0);
+    require(::bind(listener,reinterpret_cast<sockaddr*>(&addr),static_cast<socklen_t>(sizeof addr))==0 && listen(listener,16)==0);
     cerr<<"127.0.0.1:"<<port<<endl;
 #ifdef __linux__
     int events=epoll_create1(EPOLL_CLOEXEC);require(events>=0);
