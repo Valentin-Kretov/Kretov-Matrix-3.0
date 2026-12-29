@@ -1,4 +1,5 @@
 #pragma once
+#include <utility>
 #include "reservoir.hpp"
 struct Lexicon{
     using Row=vector<pair<Id,uint32_t>>;
@@ -94,7 +95,7 @@ Tokens free_body(const M& m,const string& prompt,int cap,float temp,bool deep=tr
                 child.done=id==EOS;
                 if(!child.done)child.r.step(m.stack,id,id<V?m.bpe.words[id]:"?");
                 if(child.done && child.rank()>finished.rank())finished=child;
-                next.push_back(move(child));
+                next.push_back(std::move(child));
             }
         }
         if(!running)break;
