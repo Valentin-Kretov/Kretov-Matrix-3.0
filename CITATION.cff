@@ -1,84 +1,52 @@
-cff-version: "1.2.0"
-
-message: >-
-  If you use, discuss, reference, or build upon the specific
-  Kretov Matrix 3.0 research framework, please acknowledge
-  its original author, Valentin Alexandrovich Kretov,
-  and cite the official versioned research record.
-
-title: "Kretov Matrix 3.0: A Balanced Ternary Research Framework"
-
+cff-version: 1.2.0
+message: If you use, discuss, reference, or build upon the specific Kretov Matrix 3.0 research framework, please
+  acknowledge its original author, Valentin Alexandrovich Kretov, and cite the official versioned research record.
+title: 'Kretov Matrix 3.0: A Balanced Ternary Research Framework'
 type: software
-
 authors:
-  - family-names: "Kretov"
-    given-names: "Valentin Alexandrovich"
-    affiliation: "Independent Researcher"
-    orcid: "https://orcid.org/0009-0008-8133-6169"
-
-version: "3.0.0"
-
-doi: "10.5281/zenodo.24959836"
-
-repository-code: "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0"
-
-url: "https://valentin-kretov.github.io/Kretov-Matrix-3.0/"
-
-abstract: >-
-  Kretov Matrix 3.0 is an interdisciplinary research framework
-  presented by Valentin Alexandrovich Kretov. The framework
-  investigates a proposed unified structural foundation connecting
-  mathematics, geometry, physics, information theory, computation,
-  philosophy, religious symbolism, and other domains of human
-  knowledge. Its foundational computational alphabet consists
-  of three balanced ternary states: negative (-), zero (0),
-  and positive (+). The research methodology emphasizes exact
-  balanced ternary computation, explicit axioms, recursive
-  geometry, reproducibility, transparent assumptions, and the
-  rejection of arbitrary numerical fitting. Mathematical results
-  within the defined framework are distinguished from proposed
-  physical interpretations requiring independent empirical
-  verification.
-
+- family-names: Kretov
+  given-names: Valentin Alexandrovich
+  affiliation: Independent Researcher
+  orcid: https://orcid.org/0009-0008-8133-6169
+version: 3.0.0
+doi: 10.5281/zenodo.24959836
+repository-code: https://github.com/Valentin-Kretov/Kretov-Matrix-3.0
+url: https://valentin-kretov.github.io/Kretov-Matrix-3.0/
+abstract: Kretov Matrix 3.0 is a discrete model of the universe and a promising next-generation Theory of Everything
+  in Valentin Kretov’s research programme. Balanced Ternary, the 26 + 0∞ cell and Verified Computational Benchmarks.
+  Local core of K-SCSL. Primary monograph and computational reference — https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice
 keywords:
-  - "Kretov Matrix"
-  - "Kretov Matrix 3.0"
-  - "Valentin Alexandrovich Kretov"
-  - "Valentin Kretov"
-  - "Balanced Ternary Logic"
-  - "Balanced Ternary Arithmetic"
-  - "Three-Valued Logic"
-  - "Ternary Mathematics"
-  - "Ternary Computing"
-  - "Theory of Everything"
-  - "Unified Theory"
-  - "Mathematical Physics"
-  - "Recursive Geometry"
-  - "Fractal Geometry"
-  - "Graph Theory"
-  - "Spectral Analysis"
-  - "Exact Arithmetic"
-  - "Ternary Automata"
-  - "Information Theory"
-  - "Scientific Computing"
-  - "Foundations of Mathematics"
-  - "Interdisciplinary Research"
-
+- theory of everything
+- discrete universe
+- mathematical physics
+- quantum gravity
+- cosmology
+- fundamental constants
+- discrete geometry
+- simplex
+- k scsl
+- kretov matrix
+- balanced ternary
+- spectral graph theory
+- theoretical physics
+- valentin kretov
+- neutrino physics
+- exact arithmetic
+- rational arithmetic
+- python3
+- graph laplacian
+- reproducible research
 identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24959836"
-    description: "Official Zenodo research archive"
-
-  - type: url
-    value: "https://zenodo.org/records/24959836"
-    description: "Official scientific research record"
-
-  - type: url
-    value: "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0"
-    description: "Official versioned GitHub release"
-
-  - type: url
-    value: "https://valentin-kretov.github.io/Kretov-Matrix-3.0/"
-    description: "Official research website"
-
-license-url: "https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/COPYRIGHT.md"
+- type: doi
+  value: 10.5281/zenodo.24959836
+  description: Official Zenodo research archive
+- type: url
+  value: https://zenodo.org/records/24959836
+  description: Official scientific research record
+- type: url
+  value: https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0
+  description: Official versioned GitHub release
+- type: url
+  value: https://valentin-kretov.github.io/Kretov-Matrix-3.0/
+  description: Official research website
+license-url: https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/COPYRIGHT.md

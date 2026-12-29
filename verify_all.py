@@ -2,7 +2,7 @@
 
 Run: python -B verify_all.py (Python 3.10+). Every test must complete before
 the success line is printed. The neutrino benchmark checks transcription
-and arithmetic of the cited v7.3 predictions. Empirical tests are separate.
+and arithmetic of the 3D baseline and the K-SCSL 11D prediction. Empirical tests are separate.
 """
 from functools import lru_cache
 from itertools import product
@@ -78,9 +78,17 @@ def neutrino_report():
     assert (mid-light).n[0]==(heavy-mid).n[0]=='+'
     assert exact_decimal('68.4')+exact_decimal('120')==exact_decimal('188.4')
     assert exact_decimal('45')*exact_decimal('4')==exact_decimal('180')
-    print('Simplex v7.3 source predictions (arithmetic benchmark): normal ordering;')
+    # The 3D balance is the reference. K-SCSL relation 14 uses six ports over eleven dimensions.
+    half = exact_decimal("1") / exact_decimal("2")
+    sin2 = exact_decimal("6") / exact_decimal("11")
+    assert sin2 - half == exact_decimal("1") / exact_decimal("22")
+    assert (sin2 - exact_decimal("0.5454545")).n[0] == "+"
+    assert (exact_decimal("0.5454555") - sin2).n[0] == "+"
+    print("K-SCSL arithmetic benchmark: normal ordering;")
     print('m1,m2,m3 = 0.36, 8.62, 50.15 meV; sum = 59.13 meV;')
-    print('theta23 = 45 degrees; delta_PMNS = 188.4 +/- 3.0 degrees.')
+    print("Primary 11D: sin^2(theta23) = 6/11 ~ 0.545455 (upper octant, theta23 ~ 47.61 degrees).")
+    print("Zeroth-order 3D cell: sin^2(theta23) = 1/2 (45 degrees).")
+    print("delta_PMNS = 188.4 +/- 3.0 degrees.")
 
 def main():
     if not __debug__:

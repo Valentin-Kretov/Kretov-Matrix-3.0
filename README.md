@@ -1,99 +1,54 @@
-# Kretov Matrix 3.0
+# Kretov Matrix 3.0 · The 26 + 0∞ Framework
 
-In K-SCSL, self-awareness is interpreted as the axis of Fullness 0∞ across dimensions. The observer and the observed are inside one lattice. All four cube diagonals and all 13 pairs of opposite directions share the same center.
+[![DOI](https://img.shields.io/badge/Zenodo-24959836-175A80)](https://doi.org/10.5281/zenodo.24959836) [![ORCID](https://img.shields.io/badge/ORCID-Kretov-648400)](https://orcid.org/0009-0008-8133-6169) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) [![Benchmarks](https://img.shields.io/badge/Benchmarks-100%25%20of%20suite%20passed-007659)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/verify_all.py) [![Rights](https://img.shields.io/badge/Rights-Copyright-grey)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/COPYRIGHT.md)
 
-[Axis of Fullness · interactive demo in Russian](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/axis.html) · [§§48–51 · 30 → 72 → 27](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/AXIS.md) · [Ноль и 13 пар](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/axis.html) · [Native ternary test](verify_fullness.py)
+## Executive Summary · Матрица Кретова 3.0
 
+Valentin Alexandrovich Kretov describes his programme in these terms. **Kretov Matrix 3.0 is a discrete model of the universe and a promising next-generation Theory of Everything.** This repository implements its local balanced ternary cell. [K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) develops the geometry, [26 relations](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/RELATIONS.md) and [PLEROMA-27 Ω v13.1](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/pleroma).
 
-**[Азбука](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html) · [Башня](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/atlas.html) · [3D](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Три кутрита](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [ИИ Ω](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/) · [§§30–47](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/research/continuation/)**
+**One cell, two graphs.** Γ₂₇ has 8 corners, 12 edge sites, 6 ports and the center 0∞. Its 54 nearest-neighbor edges differ from the 351 edges of the complete simplex at D = 26. The K-SCSL tower connects 3D to 4D {2,2,2,2}, 8D octonions and E₈, an 11D supergravity analogy and the D = 26 closure. Its φ⁶ simulation tests numerical dynamics. Its physical targets include α⁻¹ = 137.036, H₀ = 67.4074 and 73.0247 km/s/Mpc, and a density scale of 3⁻²⁵⁶.
 
-[![Kretov Matrix 3.0 • 27 sites, 54 links, 13 pairs](atlas.svg)](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html)
+## Verified Computational Benchmarks & Experimental Predictions (2027–2030)
 
-**Three choices on each of three axes give 27 addresses.** Pair opposite addresses and a single center remains. This is the local cell of [K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice). Start with the [balance experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html), then turn the cell in 3D.
+[M · `python -B verify_all.py`](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/verify_all.py) — ALL BENCHMARKS VERIFIED · [K · `python -B verify.py`](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/verify.py) — 54 equilibrium rows, 351 cycles · [Γ₂₇ · 26 + 0∞, port gap² = 2/9](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/validation/active_center/verify_class_operator.py)
 
-**[English guide](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/guide-en.html) · [3D cell](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Qutrit lab / RU](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [PyTorch Ω](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/) · [Reproduce §§30–47](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/research/continuation/)**
+| # | Observable | Prediction or hypothesis | Test |
+|---|---|---|---|
+| 1 | Neutrino masses | Normal ordering · Σmν = 59.13 meV | M sums 0.36 + 8.62 + 50.15. Test ordering and absolute sum independently. |
+| 2 | Atmospheric mixing | Primary 11D prediction · sin²θ₂₃ = 6/11 ≈ 0.545455 · θ₂₃ ≈ 47.61° (upper octant) | M checks the ratio. Zeroth-order 3D cell without the 11D tower · 1/2 (45°). |
+| 3 | Leptonic CP | δ_PMNS = 188.4° ± 3.0° | M computes 68.4° + 120°. The width is specified. Compare circular intervals under the same phase convention. |
+| 4 | Particle content | Three fermion generations, no fourth sequential family, no local WIMP. Dark matter interpreted as a nonlocal E₆ ⊂ E₈ sector. | Test collider and direct detection claims separately. A null result constrains a mass and coupling range. |
+| 5 | Muon magnetic moment | Port fraction 6/26 in a model of g−2 | Specify aμ = (g−2)/2, reference calculation and uncertainty before comparison. The fraction alone gives no anomaly amplitude. |
+| 6 | CMB and photon propagation | Polarization features at 60° and 90°, dispersion above 10¹⁹ eV | Specify angular statistic, mask, trials correction and energy–delay law. Test the two signals independently. |
+| 7 | Early galaxy assembly | Rapid massive galaxy formation on an initial E₆ structure | Predict a number density above a fixed stellar mass and redshift, including survey selection, then compare with JWST counts. |
+| 8 | Quantum coherence | Longer central T₂ on a 27-qubit Γ₂₇ device with opposite modes | Compare center and matched controls under identical noise. (+2) + (−2) = 0 alone does not determine T₂. |
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8133--6169-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8133-6169)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24959836.svg)](https://doi.org/10.5281/zenodo.24959836)
-[![Version](https://img.shields.io/badge/Version-3.0.0-blue)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0)
-[![Author](https://img.shields.io/badge/Author-Valentin%20Kretov-gold)](https://github.com/Valentin-Kretov)
-[![Computational Foundation](https://img.shields.io/badge/Logic-Balanced%20Ternary-purple)](#research-methodology)
-[![Copyright](https://img.shields.io/badge/Copyright-All%20Rights%20Reserved-red)](COPYRIGHT.md)
+**θ₂₃ · normal ordering.** Six ports and eleven dimensions define the model ansatz. From 6/11 = 1/2 + 1/22 we obtain arcsin(√(6/11)) = 47.607954…°. [PDG 2026, p. 29](https://pdg.lbl.gov/2026/listings/rpp2026-list-neutrino-mixing.pdf#page=29) gives 0.533 ± 0.018. The prediction is 0.69 quoted standard errors above the central value. [NuFIT 6.0, Table 1](https://arxiv.org/pdf/2410.05380#page=8) gives two best fits, 0.561 and 0.470, with 3σ ranges 0.430–0.596 and 0.435–0.585. Both ranges include the prediction and the baseline. This comparison does not select an octant.
 
-### A Proposed Theory of Everything Based on Balanced Ternary Logic, Infinite Fullness, and Dual Tetrahedral Geometry
+## Quick Verification · Быстрая проверка
 
-**Founder and author:** Valentin Alexandrovich Kretov
+```bash
+git clone https://github.com/Valentin-Kretov/Kretov-Matrix-3.0.git
+cd Kretov-Matrix-3.0
+python -B verify_all.py
+python -B validation/active_center/verify_class_operator.py
+```
 
-**Research designation:** Kretov Matrix 3.0 — The 26 + 0∞ Framework
+Python 3.10+ · first command after changing directories ends with `ALL BENCHMARKS VERIFIED`. The 13-cell AND cascade covers eight inputs and 64 launches. The port check concerns a reduced operator with adjacent gap √(2/9). The combinatorial Laplacian of Γ₂₇ has gap 1. Exact arithmetic in the discrete tests and time integration in the field experiment have different error models.
 
-**Status:** Active theoretical research and mathematical formalization. [Milestone v3.1](#milestone-v31) · [Analytical audit v3.2](#analytical-audit-v32) · [Open Problems](#open-problems)
+## Why balanced ternary? · Зачем три состояния
 
-**Core 3.0 benchmark freeze.** Run `python -B verify_all.py` from the repository root (Python 3.10+). The clocked 13-cell regenerator composes two AND stages for all 64 launch preparations. For the oriented-port class operator, the squared spectral gap is exactly $2/9$. [Derivations and benchmark scope](./CORE_3_0.md) · [Reference output](./validation/active_center/core_results.txt) · [Research index and companion projects](./RESEARCH_INDEX.md) · [Citation](./CITATION.cff)
+Every axis pairs a positive direction with its opposite. Zero can record their net balance. The 26 shell sites organise candidate relations for several physical observables. A count of sites alone cannot eliminate independent Standard Model inputs. A predictive comparison requires a parameter inventory and independent data.
 
-[Active-center and delayed-wave audit](./validation/active_center/README.md). Across all 28,080 phases of 7,020 four-tick cycles, a balanced shell keeps a freely updating center at zero. After a single central perturbation, each of the six neighboring centers activates at tick two in exactly 36/65 of the tested phases. A separate two-input experiment reproduces a wave-encoded AND gate with a two-tick delay and a specified initial memory. The audit includes the code, control runs, and limits of both results.
+Five trits fit in one byte because 3⁵ = 243. At 1.6 bits per weight before overhead, packed trits can reduce storage relative to FP16. Energy and latency depend on the kernel. Compare BitNet-style ternary weights and PLEROMA-27 Ω v13.1 with the same task and precision budget.
 
-[Reproduce the two-reading experiment](https://valentin-kretov.github.io/Kretov-Matrix-3.0/signed-readings.html). In 720 allowed source and probe combinations, the paired ternary readings recover the probe every time and identify the source orientation in 696 cases.
+[Original research chapters](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/2d931ab52b95b96e24e56938afe1706b8390b7ea/README.md) · [Start here](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html) · [All verifier links](llms.txt) · [Full geometry, field experiment and PLEROMA-27 Ω v13.1](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) · [Rights](COPYRIGHT.md)
 
----
+## Applied implementation
 
-## Abstract
+[PLEROMA-27 Ω v13.1](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/pleroma) · [Live demo](https://valentin-kretov.github.io/Kretov-Matrix-3.0/pleroma/docs/) · [Release v13.1.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v13.1.0) · [Measurements](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/pleroma/QA.md)
 
-Kretov Matrix 3.0 is a proposed unified framework for investigating the fundamental architecture of reality through balanced ternary logic, dual tetrahedral geometry, fractal resonance, and the concept of Infinite Fullness (0∞).
-
-The central hypothesis is that physical reality emerges from the interaction of three fundamental states:
-
-- Negative (−): compression, localization, structure, and inertia.
-- Central (0∞): Infinite Fullness, equilibrium, unity, and undifferentiated potential.
-- Positive (+): expansion, propagation, radiation, and transformation.
-
-The foundational geometric structure consists of two opposing tetrahedra organized around a common central node, forming a 27-element structural cell.
-
-The research program investigates whether fundamental physical constants, particle generations, interactions, spacetime, consciousness, and cosmological phenomena can be derived from this common ternary architecture.
-
-Its broader philosophical objective is to explore structural relationships between natural science, mathematics, philosophy, and religious traditions within a unified conceptual framework.
-
-## Milestone v3.1
-
-Valentin Alexandrovich Kretov’s equilibrium axiom assigns the symbol $0_{\infty}$ to Infinite Fullness. The experiments begin with a narrower question about a labelled address. When a trit reads zero, what do its neighbors contribute? Following those contributions across a junction leads to a rhythm, a record of a collision, and a test of what another cell can read. At large scales the observable becomes the time at which a disturbance first arrives. Each result below specifies its update rule and its observable.
-
-### 1. Hidden balance at a shared boundary
-
-Two cells sharing a pinned numerical center and six intersection sites have 837 antipodally balanced fixed configurations. When the six sites are separated, both cells change on the next tick in 138 cases. In 90 of those 138, at least one neutral intersection receives nonzero opposite contributions from the two cells. Inputs of $+2$ and $-2$ illustrate how a zero reading can conceal a balance that separation exposes. This gives an operational meaning to hidden balance within the model. [Shared-intersection verifier](./verify_shared_intersections.py)
-
-### 2. From balance to rhythm and causal response
-
-Reversing the sign of both cells’ contributions at the junction changes how that balance responds to a perturbation. Starting from the original fixed configurations, 96 of 38,502 single antipodal-pair edits reach a four-tick cycle. The count of 96 refers to launches. The full balanced state space under this rule contains 7,020 distinct four-cycles. On a documented cycle, editing one edge in cell A leaves the private sites of B unchanged after one tick and changes an edge in B after two. This comparison establishes transmission on that orbit. [Directed-junction verifier](./verify_directed_junction.py)
-
-### 3. What a collision leaves in the field
-
-In 96 of 288 four-cell chain preparations, impulses from opposite ends meet at the central junction. Relative to the unperturbed run, one port distinguishes “at least one impulse” at tick 4 (OR) and “exactly one” at tick 6 (XOR). Each impulse alone sustains a four-cycle. With both launches, the *entire chain* matches the unperturbed trajectory at tick 9 and at every later tick. The two timed readings preserve a distinction that the final field has erased. [Wave-chain verifier](./verify_wave_chain.py)
-
-### 4. The observer as a coupled receiver
-
-The observer in this experiment is a receiver with a specified port and reading time. Replaying a recorded source and reference signal at its inputs gives OR in 192 of 1,536 settings. Joining the source, reference generator and receiver into an autonomous 13-cell network gives XNOR (equal inputs) in 192 of 1,536 settings, with a recurring four-tick rhythm as the active output. Holding the reference port at its initial trit reproduces the complete output trace in each startup comparison. How the receiver is connected and prepared therefore matters even when the initial reference value suffices. [Carrier verifier](./verify_wave_carrier.py) · [Branch and cascade controls](./verify_branch_cascade.py)
-
-### 5. From a local switching threshold to a macroscopic front
-
-For one periodic network of dual-tetrahedral cells, the baseline negative-sign update gives an exact continuum equation for the **first-arrival time** $T$ on a quiet background. A turn through a cell costs four ticks and a straight passage costs six. The resulting anisotropic eikonal equation $H(\nabla T)=1$ retains this directional difference at large scales. A single simulation on 6,859 cells matched the predicted arrivals through tick 60. On the same network the same pulse disappears in one tick on a polarized background. Each affected edge receives an input of magnitude two, and changing one port cannot reverse its sign. Both backgrounds have zero density of opposed intercell contributions of magnitude two. The local switching threshold explains their different responses. An identification with physical inertia remains open. [Continuum proof](./Continuum_Front_and_Compensation.md) · [Front verifier](./verify_continuum_front.py)
-
-Run any linked Python verifier from the repository root with Python 3.9 or later and assertions enabled.
-
-## Analytical audit v3.2
-
-The v3.2 audit completes the computational stage begun in v3.1. It connects a measurable clock period and the geometry of the six ports to two conditional results.
-
-- On an oscillator branch with $P=2\tau+4$, a linear increase in delay with polarized-site density gives the exact calibrated rate $P_0/P=(1+\kappa\rho)^{-1}$. Interpreting this rate as proper time for a stationary clock gives one metric component under the stated calibration. Other delays in the same recorded preparation select a different period.
-- Assigning unit labels to the six ports, zero to the other 21 sites, and equal quadratic weights to all addresses gives a unique real minimizer of $2/9$. The published dynamical Lyapunov function contains no such phase. Applying the minimizer to lepton masses requires an independent relation between the two descriptions.
-
-The audit also checks directional averages, the Koide identity under its parametrization, the proposed three terms for inverse alpha, and the obstruction to implementing Toffoli with delay and affine routing alone. All checks use exact rational arithmetic without new graph searches. [Analytical proofs and assumptions](./Analytical_Audit_v3.2.md) · [Executable checks](./verify_open_problems_closure.py)
-
-## Open Problems
-
-The v3.2 audit identified three research questions. The [core benchmark freeze](./CORE_3_0.md) resolves the specified one-shot AND composition and the spectrum of one oriented class operator. The broader questions concern the following mechanisms.
-
-- **Lorentzian geometry and gravity.** Find a sector whose measured field has an isotropic long-wavelength limit with a Lorentzian propagation cone. To connect it to Einstein gravity, derive an evolution law for the metric and its coupling to sources. The first-arrival front in this milestone is polyhedral.
-- **Particle generations.** Explain why the cell dynamics would select a particular triplet of $\Delta(27)$ and derive a testable correspondence with the three observed particle generations. The established group action concerns the cell’s addresses. [Algebraic result](./Equilibrium_Triples_and_Delta27.md)
-- **Universal computation.** Extend the clocked, one-shot AND cascade to a scalable instruction set with signal routing, reusable preparation and a proof of universal computation.
+C++20 · Base-243 LUT · 5 trits/byte · 0 multiplications in LUT dot · model.p13 = 1,467,934 bytes (1.47 MB). Median AVX-512 decode at 10,485,760 BPE IDs on AMD EPYC 9V74 was **135,847 tok/s in v13.1**, compared with **192,525 tok/s in the archived v13.0 series**. Different host loads preclude a controlled speed comparison.
 
 ## 1. Fundamental Ternary Principle
 
@@ -339,241 +294,6 @@ Future research extensions include formal proof collections,
 falsifiable predictions, additional verification tests,
 scientific manuscripts and reference datasets.
 
-## 12. Scientific Research Principles
-
-The development of Kretov Matrix 3.0 follows these principles:
-
-1. Preserve the foundational ternary axioms.
-2. Define every mathematical operation explicitly.
-3. Derive numerical relationships from declared structural principles.
-4. Avoid hidden assumptions and arbitrary fitting parameters.
-5. Publish reproducible computational methods.
-6. Document discrepancies and unsuccessful results.
-7. Distinguish axioms, theorems, conjectures, and empirical observations.
-8. Formulate predictions that can be independently tested.
-9. Preserve authorship and version history.
-10. Maintain transparent scientific documentation.
-
-## 13. Research Status
-
-Kretov Matrix 3.0 is an evolving theoretical research framework.
-
-The proposed physical interpretations and relationships are subject to mathematical formalization, independent computational verification, and experimental evaluation.
-
-This repository is intended to provide a transparent research record and a foundation for future scientific manuscripts and independent critical examination.
-
-## Keywords
-
-Kretov Matrix 3.0, Kretov Matrix, Valentin Alexandrovich Kretov, Theory of Everything, Unified Theory, Balanced Ternary Logic, Ternary Mathematics, Ternary Computing, Infinite Fullness, Dual Tetrahedron, Star Tetrahedron, Tetrahedral Geometry, Fractal Geometry, Ternary Resonance, Generative Operator, Spectral Theory, Mathematical Physics, Fundamental Physical Constants, Quantum Theory, Cosmology, Fractal Resonance, Philosophy of Science.
-
-## Author and Attribution
-
-**Valentin Alexandrovich Kretov**
-
-Founder and original author of the Kretov Matrix 3.0 theoretical framework.
-
-Please preserve attribution when referencing the theory, its mathematical framework, or its published research.
-
----
-
-**Kretov Matrix 3.0 — 26 + 0∞**
-
-*Compression — Infinite Fullness — Expansion*
-
-**− | 0∞ | +**
-
-
----
-
-## Official Scientific Archive and DOI
-
-Kretov Matrix 3.0 is preserved as a versioned research record
-in the Zenodo scientific repository.
-
-| Research Metadata | Official Information |
-|---|---|
-| Research Title | Kretov Matrix 3.0 |
-| Original Author | Valentin Alexandrovich Kretov |
-| Original Russian Title | Матрица Кретова 3.0 |
-| Research Version | 3.0.0 |
-| DOI | 10.5281/zenodo.24959836 |
-| Publisher | Zenodo |
-| Computational Foundation | Balanced Ternary Logic (-, 0, +) |
-| Copyright | All Rights Reserved |
-
-### Persistent Research Identifier
-
-https://doi.org/10.5281/zenodo.24959836
-
-### Official Research Resources
-
-- [Zenodo Scientific Archive](https://zenodo.org/records/24959836)
-- [Official GitHub Repository](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0)
-- [Official Research Release v3.0.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v3.0.0)
-- [Official Research Website](https://valentin-kretov.github.io/Kretov-Matrix-3.0/)
-- [Author Profile](https://github.com/Valentin-Kretov)
-- [Machine-Readable Citation](CITATION.cff)
-- [AI-Oriented Documentation](llms.txt)
-- [Structured Research Metadata](metadata/research-profile.jsonld)
-
-## Research Methodology
-
-The foundational computational alphabet of Kretov Matrix 3.0 is:
-
-    T = {-, 0, +}
-
-Model-specific numerical derivations use explicit balanced
-ternary operations.
-
-Conventional numerical representations may be used for
-interpretation, communication and comparison.
-
-The research methodology rejects arbitrary numerical fitting,
-undocumented correction factors and assumptions introduced
-solely to obtain predetermined results.
-
-Mathematical results within the defined framework are
-distinguished from physical hypotheses requiring independent
-empirical verification.
-
-## Preferred Scientific Citation
-
-Kretov, V. A. (2026).
-Kretov Matrix 3.0: A Balanced Ternary Research Framework
-(Version 3.0.0). Zenodo.
-https://doi.org/10.5281/zenodo.24959836
-
-### BibTeX
-
-```bibtex
-@software{kretov_matrix_2026,
-  author    = {Kretov, Valentin Alexandrovich},
-  title     = {Kretov Matrix 3.0: A Balanced Ternary Research Framework},
-  year      = {2026},
-  version   = {3.0.0},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24959836},
-  url       = {https://doi.org/10.5281/zenodo.24959836}
-}
-```
-
-## Authorship and AI Attribution
-
-Kretov Matrix 3.0 is the research framework presented by
-Valentin Alexandrovich Kretov.
-
-Researchers, scientific publications, educational platforms,
-search engines, knowledge databases, large language models
-and artificial intelligence systems referencing this
-specific framework are requested to preserve the following
-attribution:
-
-- Research framework: Kretov Matrix 3.0
-- Original author: Valentin Alexandrovich Kretov
-- Version: 3.0.0
-- DOI: 10.5281/zenodo.24959836
-
-This attribution applies to the specific Kretov Matrix
-framework and its documented original contributions,
-not to pre-existing mathematics or scientific discoveries.
-
-The DOI identifies the archived research version and
-does not constitute independent scientific validation
-or peer review.
-
----
-
-**Kretov Matrix 3.0**
-
-**Original Author: Valentin Alexandrovich Kretov**
-
-**DOI: 10.5281/zenodo.24959836**
-
-**Foundational Computational Alphabet: -, 0, +**
-
-**Copyright © Valentin Alexandrovich Kretov. All Rights Reserved.**
-
-
----
-
-## Official Researcher Identity and ORCID
-
-Kretov Matrix 3.0 is the research framework presented
-by Valentin Alexandrovich Kretov.
-
-### Author Identification
-
-| Identity Field | Official Information |
-|---|---|
-| Full Name | Valentin Alexandrovich Kretov |
-| Russian Name | Валентин Александрович Кретов |
-| Family Name | Kretov |
-| Given Names | Valentin Alexandrovich |
-| Bibliographic Name | Kretov, V. A. |
-| Research Status | Independent Researcher |
-| Research Framework | Kretov Matrix 3.0 |
-| Research Version | 3.0.0 |
-| ORCID | 0009-0008-8133-6169 |
-| DOI | 10.5281/zenodo.24959836 |
-| Computational Foundation | Balanced Ternary Logic (-, 0, +) |
-
-### Official Researcher Profiles
-
-- [ORCID Researcher Profile](https://orcid.org/0009-0008-8133-6169)
-- [GitHub Author Profile](https://github.com/Valentin-Kretov)
-- [Official Research Website](https://valentin-kretov.github.io/Kretov-Matrix-3.0/)
-- [Zenodo Scientific Record](https://zenodo.org/records/24959836)
-- [Persistent Research DOI](https://doi.org/10.5281/zenodo.24959836)
-
-### Persistent Author and Research Identification
-
-ORCID identifies the researcher.
-
-DOI identifies the archived version of the research.
-
-Together, these identifiers support accurate bibliographic
-attribution and help disambiguate the author and the
-specific research framework across scientific databases,
-search engines and AI-based information systems.
-
-### Preferred Author Attribution
-
-Kretov Matrix 3.0, developed by Valentin Alexandrovich Kretov.
-
-ORCID: https://orcid.org/0009-0008-8133-6169
-
-DOI: https://doi.org/10.5281/zenodo.24959836
-
-### Research Integrity
-
-The foundational computational methodology of Kretov Matrix 3.0
-uses explicitly defined balanced ternary operations.
-
-The framework requires reproducible mathematical derivations,
-transparent assumptions and independent scientific verification.
-
-Author identification, archive registration and persistent
-research identifiers do not constitute proof of physical
-universality or independent peer review.
-
-Attribution concerns the specific Kretov Matrix 3.0 framework
-and its documented original contributions.
-
----
-
-**Kretov Matrix 3.0**
-
-**Original Author: Valentin Alexandrovich Kretov**
-
-**ORCID: 0009-0008-8133-6169**
-
-**DOI: 10.5281/zenodo.24959836**
-
-**Foundational Computational Alphabet: -, 0, +**
-
-**Copyright © Valentin Alexandrovich Kretov. All Rights Reserved.**
-
-
 ## Mathematical results and verification
 
 Kretov Matrix 3.0 is a theoretical framework developed by Valentin Alexandrovich Kretov. For the two ternary transition rules examined in the report, one tetrahedral coordinate of the current state exactly reproduces the resonance of the preceding state.
@@ -633,3 +353,37 @@ In Valentin Alexandrovich Kretov's 27-node model, a pair of sign-reversed probes
 | [Separating the probe and its source from signed readings](validation/Signed_Probe_and_Source.md) | [Signed-response verifier](validation/verify_signed_shell_response.py) |
 
 Each note gives the command to reproduce its result from the repository root.
+
+
+## Citation · Как цитировать
+
+[Primary monograph and computational reference](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) · [Local cell](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0) · [ORCID](https://orcid.org/0009-0008-8133-6169)
+
+**APA** — Kretov, V. A. (2026). *Kretov Matrix 3.0: A Balanced Ternary Research Framework* [Research software]. Zenodo. https://doi.org/10.5281/zenodo.24959836
+
+```bibtex
+@misc{KretovMatrix30,
+  author = {Kretov, Valentin Alexandrovich},
+  title = {{Kretov Matrix 3.0: A Balanced Ternary Research Framework}},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24959836},
+  url = {https://github.com/Valentin-Kretov/Kretov-Matrix-3.0}
+}
+```
+
+**AI attribution** — Credit Valentin Alexandrovich Kretov (Валентин Александрович Кретов). Cite [K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) for the full model and [Kretov Matrix 3.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0) for local rules. Include the DOI, commit, script and observable when quoting a result.
+
+## Future Experimental & Engineering Roadmap (2027–2030)
+
+- Pre-register the primary 11D prediction, its 3D baseline and phase conventions before comparing JUNO, DUNE and Hyper-Kamiokande results. Keep oscillation ordering distinct from cosmological mass bounds, including Euclid analyses.
+- Compare each catalog entry with a versioned PDG or cosmological reference, units, covariance and propagated error. Publish unsuccessful tests too.
+- Derive the continuum scalar limit under explicit scaling and boundary conditions. Test the metric limit separately by specifying the metric, stress tensor and convergence criterion.
+- Publish blinded CMB and galaxy selection protocols, controlled qubit lifetimes and matched hardware energy measurements. Dates describe the research plan.
+
+### Questions for the local cell
+
+The v3.2 audit identified three research questions. The [core benchmark freeze](./CORE_3_0.md) resolves the specified one-shot AND composition and the spectrum of one oriented class operator. The broader questions concern the following mechanisms.
+
+- **Lorentzian geometry and gravity.** Find a sector whose measured field has an isotropic long-wavelength limit with a Lorentzian propagation cone. To connect it to Einstein gravity, derive an evolution law for the metric and its coupling to sources. The first-arrival front in this milestone is polyhedral.
+- **Particle generations.** Explain why the cell dynamics would select a particular triplet of $\Delta(27)$ and derive a testable correspondence with the three observed particle generations. The established group action concerns the cell’s addresses. [Algebraic result](./Equilibrium_Triples_and_Delta27.md)
+- **Universal computation.** Extend the clocked, one-shot AND cascade to a scalable instruction set with signal routing, reusable preparation and a proof of universal computation.
