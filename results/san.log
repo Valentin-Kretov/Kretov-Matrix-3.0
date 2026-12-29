@@ -1,0 +1,5 @@
+state and head max error 2.38419e-07
+240 roots, popcount, BPE, prefix causality, stream parity, decode, reassignment OK
+PWA, JIT, SAT OK
+HTTP JSON, UTF-8, SSE, deterministic decode, invalid input OK
+ASan and UBSan OK; LSan disabled

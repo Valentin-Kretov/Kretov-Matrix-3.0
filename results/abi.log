@@ -1,0 +1,4 @@
+C ABI OK
+b'kinetic energy mass speed x=2 y=3' Результат · 9 [J]
+b'kinetic energy mass speed x=2 y=3\n---\nx=-1;x=1' UNSAT · совместных решений нет
+b'right triangle hypotenuse x=3 y=4' Результат · 5 [m]

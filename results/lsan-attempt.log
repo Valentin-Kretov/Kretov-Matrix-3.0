@@ -1,0 +1,4 @@
+cycles 10000 total_ms 29.6886 first_1000_ms 3.23321 last_1000_ms 1.95459 peak_before_MB 7.54893 peak_after_MB 10.1704
+==39==LeakSanitizer has encountered a fatal error.
+==39==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==39==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)

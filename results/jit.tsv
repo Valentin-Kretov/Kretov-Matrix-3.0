@@ -1,0 +1,90 @@
+base	area	area	area	area	area	area	0.535038	0.743823	rectangle surface area from width and height
+base	area	area	area	area	area	area	0.031898	0.393434	evaluate rectangle surface area from width with height
+base	area	area	area	area	area	area	0.02674	0.248926	height and width from area surface rectangle
+base	area	volume	area	area	area	area	0.027031	0.249146	compute rectangle height
+base	area	area	area	area	area	area	0.022113	0.234885	ширина высота
+base	distance	distance	distance	distance	distance	distance	0.034171	0.273413	travel at uniform speed over duration
+base	distance	distance	distance	distance	distance	distance	0.030466	0.218931	evaluate travel at uniform speed over duration
+base	distance	distance	distance	distance	distance	distance	0.026911	0.2252	duration over speed uniform at travel
+base	distance	distance	distance	distance	distance	distance	0.035023	0.265981	compute travel duration
+base	distance	energy	distance	distance	distance	distance	0.030936	0.516169	скорость время
+base	energy	energy	energy	energy	energy	energy	0.04012	0.337289	motion kinetic energy given mass and speed
+base	energy	energy	energy	energy	energy	energy	0.041152	0.285892	evaluate motion kinetic energy given mass with speed
+base	energy	energy	energy	energy	energy	energy	0.074022	0.280714	speed and mass given energy kinetic motion
+base	energy	energy	spring	energy	energy	energy	0.032269	0.272241	compute motion speed
+base	energy	energy	energy	energy	energy	energy	0.036145	0.2516	масса скорость
+base	pressure	pressure	pressure	pressure	pressure	pressure	0.042735	0.27815	force per contact area gas pressure
+base	pressure	pressure	pressure	pressure	pressure	pressure	0.038488	0.229587	evaluate force per contact area gas pressure
+base	pressure	pressure	pressure	pressure	pressure	pressure	0.031688	0.254715	pressure gas area contact per force
+base	pressure	pressure	impulse	pressure	pressure	pressure	0.033851	0.234805	compute force pressure
+base	pressure	area	pressure	pressure	pressure	pressure	0.025138	0.818887	сила площадь
+base	volume	volume	volume	volume	volume	volume	0.036405	0.234485	volume for cylinder radius and height
+base	volume	volume	volume	volume	volume	volume	0.033371	0.242677	evaluate volume for cylinder radius with height
+base	volume	volume	volume	volume	volume	volume	0.029685	0.217258	height and radius cylinder for volume
+base	volume	volume	volume	volume	density	volume	0.031758	0.202055	compute volume height
+base	volume	volume	volume	volume	volume	volume	0.020801	0.183197	радиус высота
+base	impulse	impulse	impulse	impulse	impulse	impulse	0.319653	0.478143	collision impulse from force and duration
+base	impulse	impulse	impulse	impulse	impulse	impulse	0.032669	0.265621	evaluate collision impulse from force with duration
+base	impulse	impulse	impulse	impulse	impulse	impulse	0.0263	0.279042	duration and force from impulse collision
+base	impulse	impulse	impulse	acceleration	impulse	impulse	0.030426	0.374636	compute collision duration
+base	impulse	impulse	moment	impulse	impulse	impulse	0.029564	0.323118	сила длительность
+base	frequency	frequency	frequency	frequency	frequency	frequency	0.035484	0.19183	frequency of oscillation per cycle period
+base	frequency	frequency	frequency	frequency	frequency	frequency	0.031647	0.402337	evaluate frequency of oscillation per cycle period
+base	frequency	frequency	frequency	frequency	frequency	frequency	0.026229	0.27197	period cycle per oscillation of frequency
+base	frequency	frequency	frequency	frequency	frequency	frequency	0.038068	0.232732	compute frequency period
+base	frequency	density	frequency	frequency	frequency	frequency	0.034623	0.295056	период колебания
+base	resistance	resistance	resistance	resistance	resistance	resistance	0.052349	0.300825	conductor resistance from voltage and current
+base	resistance	resistance	capacitance	resistance	resistance	resistance	0.044638	0.252902	evaluate conductor resistance from voltage with current
+base	resistance	resistance	resistance	resistance	resistance	resistance	0.034542	0.239171	current and voltage from resistance conductor
+base	resistance	resistance	resistance	resistance	resistance	resistance	0.036876	0.818516	compute conductor current
+base	resistance	resistance	power	resistance	resistance	power	0.045008	0.27801	напряжение ток
+base	spring	spring	spring	spring	spring	spring	0.03947	0.223868	spring potential given stiffness and extension
+base	spring	spring	spring	spring	spring	spring	0.03269	0.225931	evaluate spring potential given stiffness with extension
+base	spring	spring	spring	spring	spring	spring	0.030577	0.225291	extension and stiffness given potential spring
+base	spring	spring	spring	spring	spring	spring	0.089656	0.362778	compute spring extension
+base	spring	spring	spring	spring	spring	spring	0.029355	0.187383	жёсткость растяжение
+base	density	density	density	density	density	density	0.040562	0.263288	density from sample mass and volume
+base	density	density	density	density	density	density	0.0396	0.187243	evaluate density from sample mass with volume
+base	density	density	density	density	density	density	0.028513	0.279122	volume and mass sample from density
+base	density	density	density	density	density	density	0.064087	0.293213	compute density volume
+base	density	volume	volume	density	density	density	0.031107	0.184278	масса объём
+base	diagonal	diagonal	diagonal	diagonal	diagonal	diagonal	0.030917	0.186642	right triangle hypotenuse from two legs
+base	diagonal	diagonal	diagonal	diagonal	diagonal	diagonal	0.029074	0.262136	evaluate right triangle hypotenuse from two legs
+base	diagonal	diagonal	diagonal	diagonal	diagonal	diagonal	0.022654	0.35114	legs two from hypotenuse triangle right
+base	diagonal	diagonal	diagonal	diagonal	diagonal	diagonal	0.041132	0.62234	compute right legs
+base	diagonal	resistance	diagonal	diagonal	diagonal	diagonal	0.034512	0.236267	катеты треугольник
+base	power	power	power	power	power	power	0.044087	0.394246	electric circuit power from voltage and current
+base	power	power	power	power	power	power	0.045659	0.340585	evaluate electric circuit power from voltage with current
+base	power	power	power	power	power	power	0.030185	0.242185	current and voltage from power circuit electric
+base	power	diagonal	power	power	power	power	0.041392	0.21199	compute electric current
+base	power	resistance	power	resistance	resistance	power	0.035924	0.294194	напряжение ток
+new	flow	resistance	flow	flow	flow	flow	0.033861	0.207063	water flow with section and velocity
+new	flow	resistance	flow	flow	flow	flow	0.034662	0.234053	evaluate water flow with section with velocity
+new	flow	resistance	flow	flow	flow	flow	0.087863	0.235005	velocity and section with flow water
+new	flow	resistance	flow	flow	flow	flow	0.029725	0.192431	compute water velocity
+new	flow	energy	flow	flow	flow	flow	0.02668	0.250779	сечение скорость
+new	moment	volume	moment	moment	moment	moment	0.411287	1.03657	perpendicular force on lever arm torque
+new	moment	pressure	moment	moment	moment	moment	0.049915	0.21214	evaluate perpendicular force on lever arm torque
+new	moment	volume	moment	moment	moment	moment	0.034222	0.181224	torque arm lever on force perpendicular
+new	moment	volume	moment	moment	moment	moment	0.031898	0.285922	compute perpendicular torque
+new	moment	resistance	moment	moment	moment	moment	0.030286	0.210087	плечо сила
+new	capacitance	impulse	capacitance	capacitance	capacitance	capacitance	0.04004	0.194403	charge and voltage capacitor capacitance
+new	capacitance	impulse	capacitance	capacitance	capacitance	capacitance	0.0394	0.189877	evaluate charge with voltage capacitor capacitance
+new	capacitance	impulse	capacitance	capacitance	capacitance	capacitance	0.024617	0.2513	capacitance capacitor voltage and charge
+new	capacitance	impulse	capacitance	capacitance	capacitance	capacitance	0.030566	0.252602	compute charge capacitance
+new	capacitance	area	capacitance	capacitance	capacitance	capacitance	0.034162	0.256808	ёмкость напряжение
+new	wavelength	resistance	wavelength	wavelength	wavelength	wavelength	0.051267	0.744845	wave propagation wavelength speed frequency
+new	wavelength	frequency	wavelength	wavelength	wavelength	wavelength	0.075424	0.301826	evaluate wave propagation wavelength speed frequency
+new	wavelength	resistance	wavelength	wavelength	wavelength	wavelength	0.034041	0.259371	frequency speed wavelength propagation wave
+new	wavelength	resistance	wavelength	wavelength	wavelength	wavelength	0.030526	0.189736	compute wave frequency
+new	wavelength	energy	wavelength	wavelength	wavelength	wavelength	0.029204	0.3642	длина частота
+new	slope	area	slope	slope	slope	slope	0.048403	0.696562	line slope vertical and horizontal displacement
+new	slope	area	slope	slope	slope	slope	0.107603	0.55648	evaluate line slope vertical with horizontal displacement
+new	slope	area	slope	slope	slope	slope	0.03362	0.187783	displacement horizontal and vertical slope line
+new	slope	distance	slope	slope	slope	slope	0.030306	0.188555	compute line displacement
+new	slope	diagonal	slope	slope	slope	slope	0.030526	0.614748	прямая смещение
+new	acceleration	resistance	acceleration	acceleration	acceleration	acceleration	0.037467	0.356048	velocity change over interval acceleration
+new	acceleration	frequency	acceleration	acceleration	acceleration	acceleration	0.089245	0.525934	evaluate velocity change over interval acceleration
+new	acceleration	resistance	acceleration	acceleration	acceleration	acceleration	0.027722	0.21143	acceleration interval over change velocity
+new	acceleration	volume	flow	acceleration	acceleration	acceleration	0.032679	0.209016	compute velocity acceleration
+new	acceleration	impulse	acceleration	acceleration	acceleration	acceleration	0.025919	0.598273	скорости время

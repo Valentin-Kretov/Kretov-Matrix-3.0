@@ -1,0 +1,24 @@
+{"mode": "beam", "code": "def standardize_batches(packets):\n    return (packets.source, packets.guard_type, ' '.join(packets.code), packets.dtype, packets.device, packets.requires_grad)", "valid": true, "arguments": ["packets"], "error": ""}
+{"mode": "sample", "code": "def standardize_batches(packets):\n    return packets // 1000 if packets is None else int(packets * 1000)", "valid": true, "arguments": ["packets"], "error": ""}
+{"mode": "no_stack", "code": "def standardize_batches(packets):\n    return packets in ('LOAD_ATTR', 'LOAD_GLOBAL', 'LOAD_SUPER_ATTR')", "valid": true, "arguments": ["packets"], "error": ""}
+{"mode": "beam", "code": "def lookup_order(catalog, refcode):\n    return catalog._check_equals(refcode, skip_shapes=True)", "valid": true, "arguments": ["catalog", "refcode"], "error": ""}
+{"mode": "sample", "code": "def lookup_order(catalog, refcode):\n    return catalog.forward", "valid": true, "arguments": ["catalog"], "error": ""}
+{"mode": "no_stack", "code": "def lookup_order(catalog, refcode):\n    if catalog is not callable\")\nfor args in refcode:\n    yield catalog(*args)", "valid": false, "arguments": [], "error": "unterminated string literal (detected at line 2) (<unknown>, line 2)"}
+{"mode": "beam", "code": "def group_observations(samples, labels):\n    return samples._check_equals(labels, skip_shapes=True)", "valid": true, "arguments": ["labels", "samples"], "error": ""}
+{"mode": "sample", "code": "def group_observations(samples, labels):\n    return samples.forward", "valid": true, "arguments": ["samples"], "error": ""}
+{"mode": "no_stack", "code": "def group_observations(samples, labels):\n    if samples is not callable\")\nfor args in labels:\n    yield samples(*args)", "valid": false, "arguments": [], "error": "unterminated string literal (detected at line 2) (<unknown>, line 2)"}
+{"mode": "beam", "code": "def get_limits(thresholds):\n    return (thresholds.source, thresholds.guard_type, ' '.join(thresholds.code), thresholds.dtype, thresholds.device, thresholds", "valid": false, "arguments": [], "error": "'(' was never closed (<unknown>, line 2)"}
+{"mode": "sample", "code": "def get_limits(thresholds):\n    return thresholds // 1000 if thresholds is None else int(thresholds * 1000)", "valid": true, "arguments": ["thresholds"], "error": ""}
+{"mode": "no_stack", "code": "def get_limits(thresholds):\n    return thresholds in ('LOAD_ATTR', 'LOAD_GLOBAL', 'LOAD_SUPER_ATTR')", "valid": true, "arguments": ["thresholds"], "error": ""}
+{"mode": "beam", "code": "def adapt_tensor(payload, convention):\n    return payload._check_equals(convention, skip_shapes=True)", "valid": true, "arguments": ["convention", "payload"], "error": ""}
+{"mode": "sample", "code": "def adapt_tensor(payload, convention):\n    return payload.forward", "valid": true, "arguments": ["payload"], "error": ""}
+{"mode": "no_stack", "code": "def adapt_tensor(payload, convention):\n    if payload is not callable\")\nfor args in convention:\n    yield payload(*args)", "valid": false, "arguments": [], "error": "unterminated string literal (detected at line 2) (<unknown>, line 2)"}
+{"mode": "beam", "code": "def calibrate(raw_sample, offset, scale):\n    return scale(*raw_sample, **offset)", "valid": true, "arguments": ["offset", "raw_sample", "scale"], "error": ""}
+{"mode": "sample", "code": "def calibrate(raw_sample, offset, scale):\n    return scale(*raw_sample, **offset)", "valid": true, "arguments": ["offset", "raw_sample", "scale"], "error": ""}
+{"mode": "no_stack", "code": "def calibrate(raw_sample, offset, scale):\n    return scale(*raw_sample, **offset)", "valid": true, "arguments": ["offset", "raw_sample", "scale"], "error": ""}
+{"mode": "beam", "code": "def keep_valid(records):\n    return (records.source, records.guard_type, ' '.join(records.code), records.dtype, records.device, records.requires_grad)", "valid": true, "arguments": ["records"], "error": ""}
+{"mode": "sample", "code": "def keep_valid(records):\n    return records // 1000 if records is None else int(records * 1000)", "valid": true, "arguments": ["records"], "error": ""}
+{"mode": "no_stack", "code": "def keep_valid(records):\n    return records in ('LOAD_ATTR', 'LOAD_GLOBAL', 'LOAD_SUPER_ATTR')", "valid": true, "arguments": ["records"], "error": ""}
+{"mode": "beam", "code": "def compose_fields(prefix_text, suffix_text):\n    return prefix_text._check_equals(suffix_text, skip_shapes=True)", "valid": true, "arguments": ["prefix_text", "suffix_text"], "error": ""}
+{"mode": "sample", "code": "def compose_fields(prefix_text, suffix_text):\n    return prefix_text.forward", "valid": true, "arguments": ["prefix_text"], "error": ""}
+{"mode": "no_stack", "code": "def compose_fields(prefix_text, suffix_text):\n    if prefix_text is not callable\")\nfor args in suffix_text:\n    yield prefix_text(*args)", "valid": false, "arguments": [], "error": "unterminated string literal (detected at line 2) (<unknown>, line 2)"}

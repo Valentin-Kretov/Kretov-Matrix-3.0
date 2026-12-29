@@ -1,0 +1,2 @@
+cycles 10000 total_ms 36.3327 first_1000_ms 5.5181 last_1000_ms 1.27222 peak_before_MB 6.82803 peak_after_MB 9.3184
+Ring ASan UBSan OK, detect_leaks=0

@@ -1,0 +1,4 @@
+  42:	c4 62 65 00 c7       	vpshufb %ymm7,%ymm3,%ymm8
+avx2 dot: no MUL/FMA
+  3f:	62 b2 6d 48 8d db    	vpermb %zmm19,%zmm2,%zmm3
+avx512 dot: no MUL/FMA

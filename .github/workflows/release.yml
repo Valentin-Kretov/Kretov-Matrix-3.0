@@ -1,0 +1,84 @@
+name: CPU release
+on:
+  push:
+    tags: ['v13.1.*']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    if: startsWith(github.ref, 'refs/tags/v13.1.')
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {runner: ubuntu-24.04, name: linux-x64, arch: x86-64-v3}
+          - {runner: ubuntu-24.04-arm, name: linux-arm64, arch: armv8-a+simd}
+          - {runner: macos-15, name: macos-arm64, arch: armv8-a+simd}
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify
+        shell: bash
+        run: |
+          set -eu
+          if [[ "$RUNNER_OS" == macOS ]];then
+            brew list json-c >/dev/null || brew install json-c
+            export LIBRARY_PATH="$(brew --prefix json-c)/lib"
+            CXX=clang++
+          else
+            sudo apt-get update
+            sudo apt-get install -y libjson-c-dev libssl-dev
+          fi
+          source flags.sh
+          mkdir -p bin
+          target="bin/$(uname -s)-$(uname -m)"
+          "$CXX" -std=c++20 -ffp-contract=off -Wall -Wextra -Werror -O3 -march=${{ matrix.arch }} server.cpp $JSONLIB $CRYPTOLIB -o "$target"
+          "$target" serve 8080 &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:8080/status
+          zip -r PLEROMA-${{ matrix.name }}.zip bin START* *.hpp *.cpp *.sh *.py model.p13 *.bin vocab.hex model.tiktoken data/crystal.bin index.html sw.js *.webmanifest icon*.png LICENSE PYTORCH-LICENSE README.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: PLEROMA-*.zip
+  windows:
+    if: startsWith(github.ref, 'refs/tags/v13.1.')
+    runs-on: windows-2025
+    needs: build
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: linux-x64
+      - shell: pwsh
+        run: |
+          Expand-Archive PLEROMA-linux-x64.zip package
+          Add-Type -TypeDefinition 'using System; using System.Diagnostics; public class Launcher { public static void Main(){ Environment.CurrentDirectory=AppDomain.CurrentDomain.BaseDirectory; Process.Start(new ProcessStartInfo("START_WINDOWS.bat"){UseShellExecute=true}); } }' -OutputAssembly package/START_WINDOWS.exe -OutputType ConsoleApplication
+          Compress-Archive package/* PLEROMA-windows-wsl2.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: PLEROMA-windows-wsl2.zip
+  publish:
+    needs: [build,windows]
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          path: packages
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes
+          python3 restore.py
+          python3 package_release.py
+          mv PLEROMA-27-Omega-v13.1-Release.zip packages/
+          gh release upload "$GITHUB_REF_NAME" packages/*.zip --clobber

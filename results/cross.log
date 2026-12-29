@@ -1,0 +1,16 @@
+state and head max error 2.38419e-07
+240 roots, popcount, BPE, prefix causality, stream parity, decode, reassignment OK
+Scalar OK
+ac278a7999c29b387740f803b94d6676b37f855d7ed7a14cddecf54fcf54ca4e  tmp/scalar.out
+state and head max error 2.38419e-07
+240 roots, popcount, BPE, prefix causality, stream parity, decode, reassignment OK
+NEON-emulated OK
+ac278a7999c29b387740f803b94d6676b37f855d7ed7a14cddecf54fcf54ca4e  tmp/emu.out
+state and head max error 2.38419e-07
+240 roots, popcount, BPE, prefix causality, stream parity, decode, reassignment OK
+AVX2 OK
+ac278a7999c29b387740f803b94d6676b37f855d7ed7a14cddecf54fcf54ca4e  tmp/avx2.out
+state and head max error 2.38419e-07
+240 roots, popcount, BPE, prefix causality, stream parity, decode, reassignment OK
+AVX-512 OK
+ac278a7999c29b387740f803b94d6676b37f855d7ed7a14cddecf54fcf54ca4e  tmp/avx512.out

@@ -1,0 +1,18 @@
+{
+"topics":[
+["The viaduct span over the bay measures {} feet.","How long is the bridge crossing?"],
+["The medical ward provides {} clinical beds.","What is the hospital occupancy limit?"],
+["An icebox at the site keeps {} containers in refrigeration.","How many units fit inside the freezer?"],
+["We assigned {} euros as the purchase budget.","What price was allocated?"],
+["The orchard delivered {} kilograms of produce.","How large was the fruit harvest?"]
+],
+"python":[
+"def standardize_batches(packets):",
+"def lookup_order(catalog, refcode):",
+"def group_observations(samples, labels):",
+"def get_limits(thresholds):",
+"def adapt_tensor(payload, convention):",
+"def calibrate(raw_sample, offset, scale):",
+"def keep_valid(records):",
+"def compose_fields(prefix_text, suffix_text):"
+]}

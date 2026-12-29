@@ -1,0 +1,90 @@
+base	area	rectangle surface area from width and height
+base	area	evaluate rectangle surface area from width with height
+base	area	height and width from area surface rectangle
+base	area	compute rectangle height
+base	area	ширина высота
+base	distance	travel at uniform speed over duration
+base	distance	evaluate travel at uniform speed over duration
+base	distance	duration over speed uniform at travel
+base	distance	compute travel duration
+base	distance	скорость время
+base	energy	motion kinetic energy given mass and speed
+base	energy	evaluate motion kinetic energy given mass with speed
+base	energy	speed and mass given energy kinetic motion
+base	energy	compute motion speed
+base	energy	масса скорость
+base	pressure	force per contact area gas pressure
+base	pressure	evaluate force per contact area gas pressure
+base	pressure	pressure gas area contact per force
+base	pressure	compute force pressure
+base	pressure	сила площадь
+base	volume	volume for cylinder radius and height
+base	volume	evaluate volume for cylinder radius with height
+base	volume	height and radius cylinder for volume
+base	volume	compute volume height
+base	volume	радиус высота
+base	impulse	collision impulse from force and duration
+base	impulse	evaluate collision impulse from force with duration
+base	impulse	duration and force from impulse collision
+base	impulse	compute collision duration
+base	impulse	сила длительность
+base	frequency	frequency of oscillation per cycle period
+base	frequency	evaluate frequency of oscillation per cycle period
+base	frequency	period cycle per oscillation of frequency
+base	frequency	compute frequency period
+base	frequency	период колебания
+base	resistance	conductor resistance from voltage and current
+base	resistance	evaluate conductor resistance from voltage with current
+base	resistance	current and voltage from resistance conductor
+base	resistance	compute conductor current
+base	resistance	напряжение ток
+base	spring	spring potential given stiffness and extension
+base	spring	evaluate spring potential given stiffness with extension
+base	spring	extension and stiffness given potential spring
+base	spring	compute spring extension
+base	spring	жёсткость растяжение
+base	density	density from sample mass and volume
+base	density	evaluate density from sample mass with volume
+base	density	volume and mass sample from density
+base	density	compute density volume
+base	density	масса объём
+base	diagonal	right triangle hypotenuse from two legs
+base	diagonal	evaluate right triangle hypotenuse from two legs
+base	diagonal	legs two from hypotenuse triangle right
+base	diagonal	compute right legs
+base	diagonal	катеты треугольник
+base	power	electric circuit power from voltage and current
+base	power	evaluate electric circuit power from voltage with current
+base	power	current and voltage from power circuit electric
+base	power	compute electric current
+base	power	напряжение ток
+new	flow	water flow with section and velocity
+new	flow	evaluate water flow with section with velocity
+new	flow	velocity and section with flow water
+new	flow	compute water velocity
+new	flow	сечение скорость
+new	moment	perpendicular force on lever arm torque
+new	moment	evaluate perpendicular force on lever arm torque
+new	moment	torque arm lever on force perpendicular
+new	moment	compute perpendicular torque
+new	moment	плечо сила
+new	capacitance	charge and voltage capacitor capacitance
+new	capacitance	evaluate charge with voltage capacitor capacitance
+new	capacitance	capacitance capacitor voltage and charge
+new	capacitance	compute charge capacitance
+new	capacitance	ёмкость напряжение
+new	wavelength	wave propagation wavelength speed frequency
+new	wavelength	evaluate wave propagation wavelength speed frequency
+new	wavelength	frequency speed wavelength propagation wave
+new	wavelength	compute wave frequency
+new	wavelength	длина частота
+new	slope	line slope vertical and horizontal displacement
+new	slope	evaluate line slope vertical with horizontal displacement
+new	slope	displacement horizontal and vertical slope line
+new	slope	compute line displacement
+new	slope	прямая смещение
+new	acceleration	velocity change over interval acceleration
+new	acceleration	evaluate velocity change over interval acceleration
+new	acceleration	acceleration interval over change velocity
+new	acceleration	compute velocity acceleration
+new	acceleration	скорости время
