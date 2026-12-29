@@ -9,6 +9,23 @@ concurrency:
   group: release-${{ github.ref }}
   cancel-in-progress: false
 jobs:
+  source:
+    if: startsWith(github.ref, 'refs/tags/v13.1.')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - working-directory: pleroma
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 restore.py
+          python3 package_release.py
+          sha256sum PLEROMA-27-Omega-v13.1-Release.zip
+          for i in {1..10}; do gh release view "$GITHUB_REF_NAME" && break; sleep 3; done
+          gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes
+          gh release upload "$GITHUB_REF_NAME" PLEROMA-27-Omega-v13.1-Release.zip --clobber
   build:
     if: startsWith(github.ref, 'refs/tags/v13.1.')
     strategy:
@@ -22,6 +39,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build and verify
+        working-directory: pleroma
         shell: bash
         run: |
           set -eu
@@ -45,7 +63,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.name }}
-          path: PLEROMA-*.zip
+          path: pleroma/PLEROMA-*.zip
   windows:
     if: startsWith(github.ref, 'refs/tags/v13.1.')
     runs-on: windows-2025
@@ -78,7 +96,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes
-          python3 restore.py
-          python3 package_release.py
-          mv PLEROMA-27-Omega-v13.1-Release.zip packages/
           gh release upload "$GITHUB_REF_NAME" packages/*.zip --clobber

@@ -1,0 +1,119 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PLEROMA-27 Ω · Троичный ИИ на CPU</title>
+<meta name="description" content="PLEROMA-27 Ω v13.1 — локальный движок на C++20. Интерактивная проекция E₈, троичный Base-243 LUT и пакетное декодирование на CPU.">
+<meta name="theme-color" content="#05070a"><meta property="og:title" content="PLEROMA-27 Ω · CPU inference"><meta property="og:image" content="https://valentin-kretov.github.io/Kretov-Matrix-3.0/pleroma/docs/preview.png">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#05070a;color:#ecf5ff;font:15px/1.5 system-ui,sans-serif;--a:#60f4ff;--b:#96a5bd;--line:#c3e3ff21;color-scheme:dark}button,select,textarea,a{font:inherit;color:inherit}button,select,a{cursor:pointer;background:none;border:0;text-decoration:none;padding:9px 14px;border-radius:12px;transition:background .18s,color .18s}button:hover,a:hover,select:hover{background:#ffffff10;color:white}button:disabled{opacity:.5}button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid cyan}header,.row,nav,.tools{display:flex;align-items:center;gap:8px}header{justify-content:space-between;border-bottom:1px solid var(--line);padding:16px 4vw;background:#05070ae0;backdrop-filter:blur(20px)}header svg{width:37px;vertical-align:middle}strong{font-size:17px;letter-spacing:.04em}small,.mono,dt{font:12px ui-monospace,monospace;letter-spacing:.04em;color:var(--b)}nav{background:#11151d;border:1px solid var(--line);padding:3px;border-radius:15px;font-size:14px;color:var(--b)}.on{background:#26303f;color:white}.cta,#go{background:#a4faff;color:#03131f;font-weight:650}.cta:hover,#go:hover{background:#00f0ff;color:#05070a}.hero{position:relative;text-align:center;isolation:isolate;background:radial-gradient(ellipse at 50% 27%,#00f0ff0c,transparent 55%),radial-gradient(ellipse at 57% 47%,#7000ff12,transparent 46%)}canvas{display:block;width:100%;height:clamp(265px,40vh,470px);cursor:grab;touch-action:pan-y}.data{position:absolute;top:56px;left:5vw;text-align:left;pointer-events:none}.right{left:auto;right:5vw;text-align:right}.data b{display:block;font:16px monospace;margin:7px 0 22px}.data small{display:block;margin:6px 0}#phase{color:var(--a);font:13px monospace}h1{font-size:clamp(28px,3vw,45px);font-weight:500;letter-spacing:-.045em;margin:4px 0 14px}.chat{max-width:820px;margin:auto;padding:0 16px}.box{border:1px solid #8a9eb04d;background:linear-gradient(115deg,#101820e6,#11111de6);box-shadow:0 18px 65px #0006,inset 0 1px #ffffff0f;border-radius:24px;padding:12px;backdrop-filter:blur(20px)}.box:focus-within{border-color:#00f0ff70}textarea{width:100%;padding:8px 10px;display:block;background:transparent;outline:0;border:0;resize:vertical;min-height:75px;font-size:16px}select{background:#222a36;max-width:50%}.tools{justify-content:space-between;flex-wrap:wrap;font-size:14px}#hint{margin:10px 6px;color:var(--b);font-size:13px}#history{max-height:42vh;overflow:auto;scrollbar-width:thin}article{padding:18px 22px;margin:0 0 16px;border:1px solid var(--line);border-radius:20px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}article p{color:#9eafca;margin:0 0 14px}aside,section,footer{max-width:1100px;margin:34px auto;padding:0 22px}aside .row{justify-content:space-between}dl{display:grid;grid-template-columns:repeat(5,1fr);margin:14px 0;border:1px solid var(--line);border-radius:18px;background:#0c1017;overflow:hidden}dl div{padding:19px;border-right:1px solid var(--line)}dd{margin:6px 0 0;font-size:23px;letter-spacing:-.04em}dt{font-size:11px}footer{display:flex;justify-content:space-between;color:var(--b);font-size:13px}section{line-height:1.7;max-width:920px}section p,details{color:#bac6db}details{border-bottom:1px solid var(--line);padding:15px 0}summary{cursor:pointer;color:white}td,th{padding:12px;text-align:left;border-bottom:1px solid var(--line)}table{border-collapse:collapse;font-size:14px;width:100%}#platform{color:#a1b9cc;margin:16px 0}#architecture a,footer a,#more{color:var(--a);padding:0}#clear{font-size:13px;color:var(--b)}[hidden]{display:none!important}
+@media(max-width:820px){header{flex-wrap:wrap;padding:12px 14px}header strong{font-size:14px}header svg{width:28px}nav{width:100%;order:3}nav button{flex:1;padding:6px}.data{position:static;display:flex;justify-content:center;align-items:baseline;gap:9px}.data b,.data small{display:inline;margin:0;font-size:11px}.data small:nth-of-type(3),.data b:nth-of-type(3){display:none}.right{margin:5px 0 10px}dl{grid-template-columns:repeat(2,1fr)}dl div{padding:13px}dl div:last-child{grid-column:span 2}dd{font-size:20px}canvas{height:245px}#go{margin-left:auto}.tools{gap:4px}.tools button,select{padding:9px}.cta{font-size:13px}footer{flex-wrap:wrap;gap:16px}.chat{padding:0 10px}aside .row{flex-wrap:wrap}#voiceLabel{font-size:12px}aside{margin-top:24px}th,td{padding:6px;font-size:12px}header small{display:none}}
+</style></head>
+<body><header><div class="row"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="a" x2="0.8" y2="1"><stop stop-color="#98fbff"/><stop offset=".45" stop-color="#00f0ff"/><stop offset="1" stop-color="#8750ff"/></linearGradient></defs><path d="M50.00 5.00L88.97 72.50M50.00 5.00L26.00 50.00M50.00 5.00L74.00 50.00M88.97 27.50L50.00 95.00M88.97 27.50L38.00 29.22M88.97 27.50L62.00 70.78M88.97 72.50L11.03 72.50M88.97 72.50L62.00 29.22M88.97 72.50L38.00 70.78M50.00 95.00L11.03 27.50M50.00 95.00L74.00 50.00M50.00 95.00L26.00 50.00M11.03 72.50L50.00 5.00M11.03 72.50L62.00 70.78M11.03 72.50L38.00 29.22M11.03 27.50L88.97 27.50M11.03 27.50L38.00 70.78M11.03 27.50L62.00 29.22M62.00 29.22L74.00 50.00M74.00 50.00L62.00 70.78M62.00 70.78L38.00 70.78M38.00 70.78L26.00 50.00M26.00 50.00L38.00 29.22M38.00 29.22L62.00 29.22" stroke="url(#a)" fill="none" stroke-width="3.3" stroke-linejoin="round"/><circle cx="50" cy="50" r="7" fill="#dcffff"/></svg><strong>PLEROMA-27 Ω</strong> <small>13.1</small></div>
+<nav><button class="on" id="talk">Диалог</button><button id="info">Архитектура</button></nav>
+<a class="cta" id="download" href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip">↓ Скачать</a></header>
+<main id="main"><div class="hero"><canvas aria-label="Вращаемая проекция 240 корней E₈"></canvas>
+<div class="data"><small>РЕЖИМ</small><b id="chip">JS · Демо</b><small>ПИК RSS</small><b id="ram">—</b><small>JIT</small><b id="timing">—</b></div>
+<div class="data right"><small>ЦИКЛ</small><b id="turn">0° / 720°</b><small>РЕЗОНАНС τ</small><b id="tau">—</b><small>ВЫДАЧА</small><b id="burst">—</b></div>
+<span id="phase">Готов к работе</span><h1 id="title">Что исследуем?</h1></div>
+<div class="chat"><div id="history" aria-live="polite"></div><div class="box"><textarea id="input" aria-label="Ваш запрос" placeholder="Напишите вопрос…" maxlength="32000"></textarea>
+<div class="tools"><select id="mode" aria-label="Режим"><option value="jit">JIT · Расчёт</option><option value="sat">Логика</option><option value="numeric">Поиск факта</option><option value="analyze">Анализ</option><option value="solve">Синтез</option><option value="generate">Генерация</option><option value="python">Python</option><option value="consolidate">Журнал</option></select>
+<button id="sample">Пример</button><button id="mic" aria-label="Диктовка" title="Голосовой ввод">🎙</button><label id="voiceLabel"><input type="checkbox" id="voice"> Голос</label><button id="go">Отправить ↑</button></div></div>
+<div class="row"><div id="hint"></div><button id="clear" hidden>Очистить</button></div><div id="platform" hidden></div></div></main>
+<section id="architecture" hidden><h1>Как устроена PLEROMA</h1><p>Base-243 хранит пять тритов в байте. В LUT dot маски SIMD заменяют умножения. Остальные этапы используют арифметику FP32. 720° Dirac Ring State отмечает накопление, инверсию и очистку голосов. E₈ + INT8 + MaxSim последовательно сужают числовой поиск. JIT Micro-Brain решает Ridge на 64 фрагментах и квантует адаптер методом GPTQ. На EPYC 9V74 историческая медиана v13.0 равна 192 525 ток/с на 256 жадных шагах. В контрольной серии v13.1 получено 135 847 ток/с. RSS измерен для готовых ID без токенизации и браузера.</p><h2>Сравнение архитектур</h2><table><tr><td>Модель</td><td>Контекст</td><td>Выдача</td></tr><tr><td>Transformer</td><td>Внимание по истории</td><td>По одному шагу с KV-кэшем</td></tr><tr><td>Llama</td><td>Авторегрессионный Transformer</td><td>Возможны GQA и спекулятивная выдача</td></tr><tr><td>RWKV</td><td>Рекуррентное состояние</td><td>Последовательные обновления</td></tr><tr><td>PLEROMA-27</td><td>Префиксы, рекуррентный блок и индекс</td><td>До 16 ID в пакете, точная проверка по шагам</td></tr></table><h2>10 областей применения</h2><details><summary>01 · Edge AI без GPU</summary>На ноутбуке разберите запрос локально. На Android запускайте сервер через Termux, на iOS доступна демонстрация PWA.</details><details><summary>02 · Личная память</summary>Потоковый индекс обрабатывает числовые факты и переопределения переменных. Для 10,48 млн входных ID измерен расход памяти. Полное запоминание документа не гарантируется.</details><details><summary>03 · Сравнение научных гипотез</summary>Разделите наблюдения и модели, проверьте числовой баланс и противоречия без этапа RLHF. Высокое согласие голосов не подтверждает истинность.</details><details><summary>04 · Аудит монорепозитория</summary>Передавайте извлечённые параметры и связи в numeric или SAT. Для полного аудита кода потребуются парсер и независимое ревью.</details><details><summary>05 · Робототехника и БПЛА</summary>Сопоставляйте журналы датчиков с ограничениями в симуляторе. Жёсткие сроки и безопасность управления не сертифицированы.</details><details><summary>06 · Корпоративный контур</summary>Локальный сервер слушает loopback. Не отправляйте документы в веб-сборщик. Защита хоста и контроль доступа остаются задачей администратора.</details><details><summary>07 · Встраивание через C ABI</summary>Подключите pocket.h и откройте индекс через pl_open. Интерфейс предоставляет локальный поиск и расчёт, языковой сервер поставляется отдельно.</details><details><summary>08 · Обмен E₈</summary>Перенесите проверенные сигнатуры между доверенными узлами в двух рамках по 64 байта. SHA-256 проверяет целостность. Для P2P нужны транспорт и аутентификация.</details><details><summary>09 · FPGA и ASIC</summary>Используйте lut.hpp как эталон логики масок и сумм. Аппаратный прототип и измерения энергопотребления пока отсутствуют.</details><details><summary>10 · Полевой справочник</summary>Загрузите проверенные инструкции для экспедиции, инженерной или медицинской команды. Контроль специалиста обязателен, клиническая точность не оценивалась.</details></section>
+<aside><div class="row"><small>ЗАМЕРЫ v13.0 · EPYC 9V74 · 1 ПОТОК</small><button id="more">Методика ↗</button></div>
+<dl><div><dt>DECODE · ТОК/С</dt><dd>192 525</dd></div><div><dt>BASE-243 · ЯДРО</dt><dd>1,47 МБ</dd></div><div><dt>RSS · 10,48M ID</dt><dd>24,5 МБ</dd></div><div><dt>JIT · МЕДИАНА</dt><dd>0,21 мс</dd></div><div><dt>LUT DOT · MUL</dt><dd>0 операций</dd></div></dl></aside>
+<footer><span>PLEROMA-27 Ω · AGPL-3.0</span><a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/pleroma">Исходный код ↗</a><a href="https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/https://github.com/Valentin-Kretov/Kretov-Matrix-3.0RT.md">Протокол измерений ↗</a></footer>
+<script>
+const $=s=>document.getElementById(s), cv=document.querySelector('canvas'),g=cv.getContext('2d');
+const examples={consolidate:'kinetic energy\n0.86 0.9 -0.02',jit:'кинетическая энергия масса скорость x=2 y=3\n---\na=1; a->b; b+c=0',sat:'a=1; a->b; b=-1',analyze:'[E] 0 1\n[E] 1 3\n[E] 2 5\n[E] 3 7\n[M] -1 0.94\n[H] 1 0.86\n[B] 9 -3 -4\n[V] 1 1 0 0 0 0 0 0\nЗначит, так будет всегда.',solve:'{"name":"transform","args":["x","k","b"],"examples":[[2,3,1,7],[5,4,-3,17],[-1,3,2,-1],[0,9,7,7]]}',numeric:'The viaduct span over the bay measures 347 feet.\nHow long is the bridge crossing?',python:'def compare_items(left, right):\n    ',generate:'import torch\n'};
+const hints={consolidate:'Первая строка — метка. Далее оценки в интервале от −1 до 1 без нуля. Запуск записывает согласованные оценки в локальный журнал.',jit:'Введите тему из базы. Необязательные ограничения идут после строки --- и проверяются отдельно.',sat:'Переменные принимают −1, 0, 1. Пример: a=1; a->b; b+c=0.',analyze:'[E] x y · [M] и [H] позиция вес · [B] баланс · [V] восемь координат. Можно ввести обычный текст.',solve:'JSON. В каждой строке последнее число — ожидаемый ответ.',numeric:'Последняя строка — вопрос. Факты введите выше.',python:'Простая сигнатура функции. Проверка не выполняется.',generate:'Экспериментальная генерация BPE.'};
+function example(){let k=$('mode').value;$('input').value=examples[k];$('hint').textContent=hints[k];$('hint').style.cssText='font-size:12px;color:#95aabf;margin-bottom:16px'}
+$('sample').onclick=example;$('mode').onchange=example;example();
+let rot=0,tilt=.25,drag=false,T=0,C=0,E=Array(8).fill(0),active=false;
+cv.onpointerdown=e=>{drag=true;cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(drag){rot+=e.movementX*.01;tilt+=e.movementY*.01}};cv.onpointerup=cv.onpointercancel=()=>drag=false;
+const roots=[];
+for(let i=0;i<8;i++)for(let j=i+1;j<8;j++)for(let a of [1,-1])for(let b of [1,-1]){let v=Array(8).fill(0);v[i]=a;v[j]=b;roots.push(v)}
+for(let i=0;i<256;i++){let v=Array.from({length:8},(_,j)=>(i>>j&1)?-.5:.5);if(v.filter(x=>x>0).length%2===0)roots.push(v)}
+let dot=(v,w)=>v.reduce((a,x,i)=>a+x*w[i],0),base=roots.map(v=>[1,2,3].map(k=>dot(v,v.map((_,j)=>Math.cos((j+.5)*k*Math.PI/8)))/2));
+let edges=[];base.forEach((v,i)=>{for(let j=0;j<i;j++)if(dot(roots[i],roots[j])===1&&Math.hypot(...v.map((x,k)=>x-base[j][k]))<.52)edges.push([i,j])});
+const demo=false;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let speed=0,angle=0,pulse=0;
+function draw(ms){
+ let w=cv.clientWidth,h=cv.clientHeight,r=Math.min(w,h)*.304,d=Math.min(devicePixelRatio,2);
+ if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+ g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);
+ pulse*=.955;
+ let a=rot+(reduced?0:ms*.000135+angle*.001+pulse*.26),b=tilt+.24*T;
+ g.save();g.translate(w/2,h/2);
+ for(let i=0;i<3;i++){g.rotate(.75);g.strokeStyle=['#7a7aff40','#00f0ff52','#bdacff38'][i];g.lineWidth=.85;g.beginPath();g.ellipse(0,0,r*1.65,r*(.5+.09*i),a*.6,0,7);g.stroke()}
+ g.restore();
+ let p=base.map(([x,y,z],i)=>{let u=x*Math.cos(a)-z*Math.sin(a),v=x*Math.sin(a)+z*Math.cos(a),q=dot(E,roots[i]);let shift=active&&!reduced?(1-C)*.14*Math.sin(5*u+ms*.003+T*3)*(q>=0?1:-1):0;return [w/2+r*(u+shift),h/2+r*(y*Math.cos(b)-v*Math.sin(b)+shift),v*Math.cos(b)+y*Math.sin(b),q]});
+ let color=g.createLinearGradient(w/2-r,h/2-r,w/2+r,h/2+r);color.addColorStop(0,'#d7faff');color.addColorStop(.38,'#00f0ff');color.addColorStop(.77,'#7571ff');color.addColorStop(1,'#ac6eff');
+ g.lineWidth=.85;g.strokeStyle=color;g.globalAlpha=.34+pulse*.25;g.beginPath();for(let [i,j] of edges){g.moveTo(p[i][0],p[i][1]);g.lineTo(p[j][0],p[j][1])}g.stroke();
+ for(let [x,y,z,q] of p){g.fillStyle=q<0&&C<.75?'#ffb386':z>1?'#e4fcff':color;g.globalAlpha=Math.max(.2,.72+z*.3);g.beginPath();g.arc(x,y,Math.max(1,1.9+z+Math.abs(q)),0,7);g.fill()}
+ g.globalAlpha=1;if(!reduced)requestAnimationFrame(draw)
+}
+requestAnimationFrame(draw);
+if(reduced)window.addEventListener('resize',()=>draw(0));
+function device(t){if(t.backend)$('chip').textContent=t.backend;if(t.rss)$('ram').textContent=t.rss.toFixed(2)+' МБ';if(t.ms!==undefined)$('timing').textContent=t.ms.toFixed(3)+' мс'}
+function telemetry(t){
+ device(t);if(t.angle!==undefined){angle=t.angle;$('turn').textContent=angle+'° / 720°';if(t.width){speed=t.rate;$('burst').textContent=Math.round(speed).toLocaleString('ru')+' ток/с';pulse=Math.min(1,.2+speed/200000)}}
+ if(t.angle===undefined||t.angle===360&&t.C>0){T=t.tau||0;C=t.C||0;E=t.e8||roots[t.root]||Array(8).fill(0);$('tau').textContent=T.toFixed(3);active=true}
+ if(t.phase)$('phase').textContent=t.phase;if(reduced)draw(0)
+}
+const pause=n=>new Promise(r=>setTimeout(r,n));
+async function simulate(txt,mode,out){
+ const nums=Array.from(txt.matchAll(/[xy]\s*=\s*(\d+(?:\.\d+)?)/gi),m=>Number(m[1]));
+ let answer='В демо доступны расчёт кинетической энергии, проверка логики и обзор E₈. Выберите пример или запустите движок локально.';
+ if(/энерг|kinetic/i.test(txt)&&nums.length===2)answer='Кинетическая энергия\nE = ½mv² = ½ × '+nums[0]+' × '+nums[1]+'² = '+nums[0]*nums[1]**2/2+' Дж.\nМасса задана в кг, скорость в м/с.';
+ else if(mode==='sat'&&txt.trim()===examples.sat)answer='UNSAT · Из a = 1 и a → b следует b = 1. Это противоречит b = −1.';
+ else if(/e8|e₈|решётк|кристалл/i.test(txt))answer='Проекция E₈ строится из 112 корней с двумя ненулевыми координатами и 128 полупозиций с чётным числом минусов. Перетащите кристалл, чтобы повернуть его.';
+ else if(/lut|243|трит/i.test(txt))answer='Пять тритов дают 243 комбинации. Каждая помещается в одном байте. При загрузке движок переводит строку в формат, удобный для SIMD.';
+ for(const i of [0,360,720]){telemetry({phase:'Симуляция · '+i+'°',angle:i,C:.85,tau:.32});pulse=1;await pause(320)}
+ for(const s of answer.match(/.{1,14}|\n/g)){out.textContent+=s;await pause(20)}
+}
+$('go').onclick=async()=>{
+ if($('go').disabled||!$('input').value.trim())return;
+ let mode=$('mode').value,txt=$('input').value,lines=txt.trim().split('\n'),messages=[{role:'user',content:txt}];if(mode==='numeric'){let last=lines.pop();messages=[{role:'system',content:lines.join('\n')},{role:'user',content:last}]}
+ const history=$('history'),card=document.createElement('article'),q=document.createElement('p'),out=document.createElement('div');q.textContent=txt;
+ if($('out'))$('out').removeAttribute('id');out.id='out';card.append(q,out);history.append(card);if(history.children.length>15)history.firstChild.remove();
+ $('clear').hidden=false;$('title').hidden=true;$('go').disabled=$('clear').disabled=true;$('input').value='';$('timing').textContent=$('burst').textContent='—';telemetry({phase:'Чтение'});history.scrollTop=history.scrollHeight;
+ try{if(demo)await simulate(txt,mode,out);else{
+let res=await fetch('/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages,pleroma_mode:mode,stream:true,temperature:0,max_tokens:mode==='generate'?96:mode==='python'?48:4096})});if(!res.ok)throw Error('HTTP '+res.status);
+let reader=res.body.getReader(),dec=new TextDecoder(),buf='',doneFlag=false;
+while(true){let {value,done}=await reader.read();if(done)break;buf+=dec.decode(value,{stream:true});let rows=buf.split('\n');buf=rows.pop();for(let row of rows){if(!row.startsWith('data: '))continue;if(row.includes('data: [DONE]')){doneFlag=true;continue}let d=JSON.parse(row.slice(6)).choices[0].delta;if(d.telemetry){telemetry(d.telemetry);if(d.telemetry.angle===undefined)await new Promise(r=>setTimeout(r,45))}if(d.content)$('out').textContent+=d.content}}
+if(!doneFlag)throw Error('Поток прерван')
+ }
+ $('phase').textContent=demo?'Демо · результат JS':'Готово';
+ if($('voice').checked&&window.speechSynthesis){let u=new SpeechSynthesisUtterance(out.textContent);u.lang='ru-RU';let voice=speechSynthesis.getVoices().find(v=>v.localService&&v.lang.startsWith('ru'));if(voice){u.voice=voice;speechSynthesis.speak(u)}else $('phase').textContent='Нет локального русского голоса'}
+ }catch(e){$('phase').textContent='Ошибка';out.textContent=String(e);$('input').value=txt}finally{active=false;$('go').disabled=$('clear').disabled=false;history.scrollTop=history.scrollHeight;out.scrollIntoView({block:'nearest'})}
+};
+$('input').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('go').click()}};
+$('clear').onclick=()=>{$('history').replaceChildren();$('title').hidden=false;$('clear').hidden=true;window.speechSynthesis?.cancel();example()};
+function show(info){$('main').hidden=info;$('architecture').hidden=!info;$('talk').classList.toggle('on',!info);$('info').classList.toggle('on',info);window.scrollTo(0,0)}
+$('info').onclick=$('more').onclick=()=>show(true);$('talk').onclick=()=>show(false);
+if(location.protocol!=='file:'&&'serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{$('phase').textContent='Кэш недоступен'});
+if(!demo){$('chip').textContent='CPU';fetch('/status').then(r=>r.json()).then(device).catch(()=>{$('phase').textContent='Запустите локальный сервер'})}
+else{
+ $('title').textContent='Попробуйте PLEROMA';$('phase').textContent='Интерактивное демо · JavaScript';
+ for(let option of [...$('mode').options])if(!['sat','jit','generate'].includes(option.value))option.remove();
+ examples.generate='Как устроена решётка E₈?';examples.jit='Кинетическая энергия при x=2 кг и y=3 м/с';for(let k in hints)hints[k]='Симуляция в браузере · данные остаются на устройстве.';example();
+ let ua=navigator.userAgent,os=/iPhone|iPad|iPod/.test(ua)||/Mac/.test(ua)&&navigator.maxTouchPoints>1?'iOS':/Android/.test(ua)?'Android':/Win/.test(ua)?'Windows':/Mac/.test(ua)?'macOS':'Linux';
+ $('download').textContent=os==='iOS'?'Установить PWA':'↓ Скачать · '+os;
+ $('platform').hidden=false;
+ $('platform').textContent=({iOS:'Safari → Поделиться → На экран «Домой». На iOS доступно демо. Для C++ нужен отдельный хост.',Windows:'Windows · Запустите START_WINDOWS.bat в распакованной папке. Нужен WSL2 с Ubuntu.',macOS:'macOS · Откройте START_MAC.command. Для сборки нужны Command Line Tools и Homebrew.',Linux:'Linux · В папке проекта выполните bash START_LINUX_MAC.sh',Android:'Android · В домашнем каталоге Termux выполните bash START_ANDROID_TERMUX.sh'})[os];
+ if(os==='iOS')$('download').href='#platform';
+ let a=document.createElement('a');a.href='https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip';a.style.color='#61efff';a.textContent=' Скачать проект для локального запуска ↗';$('platform').append(a)
+}
+const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+ $('mic').onclick=async()=>{
+    if(!Speech){$('phase').textContent='Распознавание недоступно';return}
+    const rec=new Speech();rec.lang='ru-RU';
+    if(!('processLocally' in rec)){$('phase').textContent='Нет локального распознавания. Используйте диктовку клавиатуры.';return}
+    rec.processLocally=true;
+    rec.onresult=e=>{$('input').value=e.results[0][0].transcript;$('phase').textContent='Проверьте распознанный текст'};
+    rec.onerror=e=>{$('phase').textContent='Микрофон · '+e.error};
+    try{rec.start();$('phase').textContent='Слушаю…'}catch(e){$('phase').textContent=String(e)}
+ };
+</script></body></html>
