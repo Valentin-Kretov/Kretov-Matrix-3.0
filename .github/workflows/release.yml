@@ -5,6 +5,12 @@ on:
     paths: ['.github/workflows/release.yml']
     tags: ['v13.1.*']
   workflow_dispatch:
+    inputs:
+      target:
+        description: Build selection
+        type: choice
+        options: [macos, all]
+        default: macos
 permissions:
   contents: read
 concurrency:
@@ -29,7 +35,7 @@ jobs:
           name: source
           path: pleroma/PLEROMA-27-Omega-v13.1-Release.zip
   build:
-    if: startsWith(github.ref, 'refs/tags/v13.1.') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[rebuild-macos]'))
+    if: startsWith(github.ref, 'refs/tags/v13.1.') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.target == 'all')
     strategy:
       fail-fast: false
       matrix:
@@ -57,7 +63,7 @@ jobs:
           pid=$!
           trap 'kill "$pid"' EXIT
           curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:8080/status
-          zip -r PLEROMA-${{ matrix.name }}.zip bin START* *.hpp *.cpp *.sh *.py model.p13 *.bin vocab.hex model.tiktoken data/crystal.bin index.html sw.js *.webmanifest icon*.png LICENSE PYTORCH-LICENSE README.md
+          zip -r PLEROMA-${{ matrix.name }}.zip bin START* *.hpp *.cpp *.sh *.py model.p13 *.bin vocab.hex model.tiktoken data/crystal.bin index.html sw.js *.webmanifest icon*.png LICENSE PYTORCH-LICENSE README.md QA.md REPORT.md assets requirements.txt
       - uses: actions/upload-artifact@v5
         with:
           name: ${{ matrix.name }}
@@ -94,7 +100,7 @@ jobs:
           pid=$!
           trap 'kill "$pid"' EXIT
           curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:8080/status
-          zip -r PLEROMA-${{ matrix.name }}.zip bin START* *.hpp *.cpp *.sh *.py model.p13 *.bin vocab.hex model.tiktoken data/crystal.bin index.html sw.js *.webmanifest icon*.png LICENSE PYTORCH-LICENSE README.md
+          zip -r PLEROMA-${{ matrix.name }}.zip bin START* *.hpp *.cpp *.sh *.py model.p13 *.bin vocab.hex model.tiktoken data/crystal.bin index.html sw.js *.webmanifest icon*.png LICENSE PYTORCH-LICENSE README.md QA.md REPORT.md assets requirements.txt
       - uses: actions/upload-artifact@v5
         with:
           name: ${{ matrix.name }}

@@ -19,4 +19,4 @@ Linux x86-64, AMD EPYC 9V74, процесс с одним потоком, -O3 -W
 - audit.py дал 25/25 на близких фактах. algo_test.py дал 10/10 в Linux seccomp. Это поиск по заданному языку программ.
 - 10 000 циклов кольца без вызовов отслеживаемого operator new. Отдельно 10 000 HTTP-запросов. ASan и UBSan, без LSan.
 - HTTP JSON, SSE, блокировка постороннего Origin, Node с имитацией Canvas и тест трёх автономных сценариев демо. Проверка 60 FPS и голосовых сервисов на устройствах не проводилась.
-- В Linux проверена локальная сборка. Сборки для остальных ОС требуют проверки на целевых машинах. На Windows используется WSL2 Ubuntu, на iOS доступно демо. ARM NEON по результатам v13.0 проверялся в эмуляции.
+- [GitHub Actions](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/actions/runs/52561668302) проверил запуск сервера и ответ /status на Linux x64, Linux ARM64 и macOS 15 (Apple Clang 17, ARM NEON). В Windows проверена упаковка запуска через WSL2 Ubuntu. На iOS доступно демо.

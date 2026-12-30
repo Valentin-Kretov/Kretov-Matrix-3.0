@@ -54,6 +54,11 @@ jobs:
       - name: Audit proposed fundamental constant relations
         run: python validation/constants.py
 
+      - name: Run full Matrix verification
+        run: python -B verify_all.py
+      - name: Validate release links and sitemap
+        run: python -B .github/check_publication.py
+
       - name: Publish validation summary
         run: |
           cat >> "$GITHUB_STEP_SUMMARY" <<'EOF'

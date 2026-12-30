@@ -1,0 +1,46 @@
+name: Verify and refresh v13.1.0 archives
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refresh.yml', '.github/refresh_assets.py']
+permissions:
+  contents: read
+concurrency: release-${{ github.ref }}
+jobs:
+  verify:
+    if: contains(github.event.head_commit.message, '[refresh-13.1]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B .github/check_publication.py
+      - working-directory: pleroma
+        run: |
+          python restore.py
+          python package_release.py
+          echo '1b7cf70e5d8849176ddf1d068d8f12c4221c69670cf64926c5c337a022a8b696  PLEROMA-27-Omega-v13.1-Release.zip' | sha256sum -c -
+  refresh:
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: pleroma
+        run: |
+          python restore.py
+          python package_release.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v13.1.0 --dir previous --pattern 'PLEROMA-linux-*.zip' --pattern 'PLEROMA-windows-*.zip' --pattern 'PLEROMA-macos-*.zip'
+          python .github/refresh_assets.py

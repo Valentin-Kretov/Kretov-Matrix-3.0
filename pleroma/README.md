@@ -2,9 +2,9 @@
 
 # PLEROMA-27 Ω · CPU inference engine v13.1
 
-![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-604bff) ![C++20](https://img.shields.io/badge/C%2B%2B-20-14728c) ![Zero-Multiplication Base-243 LUT](https://img.shields.io/badge/Base--243-LUT_dot_0_MUL-117668) ![192k tok/s CPU](https://img.shields.io/badge/v13.0-192k_tok%2Fs_CPU-09666d) ![10M+ Context](https://img.shields.io/badge/context-10M%2B-3452a3) ![24.5 MB RAM](https://img.shields.io/badge/BPE_ID-24.5_MB_RAM-6341a8)
+![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-604bff) ![C++20](https://img.shields.io/badge/C%2B%2B-20-14728c) ![Zero-Multiplication Base-243 LUT](https://img.shields.io/badge/Base--243-LUT_dot_0_MUL-117668) ![135847 tok/s CPU](https://img.shields.io/badge/v13.1-135847_tok%2Fs_CPU-09666d) ![10M+ Context](https://img.shields.io/badge/context-10M%2B-3452a3) ![24.5 MB RAM](https://img.shields.io/badge/BPE_ID-24.5_MB_RAM-6341a8)
 
-**[↓ Download & Run](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip) · [Live Demo](https://valentin-kretov.github.io/Kretov-Matrix-3.0/pleroma/docs/) · [GitHub Releases](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v13.1.0) · [Архив Matrix 3.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/legacy-v1)**
+**[↓ Выбрать сборку](#быстрый-запуск) · [Live Demo](https://valentin-kretov.github.io/Kretov-Matrix-3.0/pleroma/docs/) · [GitHub Releases](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v13.1.0) · [Архив Matrix 3.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/legacy-v1)**
 
 Локальный CPU-движок Валентина Кретова. Пакетное декодирование, числовой поиск по длинному контексту, символьная проверка и PWA. Языковые веса занимают 1 467 934 байта. Для индекса, Python и тестов нужны дополнительные файлы.
 
@@ -14,11 +14,16 @@
 
 |Система|Действие|
 |---|---|
-|[Windows 11](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip)|START_WINDOWS.bat в WSL2 с Ubuntu. Если WSL отсутствует, выполните wsl --install -d Ubuntu и завершите настройку Ubuntu.|
-|[macOS](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip)|START_MAC.command. Требуются Command Line Tools и Homebrew для json-c.|
-|[Linux](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip)|bash START_LINUX_MAC.sh в Ubuntu или Debian.|
+|[Windows 11 x64](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-windows-wsl2.zip)|START_WINDOWS.bat в WSL2 с Ubuntu. Если WSL отсутствует, выполните wsl --install -d Ubuntu и завершите настройку Ubuntu.|
+|[macOS · Apple Silicon](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-macos-arm64.zip)|START_MAC.command. Требуются Command Line Tools и Homebrew для json-c.|
+|[Linux ARM64](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-linux-arm64.zip)|`bash START_LINUX_MAC.sh` на aarch64.|
+|[Linux x64](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-linux-x64.zip)|bash START_LINUX_MAC.sh в Ubuntu или Debian, CPU x86-64-v3.|
 |[Android](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip)|В домашнем каталоге Termux выполните bash START_ANDROID_TERMUX.sh.|
 |[iOS](https://valentin-kretov.github.io/Kretov-Matrix-3.0/pleroma/docs/)|В Safari выберите «Поделиться» → «На экран Домой». Браузерная демонстрация без нативного C++.|
+
+[Полный комплект исходников и тестов](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/PLEROMA-27-Omega-v13.1-Release.zip) · [SHA-256](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/download/v13.1.0/SHA256SUMS.txt)
+
+Для Intel Mac и x64 без x86-64-v3 выберите исходники. На macOS для сборки нужны Xcode Command Line Tools и Homebrew. На Linux проверьте архитектуру командой `uname -m`. Для проверки ZIP сравните вывод `sha256sum PLEROMA-*.zip` (macOS — `shasum -a 256 PLEROMA-*.zip`) с SHA-256 релиза.
 
 ## Архитектура и ограничения
 

@@ -9,7 +9,9 @@ if [ "$system" = Darwin ];then
   xcode-select -p >/dev/null || { echo "Run xcode-select --install"; exit 1; }
   command -v brew >/dev/null || { echo "Homebrew required for json-c"; exit 1; }
   brew list json-c >/dev/null 2>&1 || brew install json-c
-  export LIBRARY_PATH="$(brew --prefix json-c)/lib:${LIBRARY_PATH:-}"
+  prefix="$(brew --prefix json-c)"
+  export CPATH="$prefix/include${CPATH:+:$CPATH}"
+  export LIBRARY_PATH="$prefix/lib${LIBRARY_PATH:+:$LIBRARY_PATH}"
 elif [ -z "${TERMUX_VERSION:-}" ] && command -v apt-get >/dev/null;then
   if ! dpkg-query -W -f='${Status}\n' g++ libjson-c-dev libssl-dev python-is-python3 libseccomp2 2>/dev/null | grep -c 'install ok installed' | grep -qx 5;then
     admin=()
