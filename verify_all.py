@@ -100,6 +100,7 @@ def main():
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_incidence.py")],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_port_bridge.py")],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_axial_modes.py")],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"-B",str(ROOT/"verify_six_orbits.py")],cwd=ROOT,check=True)
     axis_memory()
     neutrino_report()
     print('ALL BENCHMARKS VERIFIED')
