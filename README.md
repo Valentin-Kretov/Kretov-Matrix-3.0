@@ -36,7 +36,9 @@ python -B verify_all.py
 python -B validation/active_center/verify_class_operator.py
 ```
 
-Python 3.10+ · first command after changing directories ends with `ALL BENCHMARKS VERIFIED`. The 13-cell AND cascade covers eight inputs and 64 launches. The [port check](verify_port_bridge.py) compares both opposite-side matchings of every face with the ternary class operator. Its adjacent gap is √(2/9). [Derivation from the discrete action and exact energy remainder](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/PORT_ACTION.md). The combinatorial Laplacian of Γ₂₇ has gap 1. Exact arithmetic in the discrete tests and time integration in the field experiment have different error models.
+Python 3.10+ · first command after changing directories ends with `ALL BENCHMARKS VERIFIED`. The 13-cell AND cascade covers eight inputs and 64 launches. The [port check](verify_port_bridge.py) compares both opposite-side matchings of every face with the ternary class operator. Its adjacent gap is √(2/9). [Derivation from the discrete action and exact energy remainder](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/PORT_ACTION.md). The combinatorial Laplacian of Γ₂₇ has gap 1.
+
+[Axial mode test](verify_axial_modes.py) · [Koide readout and mass-ratio comparison](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/KOIDE_FLOW.md). The three even modes at eigenvalue 3 give equal projected norms for the central input and the contrast of a unit coherent port pair. Exact arithmetic in the discrete tests and time integration in the field experiment have different error models.
 
 ## Why balanced ternary? · Зачем три состояния
 
