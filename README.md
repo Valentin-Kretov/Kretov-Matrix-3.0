@@ -379,6 +379,10 @@ For the [Δ(27) phase](verify_delta_phases.py), the exponent along an axis is, u
 
 The real part of the phase factor is 1 for exponent zero and −1/2 otherwise. The three class means are therefore **1/2, 0, −1/2**. Reversing the order preserves each real part. Equal counting gives an axial mean of $(12-8)/(2·44)=1/22$ and a fraction $24/44=6/11$ visiting all layers. Identifying that fraction with a physical transition probability requires a dynamical argument.
 
+### Что сохраняет оболочка, когда центр молчит
+
+В Матрице Кретова противоположности − и + соотнесены через общий центр 0∞. Что узнает наблюдатель внутри ячейки, если ему доступны только отношения на периферии? [От 44 троек к локальному движению](research/closure/RESULTS.md) · [Встречное чтение в K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/research/ternary-shell-balance/research/CIRCULATION.md). Здесь разделены авторское понимание Полноты, точные свойства троек и открытый вопрос о физической природе массы и гравитации.
+
 ## Shell records and probe response
 
 In Valentin Alexandrovich Kretov's 27-node model, a pair of sign-reversed probes recovers the free probe trit at every site for 120 admissible launch states per oriented source. The calculations use the synchronous update with the numerical center fixed at zero. The result identifies a source in a finite automaton. A physical law of gravitational acceleration remains open.
