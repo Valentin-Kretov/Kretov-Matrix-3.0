@@ -38,6 +38,8 @@ python -B validation/active_center/verify_class_operator.py
 
 Python 3.10+ · first command after changing directories ends with `ALL BENCHMARKS VERIFIED`. The 13-cell AND cascade covers eight inputs and 64 launches. The [port check](verify_port_bridge.py) compares both opposite-side matchings of every face with the ternary class operator. Its adjacent gap is √(2/9). [Derivation from the discrete action and exact energy remainder](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/PORT_ACTION.md). The combinatorial Laplacian of Γ₂₇ has gap 1.
 
+[Delta(27) phases](verify_delta_phases.py) · [Jarlskog invariant and spectral bound](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/DELTA_CP.md). Of 44 balanced shell triples, 24 visit all three layers. The mean central phase factor for a port axis is 1/22 when both orientations have equal weight.
+
 [Neutral channel covariance](verify_mass_channels.py) · [Mass operators and mixing](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/MASS_OPERATOR.md). All 96 split neutral pairs give the same covariance spectrum. The comparison tests two mass rules and an equal-link constraint separately.
 
 [Corner modes](verify_corner_modes.py) · [Nonlinear evolution and Albert spectrum](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/CORNER_MODE.md). At eigenvalue 3, exactly 20 nonzero ternary fields occur. Only the two signs of xyz vanish at the center and every port.
