@@ -38,6 +38,8 @@ python -B validation/active_center/verify_class_operator.py
 
 Python 3.10+ · first command after changing directories ends with `ALL BENCHMARKS VERIFIED`. The 13-cell AND cascade covers eight inputs and 64 launches. The [port check](verify_port_bridge.py) compares both opposite-side matchings of every face with the ternary class operator. Its adjacent gap is √(2/9). [Derivation from the discrete action and exact energy remainder](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/PORT_ACTION.md). The combinatorial Laplacian of Γ₂₇ has gap 1.
 
+[Corner modes](verify_corner_modes.py) · [Nonlinear evolution and Albert spectrum](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/CORNER_MODE.md). At eigenvalue 3, exactly 20 nonzero ternary fields occur. Only the two signs of xyz vanish at the center and every port.
+
 [Two ternary quadratures](verify_tetrahedral_pairs.py) · [K₅ periodic orbit and port response](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/SIMPLEX_ORBIT.md). Of 361 ordered pairs of zero-sum tetrahedral inputs, 96 yield three distinct harmonic period averages, all with the same sorted values (1, 5, 6).
 
 [Exact 27-to-6 reduction](verify_six_orbits.py) · [Autonomous field and oscillator](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/FREE_CELL.md). For initial data invariant under sign flips and exchange of the two transverse axes, six orbit amplitudes retain all 54 bonds and the local nonlinear force.

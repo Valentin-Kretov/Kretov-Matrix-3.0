@@ -102,6 +102,7 @@ def main():
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_axial_modes.py")],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_six_orbits.py")],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_tetrahedral_pairs.py")],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"-B",str(ROOT/"verify_corner_modes.py")],cwd=ROOT,check=True)
     axis_memory()
     neutrino_report()
     print('ALL BENCHMARKS VERIFIED')
