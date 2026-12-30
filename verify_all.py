@@ -97,6 +97,7 @@ def main():
         print(f'Running {file}',flush=True)
         subprocess.run([sys.executable,'-B',str(AUDIT/file)],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_fullness.py")],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"-B",str(ROOT/"verify_incidence.py")],cwd=ROOT,check=True)
     axis_memory()
     neutrino_report()
     print('ALL BENCHMARKS VERIFIED')

@@ -6,7 +6,9 @@
 
 Valentin Alexandrovich Kretov describes his programme in these terms. **Kretov Matrix 3.0 is a discrete model of the universe and a promising next-generation Theory of Everything.** This repository implements its local balanced ternary cell. [K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) develops the geometry, [26 relations](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/RELATIONS.md) and [PLEROMA-27 Ω v13.1](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/pleroma).
 
-**One cell, two graphs.** Γ₂₇ has 8 corners, 12 edge sites, 6 ports and the center 0∞. Its 54 nearest-neighbor edges differ from the 351 edges of the complete simplex at D = 26. The K-SCSL tower connects 3D to 4D {2,2,2,2}, 8D octonions and E₈, an 11D supergravity analogy and the D = 26 closure. Its φ⁶ simulation tests numerical dynamics. Its physical targets include α⁻¹ = 137.036, H₀ = 67.4074 and 73.0247 km/s/Mpc, and a density scale of 3⁻²⁵⁶.
+**Local 3D propagation · 54 links.** Each step changes one coordinate by one unit. The [dual-tetrahedron incidence test](verify_incidence.py) counts 50 relations on labelled objects, including eight direct center–corner links. [Face paths and the 2/9 port reduction](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/GRAPH_BRIDGE.md).
+
+**From the cell to the simplex.** Γ₂₇ has 8 corners, 12 edge sites, 6 ports and the center 0∞. Its [54 nearest-neighbor edges](geometry/gamma27.py) per open cell differ from the 351 edges of the complete simplex at D = 26. The K-SCSL tower connects 3D to 4D {2,2,2,2}, 8D octonions and E₈, an 11D supergravity analogy and the D = 26 closure. Its φ⁶ simulation tests numerical dynamics. Its physical targets include α⁻¹ = 137.036, H₀ = 67.4074 and 73.0247 km/s/Mpc, and a density scale of 3⁻²⁵⁶.
 
 ## Verified Computational Benchmarks & Experimental Predictions (2027–2030)
 
