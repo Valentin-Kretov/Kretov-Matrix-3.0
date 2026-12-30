@@ -107,6 +107,7 @@ def main():
     subprocess.run([sys.executable,"-B",str(ROOT/"verify_delta_phases.py")],cwd=ROOT,check=True)
     subprocess.run([sys.executable, "-B", str(ROOT/"verify_geometry.py")], cwd=ROOT, check=True)
     subprocess.run([sys.executable, "-B", str(ROOT/"verify_ray_filter.py")], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "-B", str(ROOT/"verify_projective_shell.py")], cwd=ROOT, check=True)
     axis_memory()
     neutrino_report()
     print('ALL BENCHMARKS VERIFIED')

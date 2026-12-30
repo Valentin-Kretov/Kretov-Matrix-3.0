@@ -38,6 +38,8 @@ python -B validation/active_center/verify_class_operator.py
 
 Python 3.10+ · first command after changing directories ends with `ALL BENCHMARKS VERIFIED`. The 13-cell AND cascade covers eight inputs and 64 launches. The [port check](verify_port_bridge.py) compares both opposite-side matchings of every face with the ternary class operator. Its adjacent gap is √(2/9). [Derivation from the discrete action and exact energy remainder](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/PORT_ACTION.md). The combinatorial Laplacian of Γ₂₇ has gap 1.
 
+[Projective shell](verify_projective_shell.py) · [Winding and phase derivation](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/WINDING.md). The 13 ternary directions recover 24 orthogonal pairs and all 572 zero-phase tests for the 44 shell triples.
+
 [Odd-sector filter](verify_ray_filter.py) · [Port dynamics](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/PORT_RAYS.md). Three nearest-neighbour passes recover all 13 directions from opposite impulses with a common component gain of four.
 
 [Exact finite geometry](verify_geometry.py) · [Derivation and companion tests](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/research/FINITE_GEOMETRY.md). The 13 antipodal shell directions realize the Yu–Oh ray set. The verifier checks the rational operator identity, cubical homology, incidence Laplacian and transport curvature.
