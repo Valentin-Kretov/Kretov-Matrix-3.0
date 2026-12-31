@@ -84,3 +84,11 @@ C++20 · Base-243 LUT · 5 trits/byte · 0 multiplications in LUT dot · model.p
 - [validation/verify_two_address_preparation.py](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/2d931ab52b95b96e24e56938afe1706b8390b7ea/validation/verify_two_address_preparation.py)
 - [validation/active_center/verify_class_operator.py](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/2d931ab52b95b96e24e56938afe1706b8390b7ea/validation/active_center/verify_class_operator.py)
 - [validation/active_center/verify_regenerated_cascade.py](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/2d931ab52b95b96e24e56938afe1706b8390b7ea/validation/active_center/verify_regenerated_cascade.py)
+
+
+## Research audit · Научный аудит · 2026-12-31
+
+- [Kretov Matrix 3.0 · Balanced ternary and spectral proofs](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-en.html)
+- [Матрица Кретова 3.0 · Троичная геометрия и доказательства](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-ru.html)
+- [K-SCSL · Field dynamics, data and predictions](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/audit-en.html)
+- [K-SCSL · Динамика поля, данные и предсказания](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/audit-ru.html)

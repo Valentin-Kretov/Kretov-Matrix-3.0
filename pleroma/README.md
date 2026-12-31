@@ -1,5 +1,7 @@
 ![PLEROMA-27 Ω](assets/banner.svg)
 
+**31.12.2026 · [Последний научный аудит](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-ru.html) · [Latest research audit](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-en.html)**
+
 # PLEROMA-27 Ω · CPU inference engine v13.1
 
 ![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-604bff) ![C++20](https://img.shields.io/badge/C%2B%2B-20-14728c) ![Zero-Multiplication Base-243 LUT](https://img.shields.io/badge/Base--243-LUT_dot_0_MUL-117668) ![135847 tok/s CPU](https://img.shields.io/badge/v13.1-135847_tok%2Fs_CPU-09666d) ![10M+ Context](https://img.shields.io/badge/context-10M%2B-3452a3) ![24.5 MB RAM](https://img.shields.io/badge/BPE_ID-24.5_MB_RAM-6341a8)

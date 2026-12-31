@@ -1,5 +1,7 @@
 # Active centers, triplet spectra and delayed wave logic
 
+**31.12.2026 · [Последний научный аудит](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-ru.html) · [Latest research audit](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-en.html)**
+
 A reproducible audit of three proposals for **Kretov Matrix 3.0**, the research framework of Valentin Alexandrovich Kretov. The companion scripts use the labelled dual-tetrahedral cell and balanced-ternary engine. The baseline v3.2 reference is [c868476](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/commit/c868476). The three tests below specify distinct protocols. The signal passing through the logic circuit does not assume the spatial extension used for the wave experiment.
 
 ## Reproduce
