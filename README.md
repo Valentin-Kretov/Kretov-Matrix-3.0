@@ -361,6 +361,28 @@ Coordinatewise addition modulo three and a noncommutative Delta(27) composition 
 [Read the proof](./Equilibrium_Triples_and_Delta27.md) · [View the exact verifier](./validation/verify_delta27_equilibrium.py)
 
 
+### Why the positions of the zeros determine the axial phase
+
+The model starts with balance around the center $0_\infty$. A question about its manifestations can be answered on the shell alone. When three addresses balance, how much of their structure survives in a reading along one port axis?
+
+Write the three distinct noncentral addresses as rows. Exact balance in each column permits either three zeros or a permutation of $(-1,0,+1)$. Call the latter column active. Two active columns must have their zeros in different rows if the third column is inactive. Otherwise one row is the center. With three active columns the zeros can occupy two or three rows. This gives the entire list below. The layer of an address is the number of its nonzero trits.
+
+| Layers | Positions of the zeros in active columns | Unordered triples | Zero phase exponents per fixed axis |
+|---|---|---:|---:|
+| A · 1,1,2 | Two active columns, different rows | 3 × 3 × 2 × 4 / 6 = 12 | 8 |
+| B · 1,2,3 | Three active columns, two zeros in one row | 3 × 2 × 3 × 8 / 6 = 24 | 8 |
+| C · 2,2,2 | Three active columns, three different rows | 6 × 8 / 6 = 8 | 0 |
+
+For A choose the inactive axis and place the two zeros in order. For B choose the repeated row, the single row and the column with the single zero. Each active column has two sign orders. Divide by the six row permutations. This derives 44 directly from the trits.
+
+For the [Δ(27) phase](verify_delta_phases.py), the exponent along an axis is, up to sign, the determinant of the other two columns restricted to the first two rows modulo three. The third row is minus their sum. Thus the determinant vanishes exactly when a transverse column is inactive or the two active transverse columns have their zeros in the same row. Indeed two active columns with the same zero agree up to sign. This selects two of the three inactive-axis choices in A, one of the three single-column choices in B and none in C.
+
+The real part of the phase factor is 1 for exponent zero and −1/2 otherwise. The three class means are therefore **1/2, 0, −1/2**. Reversing the order preserves each real part. Equal counting gives an axial mean of $(12-8)/(2·44)=1/22$ and a fraction $24/44=6/11$ visiting all layers. Identifying that fraction with a physical transition probability requires a dynamical argument.
+
+### Что сохраняет оболочка, когда центр молчит
+
+В Матрице Кретова противоположности − и + соотнесены через общий центр 0∞. Что узнает наблюдатель внутри ячейки, если ему доступны только отношения на периферии? [От 44 троек к локальному движению](research/closure/RESULTS.md) · [Встречное чтение в K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/research/ternary-shell-balance/research/CIRCULATION.md). Здесь разделены авторское понимание Полноты, точные свойства троек и открытый вопрос о физической природе массы и гравитации.
+
 ## Shell records and probe response
 
 In Valentin Alexandrovich Kretov's 27-node model, a pair of sign-reversed probes recovers the free probe trit at every site for 120 admissible launch states per oriented source. The calculations use the synchronous update with the numerical center fixed at zero. The result identifies a source in a finite automaton. A physical law of gravitational acceleration remains open.
