@@ -1,5 +1,7 @@
 # Separator, two-tick response and phase winding
 
+**31.12.2026 · [Последний научный аудит](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-ru.html) · [Latest research audit](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-en.html)**
+
 Post-freeze studies of Valentin Alexandrovich Kretov’s [Kretov Matrix 3.0](../../CORE_3_0.md). The reference revision is [2ff08a1](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/2ff08a12cade6410051622eb9a6252e4c527f21e). The studies below use the original graph and specify their own update rules. The hardware implements only the pinned-center baseline.
 
 ## What the tests establish

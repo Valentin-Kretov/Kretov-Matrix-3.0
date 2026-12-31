@@ -1,5 +1,10 @@
 # Kretov Matrix 3.0 · The 26 + 0∞ Framework
 
+**31.12.2026 · [Последний научный аудит](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-ru.html) · [Latest research audit](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-en.html)**
+
+[Матрица Кретова 3.0 · Геометрия и доказательства](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-ru.html) · [Kretov Matrix 3.0 · Geometry and proofs](https://valentin-kretov.github.io/Kretov-Matrix-3.0/audit-en.html)  
+[K-SCSL · Динамика и предсказания](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/audit-ru.html) · [K-SCSL · Dynamics and predictions](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/audit-en.html)
+
 [![DOI](https://img.shields.io/badge/Zenodo-24959836-175A80)](https://doi.org/10.5281/zenodo.24959836) [![ORCID](https://img.shields.io/badge/ORCID-Kretov-648400)](https://orcid.org/0009-0008-8133-6169) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) [![Benchmarks](https://img.shields.io/badge/Benchmarks-100%25%20of%20suite%20passed-007659)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/verify_all.py) [![Rights](https://img.shields.io/badge/Rights-Copyright-grey)](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/COPYRIGHT.md)
 
 ## Executive Summary · Матрица Кретова 3.0
